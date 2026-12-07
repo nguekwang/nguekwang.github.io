@@ -147,6 +147,8 @@ names_basis: "Основано на"
 names_source: "Источник"
 names_back: "Вернуться к профилю"
 # Names as written on this language's pages. Status per language: data/institutions.yaml.
+blog_h: Блог
+blog_back: Вернуться к блогу
 institutions:
   motomachi-hs: "Муниципальная старшая школа Мотомати (Хиросима)"
   osaka-u: "Осакский университет"

@@ -147,6 +147,8 @@ names_basis: "依据的名称"
 names_source: "出处"
 names_back: "返回个人主页"
 # Names as written on this language's pages. Status per language: data/institutions.yaml.
+blog_h: 博客
+blog_back: 返回博客
 institutions:
   motomachi-hs: "广岛市立基町高等学校"
   osaka-u: "大阪大学"

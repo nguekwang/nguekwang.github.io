@@ -147,6 +147,8 @@ names_basis: "بر پایهٔ"
 names_source: "منبع"
 names_back: "بازگشت به نمایه"
 # Names as written on this language's pages. Status per language: data/institutions.yaml.
+blog_h: وبلاگ
+blog_back: بازگشت به وبلاگ
 institutions:
   motomachi-hs: "دبیرستان شهری موتوماچی هیروشیما"
   osaka-u: "دانشگاه اوساکا"

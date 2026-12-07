@@ -147,6 +147,8 @@ names_basis: "Grundlage"
 names_source: "Quelle"
 names_back: "Zurück zum Profil"
 # Names as written on this language's pages. Status per language: data/institutions.yaml.
+blog_h: Blog
+blog_back: Zurück zum Blog
 institutions:
   motomachi-hs: "Städtische Motomachi-Oberschule Hiroshima"
   osaka-u: "Universität Osaka"

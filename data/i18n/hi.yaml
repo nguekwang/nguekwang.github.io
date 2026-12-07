@@ -147,6 +147,8 @@ names_basis: "आधार"
 names_source: "स्रोत"
 names_back: "प्रोफ़ाइल पर वापस जाएँ"
 # Names as written on this language's pages. Status per language: data/institutions.yaml.
+blog_h: ब्लॉग
+blog_back: ब्लॉग पर वापस जाएँ
 institutions:
   motomachi-hs: "हिरोशिमा नगरपालिका मोतोमाची हाई स्कूल"
   osaka-u: "ओसाका विश्वविद्यालय"
