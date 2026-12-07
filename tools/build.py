@@ -8,6 +8,7 @@ All page text lives in YAML under data/:
   data/publications.yaml  publications and theses (titles as written; labels from data/i18n)
   data/institutions.yaml  per institution and language: official name or our translation
   data/ai_tools.yaml      services that read a project's GitHub repository, and each project's repository
+  data/posts/<slug>.md    blog posts: YAML front matter (title as written, lang, title_en) and a Markdown body
 HTML structure lives in templates/. This script only joins the two.
 
 Usage:
@@ -49,6 +50,7 @@ import yaml
 from babel import Locale
 from babel.dates import format_skeleton
 from jinja2 import Environment, FileSystemLoader, StrictUndefined, select_autoescape
+from markdown_it import MarkdownIt
 from markupsafe import Markup
 
 from security_policy import GOATCOUNTER_SCRIPT, security_policies
@@ -77,6 +79,13 @@ NAME_STATUSES = {"official", "translated"}
 # Pages of links for AI assistants, one per project with a public repository, at /<lang>/<AI_TOOLS_SLUG>/<repo name>/.
 AI_TOOLS_SLUG = "ai-tools"
 GITHUB_REPO = re.compile(r"[A-Za-z0-9-]+/[A-Za-z0-9._-]+")
+# Blog: the list of posts at /<lang>/<BLOG_SLUG>/, each post at /<lang>/<BLOG_SLUG>/<slug>/.
+BLOG_SLUG = "blog"
+POSTS = os.path.join(DATA, "posts")
+POST_SLUG = re.compile(r"[a-z0-9]+(?:-[a-z0-9]+)*")
+POST_FIELDS = {"title", "lang", "title_en"}
+# Front matter between two "---" lines at the top of a post.
+FRONT_MATTER = re.compile(r"\A---\n(.*?)\n---\n(.*)\Z", re.DOTALL)
 # Browsers tried, in order, for printing the CV to PDF when CHROME is not set.
 CHROME_NAMES = [
     "chrome-headless-shell",
@@ -388,6 +397,13 @@ def updated_text(site, code, template, date):
     return template.replace("{date}", local_digits(site, code, text))
 
 
+def title_en_parts(t):
+    """Split pub_title_en into (space, opening bracket, closing bracket) around an English title."""
+    before, after = t["pub_title_en"].split("{title}")
+    open_ = before.lstrip()
+    return before[: len(before) - len(open_)], open_, after
+
+
 def publications(site, code, t, pubs):
     """Return data/publications.yaml entries with this language's text around the titles.
 
@@ -396,9 +412,7 @@ def publications(site, code, t, pubs):
     The brackets around the English title go inside one left-to-right isolate with it, so a
     right-to-left page that wraps the title keeps them on the right sides.
     """
-    before, after = t["pub_title_en"].split("{title}")
-    open_ = before.lstrip()
-    space = before[: len(before) - len(open_)]
+    space, open_, after = title_en_parts(t)
     out = []
     for p in pubs:
         details = [t["pub_types"][p["type"]]]
@@ -421,6 +435,112 @@ def publications(site, code, t, pubs):
             }
         )
     return out
+
+
+def markdown():
+    """Markdown to HTML for blog posts: CommonMark plus tables, with raw HTML turned off.
+
+    Raw HTML stays off so a post cannot bring inline style or script (tools/security_check.py).
+    Column alignment becomes a class instead of the style attribute markdown-it writes, and every
+    table sits in a .table-wrap box that scrolls sideways on its own, so a wide table never widens
+    the page on a phone.
+    """
+    md = MarkdownIt("commonmark", {"html": False}).enable("table")
+
+    def cell(self, tokens, idx, options, env):
+        token = tokens[idx]
+        align = re.fullmatch(r"text-align:(left|center|right)", token.attrGet("style") or "")
+        if align:
+            token.attrs.pop("style")
+            token.attrSet("class", "align-" + align.group(1))
+        return self.renderToken(tokens, idx, options, env)
+
+    md.add_render_rule("th_open", cell)
+    md.add_render_rule("td_open", cell)
+    md.add_render_rule(
+        "table_open",
+        lambda self, tokens, idx, options, env: (
+            '<div class="table-wrap">' + self.renderToken(tokens, idx, options, env)
+        ),
+    )
+    md.add_render_rule(
+        "table_close",
+        lambda self, tokens, idx, options, env: (
+            self.renderToken(tokens, idx, options, env) + "</div>\n"
+        ),
+    )
+    return md
+
+
+def first_commit_date(path):
+    """Date a file was first committed, or None without git history (never guessed)."""
+    try:
+        out = subprocess.run(
+            ["git", "log", "--diff-filter=A", "--follow", "--format=%cs", "--", path],
+            cwd=ROOT,
+            capture_output=True,
+            text=True,
+            check=True,
+        ).stdout.split()
+    except (OSError, subprocess.CalledProcessError):
+        return None
+    return datetime.date.fromisoformat(out[-1]) if out else None
+
+
+def load_posts():
+    """Return (posts, errors) from data/posts/<slug>.md, newest first.
+
+    A post is written once, in its own language (`lang`), and listed on every language's blog
+    page with its English title, the way data/publications.yaml lists titles. Its date is the
+    date the file was first committed.
+    """
+    posts, errors = [], []
+    if not os.path.isdir(POSTS):
+        return posts, errors
+    md = markdown()
+    for name in sorted(os.listdir(POSTS)):
+        where = f"data/posts/{name}"
+        slug, ext = os.path.splitext(name)
+        if ext != ".md" or not POST_SLUG.fullmatch(slug):
+            errors.append(f"{where}: a post is a kebab-case name ending in .md")
+            continue
+        with open(os.path.join(POSTS, name), encoding="utf-8") as f:
+            m = FRONT_MATTER.match(f.read())
+        if not m:
+            errors.append(f"{where}: starts with front matter between two --- lines")
+            continue
+        meta = yaml.safe_load(m.group(1)) or {}
+        if set(meta) - POST_FIELDS:
+            errors.append(f"{where}: unknown fields {sorted(set(meta) - POST_FIELDS)}")
+        for field in ("title", "lang"):
+            if not meta.get(field):
+                errors.append(f"{where}: {field} is missing")
+        if meta.get("lang") not in (None, "en") and not meta.get("title_en"):
+            errors.append(f"{where}: title_en is required when the post is not in English")
+        if not m.group(2).strip():
+            errors.append(f"{where}: the body is empty")
+        posts.append(
+            {
+                "slug": slug,
+                "title": meta.get("title"),
+                "lang": meta.get("lang"),
+                "title_en": meta.get("title_en"),
+                "date": first_commit_date(os.path.join("data", "posts", name)),
+                "body": Markup(md.render(m.group(2))),
+            }
+        )
+    # Newest first; posts not committed yet (no date) come first, as the newest.
+    posts.sort(key=lambda p: p["date"] or datetime.date.max, reverse=True)
+    return posts, errors
+
+
+def post_date(site, code, date):
+    """A post's date in the language's own format (e.g. 2026年12月7日), or "" without one."""
+    if date is None:
+        return ""
+    return local_digits(
+        site, code, format_skeleton("yMMMd", date, locale=Locale.parse(code, sep="-"))
+    )
 
 
 def check_publications(pubs, ref):
@@ -464,6 +584,8 @@ def main():
     errors = check(site, texts, institutions, ai_tools)
     if REFERENCE in texts:
         errors += check_publications(pubs, texts[REFERENCE])
+    posts, post_errors = load_posts()
+    errors += post_errors
     if errors:
         print(f"{len(errors)} problem(s) in data/:", file=sys.stderr)
         for e in errors:
@@ -527,6 +649,8 @@ def main():
             alt_lang="en" if ja else "ja",
             pubs=publications(site, code, t, pubs),
             names_slug=NAMES_SLUG,
+            blog_slug=BLOG_SLUG,
+            posts=posts,
             ai_pages=ai_pages,
             project_sites=sites,
             footer_name=site["name"]["ja"] if ja else site["name"]["latin_short"],
@@ -601,6 +725,8 @@ def main():
                 ),
             )
 
+    blog_paths = build_blog(env, site, texts, langs, posts, website_name, date, updated_url)
+
     codes = site["languages"]
     en = texts[REFERENCE]
     write(
@@ -625,7 +751,7 @@ def main():
             project_sites=sites,
         ),
     )
-    subpages = [NAMES_SLUG] + [p["path"] for p in ai_pages.values()]
+    subpages = [NAMES_SLUG] + [p["path"] for p in ai_pages.values()] + blog_paths
     write(
         "sitemap.xml",
         env.get_template("sitemap.xml.j2").render(
@@ -673,6 +799,56 @@ def main():
             jobs.append((src, os.path.join(OUT, code, site["cv_file"])))
         print_pdfs(find_chrome(), jobs, tmp)
     print(f"built {len(codes)} CV PDFs (/<lang>/{site['cv_file']})")
+
+
+def build_blog(env, site, texts, langs, posts, website_name, date, updated_url):
+    """Write the blog page and every post for each language; return their paths under /<lang>/.
+
+    Without posts there is no blog: no pages, and no link to it on the profile page.
+    """
+    if not posts:
+        return []
+    pages = [(BLOG_SLUG, "blog.html.j2", None)] + [
+        (f"{BLOG_SLUG}/{p['slug']}", "post.html.j2", p) for p in posts
+    ]
+    for path, template, post in pages:
+        depth = path.count("/") + 1
+        for code in site["languages"]:
+            t = texts[code]
+            space, open_, after = title_en_parts(t)
+            name = post["title"] if post else t["blog_h"]
+            title = f"{name} – {site_title(site, texts, code)}"
+            description = post["title_en"] or post["title"] if post else t["blog_h"]
+            sub = {"path": path, "name": name, "description": description}
+            write(
+                os.path.join(code, *path.split("/"), "index.html"),
+                env.get_template(template).render(
+                    site=site,
+                    langs=langs,
+                    code=code,
+                    t=t,
+                    posts=[
+                        dict(p, date_text=post_date(site, code, p["date"]))
+                        for p in ([post] if post else posts)
+                    ],
+                    en_space=space,
+                    en_open=open_,
+                    en_after=after,
+                    path=path,
+                    up="../" * (depth + 1),
+                    home="../" * depth,
+                    description=description,
+                    title=title,
+                    site_name=site_title(site, texts, code),
+                    notice=t["mt_notice"],
+                    jsonld=jsonld(site, code, t, title, website_name, sub=sub),
+                    updated=updated_text(site, code, t["updated"], date),
+                    updated_url=updated_url,
+                    copyright_from=local_digits(site, code, str(site["copyright_from"])),
+                    footer_name=site["name"]["ja"] if code == "ja" else site["name"]["latin_short"],
+                ),
+            )
+    return [path for path, _, _ in pages]
 
 
 def find_chrome():

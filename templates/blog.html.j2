@@ -1,0 +1,8 @@
+{#- The blog, /<lang>/blog/: every post, newest first, with its title as written and its English title.
+   Posts: data/posts/; built by build_blog() in tools/build.py. Layout: subpage.html.j2. -#}
+{% extends "subpage.html.j2" %}
+{% block content %}  <h1 class="page-h">{{ t.blog_h }}</h1>
+  <ul class="names">{% for p in posts %}
+    <li><a href="{{ p.slug }}/"><bdi dir="auto" lang="{{ p.lang }}">{{ p.title }}</bdi></a>{% if p.title_en %}{{ en_space }}<bdi dir="ltr">{{ en_open }}<span lang="en">{{ p.title_en }}</span>{{ en_after }}</bdi>{% endif %}{% if p.date_text %}<br><span class="meta">{{ p.date_text }}</span>{% endif %}</li>{% endfor %}
+  </ul>
+{% endblock %}

@@ -1,0 +1,12 @@
+{#- One blog post, /<lang>/blog/<slug>/: the same post under every language, its title and body in the
+   language it was written in. Posts: data/posts/; built by build_blog() in tools/build.py. Layout: subpage.html.j2. -#}
+{% extends "subpage.html.j2" %}
+{% block back %}<p class="back"><a href="../">{{ t.blog_back }}</a></p>{% endblock %}
+{% block content %}{% for p in posts %}  <article>
+    <h1 class="page-h" lang="{{ p.lang }}" dir="auto">{{ p.title }}</h1>
+    {% if p.title_en %}<p class="alt" lang="en" dir="ltr">{{ p.title_en }}</p>{% endif %}
+    {% if p.date_text %}<p class="meta">{{ p.date_text }}</p>{% endif %}
+    <div class="post" lang="{{ p.lang }}" dir="auto">
+{{ p.body }}    </div>
+  </article>
+{% endfor %}{% endblock %}

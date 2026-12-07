@@ -15,6 +15,7 @@ All page text lives here as YAML. HTML structure is in `templates/`.
 - `data/privacy.yaml`: allow list for `tools/privacy_check.py` (see `build-and-ci.md`).
 - `data/translation.yaml`: machine translation settings: model, keys each language writes itself (`own_keys`), and terms kept as written in English (`protected_terms`) (see `writing-style.md`).
 - `data/ai_tools.yaml`: services that read a project's GitHub repository, and each project's public repository (see `projects.md`).
+- `data/posts/<slug>.md`: blog posts (see below).
 
 ## Every language has the same items
 
@@ -45,3 +46,10 @@ All page text lives here as YAML. HTML structure is in `templates/`.
 - A line reads `<title> (<English title>) (<year>) (<type>, <status>)`, as the owner asked, with no label in front; for example `言語間の類似度の定量的な算出（A Quantitative Analysis of Cross-Linguistic Similarity）（2026）（卒業論文、非公開）`.
 - The brackets, comma and spacing come from `pub_title_en`, `pub_note` and `list_sep` in each language file, written as that language's modern official documents write them. The year uses the language's digits (`digits.md`).
 - A new `type` or `status` needs a translation under `pub_types` or `pub_status` in every language file in the same change; `python3 tools/build.py --check` fails otherwise.
+
+## Blog posts
+
+- Each post is one Markdown file, `data/posts/<slug>.md`, with a kebab-case slug. It starts with YAML front matter between two `---` lines: `title` as written, `lang` (the language it is written in) and `title_en` (required when `lang` is not `en`). The body is CommonMark with tables; raw HTML is turned off (`markdown()` in `tools/build.py`), so a post cannot bring inline style or script.
+- A post is written once, in its own language, and not translated (the owner's choice). Every language's blog page (`/<lang>/blog/`) lists every post the way publications are listed: the title as written, then the English title in that language's brackets (`pub_title_en`). Each post is built under every language (`/<lang>/blog/<slug>/`), with the page's own menu and links around a body that keeps the post's `lang`.
+- A post's date is the date its file was first committed (from git, never written by hand). Posts are listed newest first.
+- Without any post there is no blog: no blog pages and no link to it on the profile page (no empty section).

@@ -442,3 +442,36 @@ dl.langs li {
     margin-bottom: 10px;
   }
 }
+
+/* Blog posts (data/posts/, templates/post.html.j2). A wide table scrolls sideways inside its
+   own box (.table-wrap, written by markdown() in tools/build.py), never the whole page. */
+.post h2 {
+  font-size: 19px;
+  text-transform: none;
+  letter-spacing: normal;
+  color: var(--text);
+}
+.table-wrap {
+  overflow-x: auto;
+  margin: 16px 0;
+}
+.post table {
+  border-collapse: collapse;
+  font-size: 14px;
+}
+.post th,
+.post td {
+  border: 1px solid var(--line);
+  padding: 6px 10px;
+  vertical-align: top;
+  text-align: start;
+}
+.post .align-left {
+  text-align: left;
+}
+.post .align-center {
+  text-align: center;
+}
+.post .align-right {
+  text-align: right;
+}
