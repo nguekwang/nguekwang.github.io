@@ -155,6 +155,8 @@ names_translated: "No name in this language has been published, so this is a tra
 names_basis: "Based on"
 names_source: "Source"
 names_back: "Back to profile"
+blog_h: "Blog"
+blog_back: "Back to blog"
 # Names as written on this language's pages. Status per language: data/institutions.yaml.
 institutions:
   motomachi-hs: "Hiroshima Municipal Motomachi High School"
