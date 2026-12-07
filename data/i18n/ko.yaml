@@ -147,6 +147,8 @@ names_basis: "바탕으로 한 명칭"
 names_source: "출처"
 names_back: "프로필로 돌아가기"
 # Names as written on this language's pages. Status per language: data/institutions.yaml.
+blog_h: 블로그
+blog_back: 블로그로 돌아가기
 institutions:
   motomachi-hs: "히로시마 시립 모토마치 고등학교"
   osaka-u: "오사카대학"

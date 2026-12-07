@@ -146,6 +146,8 @@ names_translated: "この言語での名称は発表されていないため、�
 names_basis: "基にした名称"
 names_source: "出典"
 names_back: "プロフィールに戻る"
+blog_h: "ブログ"
+blog_back: "ブログ一覧に戻る"
 # Names as written on this language's pages. Status per language: data/institutions.yaml.
 institutions:
   motomachi-hs: "広島市立基町高等学校"

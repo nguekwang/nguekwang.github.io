@@ -1,0 +1,11 @@
+{#- One blog post, /<lang>/blog/<slug>/, in this language.
+   Posts: data/posts/<code>/; built by build_blog() in tools/build.py. Layout: subpage.html.j2. -#}
+{% extends "subpage.html.j2" %}
+{% block back %}<p class="back"><a href="../">{{ t.blog_back }}</a></p>{% endblock %}
+{% block content %}{% for p in posts %}  <article>
+    <h1 class="page-h">{{ p.title }}</h1>
+    {% if p.date_text %}<p class="meta">{{ p.date_text }}</p>{% endif %}
+    <div class="post">
+{{ p.body }}    </div>
+  </article>
+{% endfor %}{% endblock %}

@@ -146,6 +146,8 @@ names_translated: "No se ha publicado un nombre en este idioma, por lo que es un
 names_basis: "Basado en"
 names_source: "Fuente"
 names_back: "Volver al perfil"
+blog_h: "Blog"
+blog_back: "Volver al blog"
 # Names as written on this language's pages. Status per language: data/institutions.yaml.
 institutions:
   motomachi-hs: "Instituto Municipal Motomachi de Hiroshima"

@@ -147,6 +147,8 @@ names_basis: "Gebaseerd op"
 names_source: "Bron"
 names_back: "Terug naar het profiel"
 # Names as written on this language's pages. Status per language: data/institutions.yaml.
+blog_h: Blog
+blog_back: Terug naar de blog
 institutions:
   motomachi-hs: "Gemeentelijke Motomachi-middelbare school Hiroshima"
   osaka-u: "Universiteit van Osaka"

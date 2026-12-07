@@ -147,6 +147,8 @@ names_basis: "مبني على"
 names_source: "المصدر"
 names_back: "العودة إلى الصفحة الشخصية"
 # Names as written on this language's pages. Status per language: data/institutions.yaml.
+blog_h: المدونة
+blog_back: العودة إلى المدونة
 institutions:
   motomachi-hs: "مدرسة موتوماتشي الثانوية البلدية في هيروشيما"
   osaka-u: "جامعة أوساكا"

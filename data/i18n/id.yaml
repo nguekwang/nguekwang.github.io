@@ -147,6 +147,8 @@ names_basis: "Berdasarkan"
 names_source: "Sumber"
 names_back: "Kembali ke profil"
 # Names as written on this language's pages. Status per language: data/institutions.yaml.
+blog_h: Blog
+blog_back: Kembali ke blog
 institutions:
   motomachi-hs: "SMA Kota Hiroshima Motomachi"
   osaka-u: "Universitas Osaka"
