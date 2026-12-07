@@ -15,7 +15,7 @@ All page text lives here as YAML. HTML structure is in `templates/`.
 - `data/privacy.yaml`: allow list for `tools/privacy_check.py` (see `build-and-ci.md`).
 - `data/translation.yaml`: machine translation settings: model, keys each language writes itself (`own_keys`), and terms kept as written in English (`protected_terms`) (see `writing-style.md`).
 - `data/ai_tools.yaml`: services that read a project's GitHub repository, and each project's public repository (see `projects.md`).
-- `data/posts/<slug>.md`: blog posts (see below).
+- `data/posts/<code>/<slug>.md`: blog posts, English first (see below).
 
 ## Every language has the same items
 
@@ -49,7 +49,7 @@ All page text lives here as YAML. HTML structure is in `templates/`.
 
 ## Blog posts
 
-- Each post is one Markdown file, `data/posts/<slug>.md`, with a kebab-case slug. It starts with YAML front matter between two `---` lines: `title` as written, `lang` (the language it is written in) and `title_en` (required when `lang` is not `en`). The body is CommonMark with tables; raw HTML is turned off (`markdown()` in `tools/build.py`), so a post cannot bring inline style or script.
-- A post is written once, in its own language, and not translated (the owner's choice). Every language's blog page (`/<lang>/blog/`) lists every post the way publications are listed: the title as written, then the English title in that language's brackets (`pub_title_en`). Each post is built under every language (`/<lang>/blog/<slug>/`), with the page's own menu and links around a body that keeps the post's `lang`.
-- A post's date is the date its file was first committed (from git, never written by hand). Posts are listed newest first.
+- English is the source of every post: `data/posts/en/<slug>.md`, with a kebab-case slug, YAML front matter holding only `title` between two `---` lines, and a CommonMark body with tables. Raw HTML is turned off (`markdown()` in `tools/build.py`), so a post cannot bring inline style or script.
+- Every other language has its own copy of every English post at `data/posts/<code>/<slug>.md`, machine-translated by `.github/workflows/translate.yml`, Japanese and Spanish included (the owner's choice for posts). Do not translate posts by hand. `python3 tools/build.py --check` fails when a language lacks a post or has one with no English source.
+- Each language's blog page (`/<lang>/blog/`) lists its posts newest first; each post is at `/<lang>/blog/<slug>/`. A post's date is the date its English file was first committed (from git, never written by hand).
 - Without any post there is no blog: no blog pages and no link to it on the profile page (no empty section).

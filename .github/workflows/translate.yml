@@ -1,5 +1,5 @@
 # Machine translation of changed English text (tools/translate.py, settings in data/translation.yaml).
-# When a pull request from this repository changes data/i18n/en.yaml, Claude translates only the
+# When a pull request from this repository changes data/i18n/en.yaml or an English blog post, Claude translates only the
 # changed parts into every machine-translated language, and this workflow adds the result to the
 # same pull request as one commit. The owner reviews it with the rest of the pull request.
 #
@@ -9,11 +9,12 @@
 #   the base is the latest commit made by this workflow, or the pull request's base.
 # - A commit pushed with GITHUB_TOKEN does not start other workflows, so this job runs the data
 #   checks itself before pushing. The preview and screenshots follow the next push to the branch.
-# - Owner-written languages (mt_notice empty: en, ja, es) are never changed here.
+# - Owner-written languages (mt_notice empty: en, ja, es) are never changed here, except blog posts:
+#   every English post (data/posts/en/) is translated into every other language (the owner's choice).
 name: translate
 on:
   pull_request:
-    paths: [data/i18n/en.yaml, data/translation.yaml]
+    paths: [data/i18n/en.yaml, data/translation.yaml, "data/posts/en/**"]
 permissions:
   contents: read
 concurrency:
@@ -62,12 +63,12 @@ jobs:
           python3 tools/privacy_check.py
       - name: Commit and push the translations
         run: |
-          if git diff --quiet -- data/i18n; then
+          if [ -z "$(git status --porcelain -- data/i18n data/posts)" ]; then
             echo "No translation changes."
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/i18n
+          git add data/i18n data/posts
           git commit -m "$COMMIT_MESSAGE"
           git push origin "HEAD:refs/heads/$HEAD_REF"

@@ -8,6 +8,9 @@ The source is data/i18n/en.yaml. A "unit" is one text value, or one whole list (
       Translate every unit whose English differs from en.yaml at git REF, and every unit that is
       missing from a language, into each machine-translated language (mt_notice is not empty).
       Units that did not change are left exactly as they are. Writes data/i18n/<code>.yaml.
+      Also translates every blog post (data/posts/en/<slug>.md) that changed since REF, or that a
+      language lacks, into every other language, the owner-written ones included (the owner's
+      choice for posts), and removes translations whose English post is gone.
       Uses the Claude Agent SDK; in CI it signs in with CLAUDE_CODE_OAUTH_TOKEN.
   python3 tools/translate.py --base REF --dry-run
       Only list what would be translated.
@@ -30,7 +33,7 @@ import sys
 
 import yaml
 
-from build import DATA, REFERENCE, ROOT, compare
+from build import DATA, POSTS, REFERENCE, ROOT, compare, read_post
 
 PLACEHOLDER = re.compile(r"\{\w+\}")
 # Spaces that look like an ordinary space in an editor; the language files write them as \uXXXX
@@ -263,6 +266,135 @@ async def translate(cfg, en, texts, code, paths, terms, limit):
     raise SystemExit(f"{code}: no valid translation after {ATTEMPTS} attempts")
 
 
+POST_SYSTEM = """You translate a blog post on a linguist's personal research website from English into {name} ({code}).
+Rules:
+- Write as this language's modern official documents and academic writing do: register, punctuation, brackets, spacing, quotation marks and digits.
+- Keep these exactly as written in English, wherever they appear: {terms}.
+- Keep the Markdown exactly: the same headings, lists, tables, links (translate link text, never the URL) and code, in the same order.
+- Keep the meaning; add nothing, drop nothing, no explanations.
+Return only a JSON object with the keys "title" and "body"."""
+
+POST_PROMPT = """Translate this post. "previous" is the current {name} translation, if any (keep its wording where the English meaning did not change).
+```json
+{post}
+```"""
+
+POST_SCHEMA = {
+    "type": "object",
+    "additionalProperties": False,
+    "required": ["title", "body"],
+    "properties": {"title": {"type": "string"}, "body": {"type": "string"}},
+}
+# Markdown lines whose count a translation keeps: headings, list items, table rows, code fences.
+MARKDOWN_SHAPE = re.compile(r"^(#+ |[-*] |\d+\. |\||```)", re.MULTILINE)
+
+
+def post_path(code, slug):
+    return os.path.join(POSTS, code, slug + ".md")
+
+
+def english_posts():
+    """{slug: (title, body)} of every English post."""
+    folder = os.path.join(POSTS, REFERENCE)
+    posts = {}
+    for name in sorted(os.listdir(folder)) if os.path.isdir(folder) else []:
+        slug = os.path.splitext(name)[0]
+        meta, body = read_post(os.path.join(folder, name))
+        posts[slug] = (meta["title"], body)
+    return posts
+
+
+def english_post_at(ref, slug):
+    """The English post's file text at git ref ("" if it did not exist)."""
+    rel = os.path.relpath(post_path(REFERENCE, slug), ROOT)
+    out = subprocess.run(["git", "show", f"{ref}:{rel}"], cwd=ROOT, capture_output=True, text=True)
+    return out.stdout if out.returncode == 0 else ""
+
+
+def post_todo(ref, codes):
+    """For each language, the posts to translate: changed in English since ref, or missing."""
+    jobs = {}
+    for slug in english_posts():
+        with open(post_path(REFERENCE, slug), encoding="utf-8") as f:
+            changed = f.read() != english_post_at(ref, slug)
+        for code in codes:
+            if changed or not os.path.exists(post_path(code, slug)):
+                jobs.setdefault(code, []).append(slug)
+    return jobs
+
+
+def validate_post(en_title, en_body, terms, answer):
+    problems = []
+    if not answer.get("title", "").strip() or not answer.get("body", "").strip():
+        problems.append("the title or the body is empty")
+    if len(MARKDOWN_SHAPE.findall(answer.get("body", ""))) != len(MARKDOWN_SHAPE.findall(en_body)):
+        problems.append("the Markdown structure (headings, list items, table rows) differs")
+    lost = missing_terms(terms, [en_title, en_body], [answer.get("title"), answer.get("body")])
+    if lost:
+        problems.append(f"must keep {', '.join(lost)} as written")
+    return problems
+
+
+async def translate_post(cfg, code, slug, en_title, en_body, terms, limit):
+    name = language_name(code)
+    previous = None
+    if os.path.exists(post_path(code, slug)):
+        meta, body = read_post(post_path(code, slug))
+        previous = {"title": meta["title"], "body": body}
+    system = POST_SYSTEM.format(name=name, code=code, terms=", ".join(terms))
+    payload = {"english": {"title": en_title, "body": en_body}, "previous": previous}
+    prompt = POST_PROMPT.format(name=name, post=json.dumps(payload, ensure_ascii=False, indent=1))
+    async with limit:
+        for attempt in range(ATTEMPTS):
+            answer = await ask(cfg, system, prompt, POST_SCHEMA)
+            problems = validate_post(en_title, en_body, terms, answer)
+            if not problems:
+                print(f"{code}: translated post {slug}")
+                return code, slug, answer
+            print(
+                f"{code} {slug}: attempt {attempt + 1} rejected: {'; '.join(problems)}",
+                file=sys.stderr,
+            )
+            prompt += "\n\nYour previous answer had these problems; fix them:\n" + "\n".join(
+                problems
+            )
+    raise SystemExit(f"{code} {slug}: no valid translation after {ATTEMPTS} attempts")
+
+
+def write_post(code, slug, answer):
+    front = yaml.safe_dump({"title": answer["title"]}, allow_unicode=True, sort_keys=False)
+    os.makedirs(os.path.dirname(post_path(code, slug)), exist_ok=True)
+    with open(post_path(code, slug), "w", encoding="utf-8") as f:
+        f.write(f"---\n{front}---\n\n{answer['body'].strip()}\n")
+
+
+def prune_posts(codes):
+    """Remove translations whose English post no longer exists."""
+    slugs = set(english_posts())
+    for code in codes:
+        folder = os.path.join(POSTS, code)
+        for name in os.listdir(folder) if os.path.isdir(folder) else []:
+            if os.path.splitext(name)[0] not in slugs:
+                os.remove(os.path.join(folder, name))
+                print(f"{code}: removed post {name} (no English post)")
+
+
+def check_post_terms(cfg, en, codes):
+    terms = protected(cfg, en)
+    errors = []
+    for slug, (title, body) in english_posts().items():
+        for code in codes:
+            if not os.path.exists(post_path(code, slug)):
+                continue
+            meta, text = read_post(post_path(code, slug))
+            lost = missing_terms(terms, [title, body], [meta.get("title"), text])
+            if lost:
+                errors.append(
+                    f"data/posts/{code}/{slug}.md: must keep {', '.join(lost)} as written in English"
+                )
+    return errors
+
+
 def round_trip():
     from ruamel.yaml import YAML
 
@@ -348,8 +480,11 @@ def main():
     own = set(cfg.get("own_keys") or [])
     codes = machine_translated(site, texts)
 
+    # Blog posts are machine-translated into every other language (the owner's choice).
+    post_codes = [c for c in site["languages"] if c != REFERENCE]
+
     if args.check:
-        errors = check_terms(cfg, en, texts, codes)
+        errors = check_terms(cfg, en, texts, codes) + check_post_terms(cfg, en, post_codes)
         if errors:
             print(f"{len(errors)} translation(s) lost a protected term:", file=sys.stderr)
             for e in errors:
@@ -379,23 +514,38 @@ def main():
         return
 
     jobs = todo(en, base_en, texts, codes, own)
-    if not jobs:
+    posts = post_todo(args.base, post_codes)
+    if not args.dry_run:
+        prune_posts(post_codes)
+    if not jobs and not posts:
         print("nothing to translate")
         return
     for code, paths in jobs.items():
         print(f"{code}: {', '.join(key(p) for p in paths)}")
+    for code, slugs in posts.items():
+        print(f"{code}: posts {', '.join(slugs)}")
     if args.dry_run:
         return
     terms = protected(cfg, en)
+    english = english_posts()
 
     async def run():
         limit = asyncio.Semaphore(PARALLEL)
         return await asyncio.gather(
             *(translate(cfg, en, texts, c, ps, terms, limit) for c, ps in jobs.items())
+        ), await asyncio.gather(
+            *(
+                translate_post(cfg, c, slug, *english[slug], terms, limit)
+                for c, slugs in posts.items()
+                for slug in slugs
+            )
         )
 
-    for code, results in asyncio.run(run()):
+    texts_done, posts_done = asyncio.run(run())
+    for code, results in texts_done:
         write_language(code, en, own, results)
+    for code, slug, answer in posts_done:
+        write_post(code, slug, answer)
 
 
 if __name__ == "__main__":

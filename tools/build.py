@@ -8,7 +8,7 @@ All page text lives in YAML under data/:
   data/publications.yaml  publications and theses (titles as written; labels from data/i18n)
   data/institutions.yaml  per institution and language: official name or our translation
   data/ai_tools.yaml      services that read a project's GitHub repository, and each project's repository
-  data/posts/<slug>.md    blog posts: YAML front matter (title as written, lang, title_en) and a Markdown body
+  data/posts/<code>/<slug>.md  blog posts: YAML front matter (title) and a Markdown body, English first
 HTML structure lives in templates/. This script only joins the two.
 
 Usage:
@@ -83,7 +83,7 @@ GITHUB_REPO = re.compile(r"[A-Za-z0-9-]+/[A-Za-z0-9._-]+")
 BLOG_SLUG = "blog"
 POSTS = os.path.join(DATA, "posts")
 POST_SLUG = re.compile(r"[a-z0-9]+(?:-[a-z0-9]+)*")
-POST_FIELDS = {"title", "lang", "title_en"}
+POST_FIELDS = {"title"}
 # Front matter between two "---" lines at the top of a post.
 FRONT_MATTER = re.compile(r"\A---\n(.*?)\n---\n(.*)\Z", re.DOTALL)
 # Browsers tried, in order, for printing the CV to PDF when CHROME is not set.
@@ -397,13 +397,6 @@ def updated_text(site, code, template, date):
     return template.replace("{date}", local_digits(site, code, text))
 
 
-def title_en_parts(t):
-    """Split pub_title_en into (space, opening bracket, closing bracket) around an English title."""
-    before, after = t["pub_title_en"].split("{title}")
-    open_ = before.lstrip()
-    return before[: len(before) - len(open_)], open_, after
-
-
 def publications(site, code, t, pubs):
     """Return data/publications.yaml entries with this language's text around the titles.
 
@@ -412,7 +405,9 @@ def publications(site, code, t, pubs):
     The brackets around the English title go inside one left-to-right isolate with it, so a
     right-to-left page that wraps the title keeps them on the right sides.
     """
-    space, open_, after = title_en_parts(t)
+    before, after = t["pub_title_en"].split("{title}")
+    open_ = before.lstrip()
+    space = before[: len(before) - len(open_)]
     out = []
     for p in pubs:
         details = [t["pub_types"][p["type"]]]
@@ -487,48 +482,58 @@ def first_commit_date(path):
     return datetime.date.fromisoformat(out[-1]) if out else None
 
 
-def load_posts():
-    """Return (posts, errors) from data/posts/<slug>.md, newest first.
+def read_post(path):
+    """Return (front matter, Markdown body) of a post file, or None when it has no front matter."""
+    with open(path, encoding="utf-8") as f:
+        m = FRONT_MATTER.match(f.read())
+    return (yaml.safe_load(m.group(1)) or {}, m.group(2)) if m else None
 
-    A post is written once, in its own language (`lang`), and listed on every language's blog
-    page with its English title, the way data/publications.yaml lists titles. Its date is the
-    date the file was first committed.
+
+def load_posts(codes):
+    """Return (posts, errors) from data/posts/<code>/<slug>.md, newest first.
+
+    English (data/posts/en/) is the source of every post; each other language has its own
+    translation of every English post, with the same slug, like the language files in data/i18n/.
+    A post's date is the date its English file was first committed.
     """
     posts, errors = [], []
-    if not os.path.isdir(POSTS):
-        return posts, errors
+    source = os.path.join(POSTS, REFERENCE)
+    slugs = sorted(os.listdir(source)) if os.path.isdir(source) else []
     md = markdown()
-    for name in sorted(os.listdir(POSTS)):
-        where = f"data/posts/{name}"
+    for name in slugs:
         slug, ext = os.path.splitext(name)
         if ext != ".md" or not POST_SLUG.fullmatch(slug):
-            errors.append(f"{where}: a post is a kebab-case name ending in .md")
+            errors.append(
+                f"data/posts/{REFERENCE}/{name}: a post is a kebab-case name ending in .md"
+            )
             continue
-        with open(os.path.join(POSTS, name), encoding="utf-8") as f:
-            m = FRONT_MATTER.match(f.read())
-        if not m:
-            errors.append(f"{where}: starts with front matter between two --- lines")
-            continue
-        meta = yaml.safe_load(m.group(1)) or {}
-        if set(meta) - POST_FIELDS:
-            errors.append(f"{where}: unknown fields {sorted(set(meta) - POST_FIELDS)}")
-        for field in ("title", "lang"):
-            if not meta.get(field):
-                errors.append(f"{where}: {field} is missing")
-        if meta.get("lang") not in (None, "en") and not meta.get("title_en"):
-            errors.append(f"{where}: title_en is required when the post is not in English")
-        if not m.group(2).strip():
-            errors.append(f"{where}: the body is empty")
-        posts.append(
-            {
-                "slug": slug,
-                "title": meta.get("title"),
-                "lang": meta.get("lang"),
-                "title_en": meta.get("title_en"),
-                "date": first_commit_date(os.path.join("data", "posts", name)),
-                "body": Markup(md.render(m.group(2))),
-            }
-        )
+        post = {
+            "slug": slug,
+            "date": first_commit_date(os.path.join("data", "posts", REFERENCE, name)),
+            "langs": {},
+        }
+        for code in codes:
+            where = f"data/posts/{code}/{name}"
+            path = os.path.join(POSTS, code, name)
+            if not os.path.exists(path):
+                errors.append(f"{where}: missing (every language has every English post)")
+                continue
+            parsed = read_post(path)
+            if not parsed:
+                errors.append(f"{where}: starts with front matter between two --- lines")
+                continue
+            meta, body = parsed
+            if set(meta) != POST_FIELDS:
+                errors.append(f"{where}: front matter holds exactly {sorted(POST_FIELDS)}")
+            if not meta.get("title") or not body.strip():
+                errors.append(f"{where}: the title or the body is empty")
+            post["langs"][code] = {"title": meta.get("title"), "body": Markup(md.render(body))}
+        posts.append(post)
+    for code in codes:
+        folder = os.path.join(POSTS, code)
+        for name in sorted(os.listdir(folder)) if os.path.isdir(folder) else []:
+            if name not in slugs:
+                errors.append(f"data/posts/{code}/{name}: no English post with this name")
     # Newest first; posts not committed yet (no date) come first, as the newest.
     posts.sort(key=lambda p: p["date"] or datetime.date.max, reverse=True)
     return posts, errors
@@ -584,7 +589,7 @@ def main():
     errors = check(site, texts, institutions, ai_tools)
     if REFERENCE in texts:
         errors += check_publications(pubs, texts[REFERENCE])
-    posts, post_errors = load_posts()
+    posts, post_errors = load_posts(site["languages"])
     errors += post_errors
     if errors:
         print(f"{len(errors)} problem(s) in data/:", file=sys.stderr)
@@ -815,11 +820,13 @@ def build_blog(env, site, texts, langs, posts, website_name, date, updated_url):
         depth = path.count("/") + 1
         for code in site["languages"]:
             t = texts[code]
-            space, open_, after = title_en_parts(t)
-            name = post["title"] if post else t["blog_h"]
+            shown = [
+                dict(p["langs"][code], slug=p["slug"], date_text=post_date(site, code, p["date"]))
+                for p in ([post] if post else posts)
+            ]
+            name = shown[0]["title"] if post else t["blog_h"]
             title = f"{name} – {site_title(site, texts, code)}"
-            description = post["title_en"] or post["title"] if post else t["blog_h"]
-            sub = {"path": path, "name": name, "description": description}
+            sub = {"path": path, "name": name, "description": name}
             write(
                 os.path.join(code, *path.split("/"), "index.html"),
                 env.get_template(template).render(
@@ -827,17 +834,11 @@ def build_blog(env, site, texts, langs, posts, website_name, date, updated_url):
                     langs=langs,
                     code=code,
                     t=t,
-                    posts=[
-                        dict(p, date_text=post_date(site, code, p["date"]))
-                        for p in ([post] if post else posts)
-                    ],
-                    en_space=space,
-                    en_open=open_,
-                    en_after=after,
+                    posts=shown,
                     path=path,
                     up="../" * (depth + 1),
                     home="../" * depth,
-                    description=description,
+                    description=name,
                     title=title,
                     site_name=site_title(site, texts, code),
                     notice=t["mt_notice"],
