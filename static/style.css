@@ -19,6 +19,10 @@
   --font-size-heading: 32px;
   --font-size-subheading: 20px;
   --font-size-paragraph: 16px;
+  /* The two line widths, and the only ones (the owner's rule; .claude/rules/static.md): every
+     border, and the keyboard focus outline. */
+  --border-width: 1px;
+  --focus-width: 2px;
 }
 /* Dark colours. They apply when the system is dark and the visitor has not picked light
    with the theme toggle, or when the visitor picked dark (data-theme is set by theme.js).
@@ -90,7 +94,7 @@ h2 {
   text-transform: uppercase;
   letter-spacing: 0.12em;
   color: var(--accent);
-  border-bottom: 1px solid var(--line);
+  border-bottom: var(--border-width) solid var(--line);
   padding-bottom: 6px;
   margin: 40px 0 14px;
 }
@@ -125,6 +129,11 @@ dl.contact dd {
 a {
   color: var(--accent);
 }
+/* The keyboard focus outline: the same width in every engine (--focus-width), in the text colour
+   so it shows in both themes. */
+:focus-visible {
+  outline: var(--focus-width) solid var(--text);
+}
 footer {
   margin-top: 48px;
   color: var(--sub);
@@ -151,7 +160,7 @@ nav {
   cursor: pointer;
   background: transparent;
   color: var(--text);
-  border: 1px solid var(--line);
+  border: var(--border-width) solid var(--line);
   border-radius: 999px;
 }
 [data-theme-js] .theme-toggle {
@@ -187,7 +196,7 @@ nav {
   cursor: pointer;
   font-size: var(--font-size-paragraph);
   color: var(--text);
-  border: 1px solid var(--line);
+  border: var(--border-width) solid var(--line);
   border-radius: 999px;
   padding: 4px 14px;
 }
@@ -205,7 +214,7 @@ nav {
   z-index: 10;
   min-width: 240px;
   background: var(--bg);
-  border: 1px solid var(--line);
+  border: var(--border-width) solid var(--line);
   border-radius: 10px;
   padding: 6px;
 }
@@ -237,7 +246,7 @@ nav {
 }
 .langmenu .req {
   display: block;
-  border-top: 1px solid var(--line);
+  border-top: var(--border-width) solid var(--line);
   margin-top: 6px;
   padding: 9px 10px 5px;
   font-size: var(--font-size-paragraph);
@@ -268,7 +277,7 @@ nav {
 .mt {
   font-size: var(--font-size-paragraph);
   color: var(--sub);
-  border: 1px solid var(--line);
+  border: var(--border-width) solid var(--line);
   border-radius: 6px;
   padding: 6px 10px;
   margin: 0 0 20px;
@@ -289,7 +298,7 @@ nav {
 .btn {
   display: inline-block;
   padding: 10px 18px;
-  border: 1px solid var(--accent);
+  border: var(--border-width) solid var(--accent);
   border-radius: 999px;
   background: var(--accent);
   color: var(--bg);
@@ -313,7 +322,7 @@ nav {
 .talk {
   flex: 0 0 85%;
   scroll-snap-align: start;
-  border: 1px solid var(--line);
+  border: var(--border-width) solid var(--line);
   border-radius: 10px;
   padding: 14px;
   text-decoration: none;
@@ -341,7 +350,7 @@ nav {
 .keywords li {
   margin: 0;
   padding: 4px 12px;
-  border: 1px solid var(--line);
+  border: var(--border-width) solid var(--line);
   border-radius: 999px;
   font-size: var(--font-size-paragraph);
 }
@@ -473,7 +482,7 @@ dl.langs li {
 }
 .post th,
 .post td {
-  border: 1px solid var(--line);
+  border: var(--border-width) solid var(--line);
   padding: 6px 10px;
   vertical-align: top;
   text-align: start;
