@@ -1,0 +1,33 @@
+# Check the built site against the owner's design rules (colours, no shadows or gradients, symbols
+# as SVG, one font stack, labels without punctuation, links to other sites in a new tab and the
+# rest) on every pull request that can change what visitors see. The shared workflow in
+# nguekwang/research-aide does the work (rule: research-aide .claude/rules/design-check.md); the
+# site's settings are in design-check.json.
+name: design
+on:
+  pull_request:
+    paths:
+      [
+        data/**,
+        templates/**,
+        static/**,
+        tools/**,
+        "requirements*.txt",
+        design-check.json,
+        .claude/**,
+        .github/workflows/design.yml,
+      ]
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: design-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  design:
+    uses: nguekwang/research-aide/.github/workflows/design-check.yml@main
+    with:
+      build: |
+        pip install -r requirements.txt
+        python3 tools/build.py
+      site-dir: _site

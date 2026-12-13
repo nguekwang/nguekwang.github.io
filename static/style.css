@@ -5,11 +5,15 @@
 :root {
   /* Lets every engine draw its own parts (scroll bars, the menu's scroll area) in dark mode too. */
   color-scheme: light dark;
+  /* The owner's palette: white, black, one grey (#666666) and the primary colour --accent; the
+     dark theme swaps white and black only (research-aide tools/design-rules.json, look-palette). */
   --accent: #1f3a5f;
-  --text: #1a1a1a;
-  --sub: #5a5a5a;
-  --line: #d6dbe2;
+  --text: #000000;
+  --sub: #666666;
+  --line: #666666;
   --bg: #ffffff;
+  /* The one font stack (look-one-font). */
+  --font: 'Helvetica Neue', Arial, 'Hiragino Sans', 'Noto Sans JP', 'Noto Sans CJK JP', sans-serif;
 }
 /* Dark colours. They apply when the system is dark and the visitor has not picked light
    with the theme toggle, or when the visitor picked dark (data-theme is set by theme.js).
@@ -19,20 +23,20 @@
 }
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme='light']) {
-    --accent: #8fb3e0;
-    --text: #e6e6e6;
-    --sub: #a8a8a8;
-    --line: #34404f;
-    --bg: #12161b;
+    --accent: #1f3a5f;
+    --text: #ffffff;
+    --sub: #666666;
+    --line: #666666;
+    --bg: #000000;
     color-scheme: dark;
   }
 }
 :root[data-theme='dark'] {
-  --accent: #8fb3e0;
-  --text: #e6e6e6;
-  --sub: #a8a8a8;
-  --line: #34404f;
-  --bg: #12161b;
+  --accent: #1f3a5f;
+  --text: #ffffff;
+  --sub: #666666;
+  --line: #666666;
+  --bg: #000000;
   color-scheme: dark;
 }
 * {
@@ -46,8 +50,7 @@ body {
   margin: 0;
   background: var(--bg);
   color: var(--text);
-  font-family:
-    'Helvetica Neue', Arial, 'Hiragino Sans', 'Noto Sans JP', 'Noto Sans CJK JP', sans-serif;
+  font-family: var(--font);
   line-height: 1.65;
   font-size: 16px;
   /* Break a long word or URL (e.g. a source link) instead of letting it widen the page on a phone. */
@@ -68,7 +71,6 @@ nav a {
   color: var(--sub);
 }
 h1 {
-  font-family: Georgia, 'Times New Roman', 'Noto Serif JP', 'Noto Serif CJK JP', serif;
   font-size: 30px;
   line-height: 1.25;
   margin: 0;
@@ -150,8 +152,10 @@ nav {
 [data-theme-js] .theme-toggle {
   display: inline-flex;
 }
-.theme-toggle:hover {
-  background: var(--line);
+@media (hover: hover) {
+  .theme-toggle:hover {
+    background: var(--line);
+  }
 }
 .theme-toggle svg {
   fill: currentColor;
@@ -198,7 +202,6 @@ nav {
   background: var(--bg);
   border: 1px solid var(--line);
   border-radius: 10px;
-  box-shadow: 0 6px 24px rgba(0, 0, 0, 0.12);
   padding: 6px;
 }
 .langmenu ul {
@@ -218,8 +221,10 @@ nav {
   font-size: 14px;
   color: var(--text);
 }
-.langmenu li a:hover {
-  background: var(--line);
+@media (hover: hover) {
+  .langmenu li a:hover {
+    background: var(--line);
+  }
 }
 .langmenu li span {
   font-weight: 600;
@@ -234,9 +239,11 @@ nav {
   color: var(--sub);
   text-decoration: none;
 }
-.langmenu .req:hover {
-  color: var(--accent);
-  text-decoration: underline;
+@media (hover: hover) {
+  .langmenu .req:hover {
+    color: var(--accent);
+    text-decoration: underline;
+  }
 }
 /* dvh follows the visible height when the phone browser's toolbars show or hide (Safari on
    iPhone); browsers without dvh use the vh line. */

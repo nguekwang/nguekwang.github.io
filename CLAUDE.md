@@ -36,6 +36,8 @@ Loaded when Claude works on matching files:
 - `.claude/rules/build-and-ci.md`: `tools/**`, `.github/**`, `requirements*.txt`, `lychee.toml` (build, CI and automated checks)
 - `.claude/rules/measurement.md`: `data/site.yaml`, `templates/page.html.j2`, `static/cv.js`
 
+Design check: `.github/workflows/design.yml` runs the shared design check (`design-check.md` in `research-aide`) on every pull request, with the site's settings in `design-check.json`.
+
 Shared skill (Claude Code does not load it from here; read it before the task):
 
 - `../research-aide/.claude/skills/i18n/SKILL.md`: the steps for adding, changing or removing page text in every language.
