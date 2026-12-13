@@ -16,6 +16,7 @@ All page text lives here as YAML. HTML structure is in `templates/`.
 - `data/translation.yaml`: machine translation settings: model, keys each language writes itself (`own_keys`), and terms kept as written in English (`protected_terms`) (see `writing-style.md`).
 - `data/ai_tools.yaml`: services that read a project's GitHub repository, and each project's public repository (see `projects.md`).
 - `data/posts/<code>/<slug>.md`: blog posts, English first (see below).
+- `data/own-posts/<code>/<slug>.md`: blog posts in one language only (see below).
 
 ## Every language has the same items
 
@@ -52,4 +53,5 @@ All page text lives here as YAML. HTML structure is in `templates/`.
 - English is the source of every post: `data/posts/en/<slug>.md`, with a kebab-case slug, YAML front matter holding only `title` between two `---` lines, and a CommonMark body with tables. Raw HTML is turned off (`markdown()` in `tools/build.py`), so a post cannot bring inline style or script.
 - Every other language has its own copy of every English post at `data/posts/<code>/<slug>.md`, machine-translated by `.github/workflows/translate.yml`, Japanese and Spanish included (the owner's choice for posts). Do not translate posts by hand. `python3 tools/build.py --check` fails when a language lacks a post or has one with no English source.
 - Each language's blog page (`/<lang>/blog/`) lists its posts newest first; each post is at `/<lang>/blog/<slug>/`. A post's date is the date its English file was first committed (from git, never written by hand).
-- Without any post there is no blog: no blog pages and no link to it on the profile page (no empty section).
+- Posts in one language only (the owner's choice, 2026-12-13, for the owner's study notes, published as written): `data/own-posts/<code>/<slug>.md`, same file format, not translated. Such a post is listed and built only for its own language, and its page's language menu, hreflang links and sitemap entry name only that language. This is the one exception to "every language shows the same thing". Its slug differs from every other post's (`python3 tools/build.py --check` fails otherwise), and its date is the date its file was first committed.
+- Without any post in a language there is no blog in that language: no blog pages and no link to it on that language's profile page (no empty section).
