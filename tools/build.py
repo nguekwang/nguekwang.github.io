@@ -9,6 +9,7 @@ All page text lives in YAML under data/:
   data/institutions.yaml  per institution and language: official name or our translation
   data/ai_tools.yaml      services that read a project's GitHub repository, and each project's repository
   data/posts/<code>/<slug>.md  blog posts: YAML front matter (title) and a Markdown body, English first
+  data/own-posts/<code>/<slug>.md  blog posts written in one language only, shown in that language only
 HTML structure lives in templates/. This script only joins the two.
 
 Usage:
@@ -82,6 +83,8 @@ GITHUB_REPO = re.compile(r"[A-Za-z0-9-]+/[A-Za-z0-9._-]+")
 # Blog: the list of posts at /<lang>/<BLOG_SLUG>/, each post at /<lang>/<BLOG_SLUG>/<slug>/.
 BLOG_SLUG = "blog"
 POSTS = os.path.join(DATA, "posts")
+# Posts that exist in one language only (the owner's notes, kept as written): the owner's choice.
+OWN_POSTS = os.path.join(DATA, "own-posts")
 POST_SLUG = re.compile(r"[a-z0-9]+(?:-[a-z0-9]+)*")
 POST_FIELDS = {"title"}
 # Front matter between two "---" lines at the top of a post.
@@ -518,24 +521,66 @@ def load_posts(codes):
             if not os.path.exists(path):
                 errors.append(f"{where}: missing (every language has every English post)")
                 continue
-            parsed = read_post(path)
-            if not parsed:
-                errors.append(f"{where}: starts with front matter between two --- lines")
-                continue
-            meta, body = parsed
-            if set(meta) != POST_FIELDS:
-                errors.append(f"{where}: front matter holds exactly {sorted(POST_FIELDS)}")
-            if not meta.get("title") or not body.strip():
-                errors.append(f"{where}: the title or the body is empty")
-            post["langs"][code] = {"title": meta.get("title"), "body": Markup(md.render(body))}
+            lang, lang_errors = read_post_lang(where, path, md)
+            errors += lang_errors
+            if lang:
+                post["langs"][code] = lang
         posts.append(post)
     for code in codes:
         folder = os.path.join(POSTS, code)
         for name in sorted(os.listdir(folder)) if os.path.isdir(folder) else []:
             if name not in slugs:
                 errors.append(f"data/posts/{code}/{name}: no English post with this name")
+    own, own_errors = load_own_posts(codes, md, {p["slug"] for p in posts})
+    posts += own
+    errors += own_errors
     # Newest first; posts not committed yet (no date) come first, as the newest.
     posts.sort(key=lambda p: p["date"] or datetime.date.max, reverse=True)
+    return posts, errors
+
+
+def read_post_lang(where, path, md):
+    """Return ({title, body}, errors) of one post file in one language."""
+    parsed = read_post(path)
+    if not parsed:
+        return None, [f"{where}: starts with front matter between two --- lines"]
+    meta, body = parsed
+    errors = []
+    if set(meta) != POST_FIELDS:
+        errors.append(f"{where}: front matter holds exactly {sorted(POST_FIELDS)}")
+    if not meta.get("title") or not body.strip():
+        errors.append(f"{where}: the title or the body is empty")
+    return {"title": meta.get("title"), "body": Markup(md.render(body))}, errors
+
+
+def load_own_posts(codes, md, taken):
+    """Return (posts, errors) from data/own-posts/<code>/<slug>.md.
+
+    Each of these posts is in one language only and is shown only on that language's blog.
+    Its slug must differ from every other post's, so a post's address never depends on the language.
+    A post's date is the date its file was first committed.
+    """
+    posts, errors = [], []
+    seen = set(taken)
+    for code in sorted(os.listdir(OWN_POSTS)) if os.path.isdir(OWN_POSTS) else []:
+        if code not in codes:
+            errors.append(f"data/own-posts/{code}/: not a language of the site")
+            continue
+        for name in sorted(os.listdir(os.path.join(OWN_POSTS, code))):
+            where = f"data/own-posts/{code}/{name}"
+            slug, ext = os.path.splitext(name)
+            if ext != ".md" or not POST_SLUG.fullmatch(slug):
+                errors.append(f"{where}: a post is a kebab-case name ending in .md")
+                continue
+            if slug in seen:
+                errors.append(f"{where}: another post has the same name")
+                continue
+            seen.add(slug)
+            lang, lang_errors = read_post_lang(where, os.path.join(OWN_POSTS, code, name), md)
+            errors += lang_errors
+            if lang:
+                date = first_commit_date(os.path.join("data", "own-posts", code, name))
+                posts.append({"slug": slug, "date": date, "langs": {code: lang}})
     return posts, errors
 
 
@@ -655,7 +700,7 @@ def main():
             pubs=publications(site, code, t, pubs),
             names_slug=NAMES_SLUG,
             blog_slug=BLOG_SLUG,
-            posts=posts,
+            posts=[p for p in posts if code in p["langs"]],
             ai_pages=ai_pages,
             project_sites=sites,
             footer_name=site["name"]["ja"] if ja else site["name"]["latin_short"],
@@ -756,7 +801,8 @@ def main():
             project_sites=sites,
         ),
     )
-    subpages = [NAMES_SLUG] + [p["path"] for p in ai_pages.values()] + blog_paths
+    subpages = {path: codes for path in [NAMES_SLUG] + [p["path"] for p in ai_pages.values()]}
+    subpages.update(blog_paths)
     write(
         "sitemap.xml",
         env.get_template("sitemap.xml.j2").render(
@@ -807,22 +853,33 @@ def main():
 
 
 def build_blog(env, site, texts, langs, posts, website_name, date, updated_url):
-    """Write the blog page and every post for each language; return their paths under /<lang>/.
+    """Write the blog page and every post for each language; return {path under /<lang>/: codes}.
 
-    Without posts there is no blog: no pages, and no link to it on the profile page.
+    A language's blog lists the posts it has. A language without posts has no blog: no pages,
+    and no link to it on its profile page. A post's page (and its language menu) exists only in
+    the languages that have the post.
     """
-    if not posts:
-        return []
-    pages = [(BLOG_SLUG, "blog.html.j2", None)] + [
-        (f"{BLOG_SLUG}/{p['slug']}", "post.html.j2", p) for p in posts
+    blog_codes = [c for c in site["languages"] if any(c in p["langs"] for p in posts)]
+    if not blog_codes:
+        return {}
+    pages = [(BLOG_SLUG, "blog.html.j2", None, blog_codes)] + [
+        (
+            f"{BLOG_SLUG}/{p['slug']}",
+            "post.html.j2",
+            p,
+            [c for c in site["languages"] if c in p["langs"]],
+        )
+        for p in posts
     ]
-    for path, template, post in pages:
+    for path, template, post, codes in pages:
         depth = path.count("/") + 1
-        for code in site["languages"]:
+        page_langs = [o for o in langs if o["code"] in codes]
+        for code in codes:
             t = texts[code]
             shown = [
                 dict(p["langs"][code], slug=p["slug"], date_text=post_date(site, code, p["date"]))
                 for p in ([post] if post else posts)
+                if code in p["langs"]
             ]
             name = shown[0]["title"] if post else t["blog_h"]
             title = f"{name} – {site_title(site, texts, code)}"
@@ -831,7 +888,7 @@ def build_blog(env, site, texts, langs, posts, website_name, date, updated_url):
                 os.path.join(code, *path.split("/"), "index.html"),
                 env.get_template(template).render(
                     site=site,
-                    langs=langs,
+                    langs=page_langs,
                     code=code,
                     t=t,
                     posts=shown,
@@ -849,7 +906,7 @@ def build_blog(env, site, texts, langs, posts, website_name, date, updated_url):
                     footer_name=site["name"]["ja"] if code == "ja" else site["name"]["latin_short"],
                 ),
             )
-    return [path for path, _, _ in pages]
+    return {path: codes for path, _, _, codes in pages}
 
 
 def find_chrome():

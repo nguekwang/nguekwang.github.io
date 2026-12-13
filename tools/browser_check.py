@@ -18,8 +18,12 @@ and <out>/summary.md, a table of the problems found (empty when there are none).
 Requests that leave the local server (GoatCounter and other third parties) get an empty answer,
 so the check never counts as a visit and does not log a failed load.
 
+CI runs one engine per job (`--engines <engine>`), so each job stays within the runner's time and
+memory, and then joins the screenshots in a last job (`--compare-only`).
+
 Usage:
   python3 tools/browser_check.py --site _site --out browser-check [--engines chromium firefox webkit]
+  python3 tools/browser_check.py --out browser-check --compare-only
 """
 
 import argparse
@@ -38,6 +42,9 @@ from playwright.sync_api import sync_playwright
 from locations import ROOT
 
 ENGINES = ["chromium", "firefox", "webkit"]
+# Pages checked in one browser context before it is replaced with a fresh one, so the memory an
+# engine keeps for closed pages does not grow with the number of pages on the site.
+PAGES_PER_CONTEXT = 50
 VIEWS = {
     "desktop": {"viewport": {"width": 1280, "height": 800}},
     # A phone: narrow, touch, no hover. Firefox has no mobile emulation in Playwright, so
@@ -172,16 +179,34 @@ def compare(paths, labels, out):
     canvas.save(out)
 
 
+def compare_all(out, shots, engines):
+    """Write compare-<lang>-<view>.png from the screenshots of every engine in `out`."""
+    for path in sorted(shots):
+        lang = path.strip("/")
+        for view in VIEWS:
+            files = [os.path.join(out, f"{e}-{lang}-{view}.png") for e in engines]
+            compare(files, engines, os.path.join(out, f"compare-{lang}-{view}.png"))
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
     ap.add_argument("--site", default="_site")
     ap.add_argument("--out", default="browser-check")
     ap.add_argument("--engines", nargs="+", default=ENGINES, choices=ENGINES)
+    ap.add_argument(
+        "--compare-only",
+        action="store_true",
+        help="only join the screenshots already in --out, from every engine",
+    )
     args = ap.parse_args()
+
+    shots = {f"/{lang}/" for lang in screenshot_langs()}
+    if args.compare_only:
+        compare_all(args.out, shots, ENGINES)
+        return 0
 
     os.makedirs(args.out, exist_ok=True)
     base = serve(args.site)
-    shots = {f"/{lang}/" for lang in screenshot_langs()}
     all_pages = pages(args.site)
     missing = [lang for lang in languages() if f"/{lang}/" not in all_pages]
     failures = [("-", "-", f"/{lang}/", "page was not built") for lang in missing]
@@ -190,8 +215,12 @@ def main():
         for engine in args.engines:
             browser = getattr(pw, engine).launch()
             for view in VIEWS:
-                context = browser.new_context(**context_options(engine, view))
-                for path in all_pages:
+                context = None
+                for i, path in enumerate(all_pages):
+                    if i % PAGES_PER_CONTEXT == 0:
+                        if context:
+                            context.close()
+                        context = browser.new_context(**context_options(engine, view))
                     shot = None
                     if path in shots:
                         shot = os.path.join(args.out, f"{engine}-{path.strip('/')}-{view}.png")
@@ -200,11 +229,8 @@ def main():
                 context.close()
             browser.close()
 
-    for path in sorted(shots):
-        lang = path.strip("/")
-        for view in VIEWS:
-            files = [os.path.join(args.out, f"{e}-{lang}-{view}.png") for e in args.engines]
-            compare(files, args.engines, os.path.join(args.out, f"compare-{lang}-{view}.png"))
+    if len(args.engines) > 1:
+        compare_all(args.out, shots, args.engines)
 
     lines = [
         f"Checked {len(all_pages)} pages x {len(VIEWS)} widths in {', '.join(args.engines)}.",

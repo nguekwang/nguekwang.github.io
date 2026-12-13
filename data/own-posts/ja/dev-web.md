@@ -1,0 +1,123 @@
+---
+title: Web frameworks
+---
+
+Notes on frameworks and meta-frameworks built on JavaScript. This knowledge base builds its own frontend in Vanilla.js, so these are recorded for reference rather than for use.
+
+| File | Framework |
+| --- | --- |
+| `overview.md` | The frontend and backend landscape |
+| `stack.md` | Assembling a stack |
+| `astro.md` | Astro |
+| `svelte.md` | Svelte |
+| `vue.md` | Vue |
+
+---
+
+---
+layout: '@layout/Layout.astro'
+---
+
+## Webアプリ開発の用語、本当に分かってる？
+フロントエンド・バックエンド、ランタイム、フレームワーク、テスト。この界隈は専門用語で溢れている。しかし、これらの言葉を厳密に理解して使ってるだろうか。
+## 理解の鍵はズバリ「スクラッチ開発」にあり
+何事も、その歴史を学ぶ（≒時系列で整理する）とよく理解できることが多い。ここではまず、かつてのWeb開である「スクラッチ開発」を紹介する。
+スクラッチ開発とは、フレームワークなどは使わずに、HTML, CSS, JavaScriptだけでHP全ての機能を作ることだ。これは、今では最早実際の業務では用いられない開発手法だ。また、スクラッチ開発しか行われていない時代には、AJAXという非同期通信パッケージを用いてサーバとデータのやり取りをしていた。
+つまり、スクラッチ開発を行っていた頃は完全にフロントエンドとバックエンドの区別がついていたのだ。
+## 
+Web開発最先端を行っていたかつてのアメリカのエンジニア界隈では、そもそもフロントエンジニアとバックエンドエンジニアは職業からして異なるものだった。
+#### フロントエンジニア
+フロントエンジニアは端的に「デザイナー」だった。基本的に情報をコンピュータの画面で見やすく表示するのが本来の目的であったため、JavaScriptを使うとしても基本的にイベントリスナーや簡単なDOM操作に留まった。
+#### バックエンドエンジニア
+バックエンドエンジニアは端的に「プログラマー」。フロントエンジニアとは対照的に、送られた入力を引数とした関数やデータベース操作のコードをサーバ上で保守管理するのが仕事であった。
+
+これらの対比がはっきりと成立するのも、Webページとサーバの開発手法が根本的に異なったからだ。
+
+## バックエンドもJavaScriptで書くという野心
+遂にNext.jsが登場する。フロントエンジニアは、
+
+---
+
+---
+layout: '@layout/Layout.astro'
+---
+# フレームワーク: Svelte、クラウドサービス: Cloudflare
+```bash:bash
+$ bun create cloudflare@latest . -- --framework=svelte
+```
+# bunの初期化・インストール
+```bash:bash
+$ bun init
+$ bun install
+```
+# ルーティング構造の作成
+```bash:bash
+$ mkdir 1aaa 2bbb 3ccc 4ddd ... Nxxx
+$ for i in {1..N}*; do touch $i/+page.svelte; done
+```
+
+---
+
+# 前提
+## SvelteとSvelteKitの違いは？
+SvelteKitは、ReactにおけるNext.jsであり、Vue.jsにおけるNuxtである。
+## What is Svelte?
+## What is SvelteKit?
+# Step initialization
+`![](https://storage.googleapis.com/zenn-user-upload/d4edff9857e6-20240508.png)`
+
+---
+
+---
+layout: '@layout/Layout.astro'
+---
+# 1 Astro
+## 1.1 プロジェクトを開始する
+```shell:Terminal
+bun create astro@latest
+```
+![](https://storage.googleapis.com/zenn-user-upload/761c68f2f4c8-20240618.png =400x)
+## 1.2 `second-series`ディレクトリに移動する
+```shell:Terminal
+cd second-series
+```
+## 1.3 サーバを起動する
+```shell:Terminal
+bun run dev
+```
+## 1.4 ブラウザで開く
+Astroでは、以下のURLで開くと現段階のサイトの様子を見ることができる。
+http://localhost:4321/
+`![](https://storage.googleapis.com/zenn-user-upload/018b25dc8d48-20240618.png)`
+
+# Flask
+## .1 インストール
+```sh:Terminal
+pip3 install flask
+pip3 install jinja2
+```
+## .2 ディレクトリのセットアップ
+次に、以下のコマンドをターミナルにコピペする。
+```sh:Terminal
+mkdir flaskr && mkdir flaskr/templates && touch flaskr/__init__.py flaskr/main.py
+```
+すると、以下のようなディレクトリ構成ができたはずだ。
+```
+flaskr
+├── __init__.py
+├── main.py
+└── templates
+```
+## .3 `init.py`の中身を書く
+```python:__init__.py
+from flask import Flask
+app = Flask(__name__)
+```
+## .4 `main.py`の中身を書く
+```python:main.py
+from flaskr import app
+
+@app.route('/')
+def index():
+    pass
+```
