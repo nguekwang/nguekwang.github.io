@@ -487,7 +487,6 @@ Perceptron
 
 
 
-[](mailto:Momiyama.miho@gmail.com)
 
 - 単語のベクトル表現
     - 素性関数

@@ -11,6 +11,23 @@ emails:
   # Commit trailers and bots, not personal addresses.
   - noreply@anthropic.com
   - noreply@github.com
+  # Blog posts (the owner's study notes), approved by the owner: addresses quoted from manuals and
+  # examples, and the public contact addresses of a shop and a hall on transcribed flyers.
+  - Info@opticaayora.es
+  - b@rubble.com
+  - foo@bar.ser
+  - foo@bar.service
+  - git-security@googlegroups.com
+  - git@github.com
+  - git@vger.kernel.org
+  - gitster@pobox.com
+  - info@momochi-palace.net
+  - isaacs@github.com
+  - patches@lists.example.org
+  - project@hostname.com
+  - susuzuki_taro@gmail.com
+  - user@1000.service
+  - username@bitbucket.org
 
 # Domains whose addresses are always fine (documentation examples).
 email_domains:
@@ -20,4 +37,34 @@ email_domains:
 
 # Exact strings that look like personal information but are approved or harmless.
 # The owner approved publishing the birth month and year and the home city (not the day).
-strings: []
+strings:
+  # Blog posts (the owner's study notes), approved by the owner.
+  # Public phone numbers of theatres, halls and ticket offices on transcribed flyers.
+  - 03-3315-1804
+  - 03-3351-7265
+  - 03-3477-9999
+  - 03-3490-4949
+  - 03-5410-0978
+  - 03-5432-1515
+  - 0570-02-9999
+  - 0570-08-9999
+  - 0570-084-008
+  - 092-851-4511
+  # Numbers that are not addresses (codes, page numbers, dates) and historical dates.
+  - 11-24-19
+  - 1276年7月27
+  - 1285年11月2
+  - 2-3-15
+  - "2024-08-31"
+  - 3-8-2
+  - 3-83-83
+  - 300-1199
+  # Memory addresses (番地) in programming notes.
+  - 1番地
+  - 2番地
+  - 3 番地
+  - 3番地
+  - 4番地
+  - 5番地
+  - 6番地
+  - 7番地

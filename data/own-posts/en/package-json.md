@@ -97,7 +97,7 @@ I also want to know about initial value
 ### `“author”`
 
 ```json
-"author": "Yu Nai <yunaimatsu@gmail.com> (https://yunaimatsu.io)",
+"author": "Barney Rubble <b@rubble.com> (http://barnyrubble.tumblr.com/)",
 ```
 
 ### `“verson”`
