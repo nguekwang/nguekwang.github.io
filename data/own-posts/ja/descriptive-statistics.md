@@ -65,7 +65,7 @@ Simpson’s paradox
 ### 指数
 
 <aside>
-💡 ある値を基準にして、他の値を基準値に対する**比**で表したもの
+ ある値を基準にして、他の値を基準値に対する**比**で表したもの
 
 異なる時点・地点での数量の比較を
 
@@ -79,7 +79,7 @@ https://ai-trend.jp/basic-study/basic/distribution/
 
 [積率母関数とは？モーメントの求め方も解説 | AVILEN AI Trend](https://ai-trend.jp/basic-study/basic/moment-generating-function/)
 
-↑二級の本の目次
+(以上)二級の本の目次
 
 [３分でわかる！「自由度」の意味（なぜ n-1 なのか）](https://blog.apar.jp/data-analysis/5952/)
 
@@ -89,7 +89,7 @@ https://ai-trend.jp/basic-study/basic/distribution/
     
 
 <aside>
-📖 飛ばしてるけど必ずやりたいこと:確率密度関数の導出
+ 飛ばしてるけど必ずやりたいこと:確率密度関数の導出
 
 </aside>
 
@@ -203,7 +203,7 @@ $\text{Variance}$: どんくらい中心から離れているか
 
 [【完全版】検定方法の選び方｜Staat](https://corvus-window.com/select_hypothesis_testing_by_sanplenum/)
 
-## 統計学は、精緻で美しい道具だ。
+## 統計学は、精緻で美しい道具だ
 
 なぜ「精緻な」をつけたかというと、　「統計学は、単なる道具だ」というと、統計学の基盤をなす数学に対する敬意が欠けると思うからだ。
 
@@ -264,7 +264,7 @@ $\text{Variance}$: どんくらい中心から離れているか
 
 # 1dataset
 
-# 1. Size of data
+# 1 Size of data
 
 沢山のデータがあると一目では何も考察を得ることができません。
 
@@ -380,15 +380,15 @@ $$
 `RANK.AVG()`
 ※2 |  |  |  |  |
 
-# 2. Deviance
+# 2 Deviance
 
-## 2.1. 変動
+## 2.1 変動
 
 |  | Excel | 定義 | メリット | デメリット | 例 |
 | --- | --- | --- | --- | --- | --- |
 | 変動 | `DEVSQ()` | 各データの偏差の2乗、の合計。 |  |  |  |
 
-## 2.2. 分散
+## 2.2 分散
 
 `赤字の関数`では
 
@@ -404,7 +404,7 @@ $$
 - 文字列は0と見做される。
     
     <aside>
-    ❗
+    
     
     この機能のために正しい結果を得られなくなる可能性がある。
     
@@ -425,13 +425,13 @@ $$
 `VARA()` | 引数の数値を正規母集団と見做して**不偏分散**（母集団の分散の推定値）を求める。 |  |  |  |
 
 <aside>
-💡 The `.P` in `VAR.P()` stands for "Population", which means the function calculates the variance for the entire population.
+ The `.P` in `VAR.P()` stands for "Population", which means the function calculates the variance for the entire population.
 
 The `.S` in `VAR.S()` stands for "Sample", which means the function calculates the variance for a sample of the population.
 
 </aside>
 
-## 2.3. 標準偏差
+## 2.3 標準偏差
 
 `赤字の関数`では
 
@@ -447,7 +447,7 @@ The `.S` in `VAR.S()` stands for "Sample", which means the function calculates t
 - 文字列は0と見做される。
     
     <aside>
-    ❗ この機能のために正しい結果を得られなくなる可能性がある。
+    この機能のために正しい結果を得られなくなる可能性がある。
     
     </aside>
     
@@ -470,7 +470,7 @@ The `.S` in `VAR.S()` stands for "Sample", which means the function calculates t
 | --- | --- | --- | --- | --- | --- |
 | 標準偏差 | `AVEDEV()` | データの散らばり具合を表す値。平均偏差が大きいほど散らばり具合が大きい。 |  |  |  |
 
-## 2.5. 四分位数
+## 2.5 四分位数
 
 中央値と同様に、ちょうど良い値がない場合は補間（境界にある2つの値の平均をとること）が行われる。
 
@@ -517,7 +517,7 @@ On the other hand, the standard deviation is calculated by taking the square roo
 
 The primary difference between the two lies in how they handle outliers. The standard deviation is more sensitive to outliers because it squares the differences. This means that a large outlier could significantly affect the standard deviation. The average deviation, by using absolute differences instead of squares, is less influenced by outliers.
 
-# 3. Misc.
+# 3 Misc
 
 ## 歪度・尖度
 
@@ -575,7 +575,7 @@ $$
 
 `![1000010604.png](../images/statistical-relation-between-multiple-variables-1000010604.png)`
 
-# **Quantitative** - **Quantitative**
+# Quantitative - Quantitative
 
 ## Visualization
 
@@ -583,11 +583,11 @@ $$
 
 ## 共分散
 
-# **Quantitative** - **Qualitative**
+# Quantitative - Qualitative
 
 相関比
 
-# **Qualitative** - **Qualitative**
+# Qualitative - Qualitative
 
 クラメールの連関係数
 
@@ -605,7 +605,7 @@ $$
 
 # Pareto chart
 
-→Relative frequency知りたかったら、Pareto chart使う！
+->Relative frequency知りたかったら、Pareto chart使う！
 
 カテゴリを度数が大きい順に並べ、その割合を折れ線グラフで描く。
 

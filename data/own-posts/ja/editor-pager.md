@@ -12,7 +12,7 @@ title: そもそも`cat`すら使いこなせていない!?
 
 
 ## `cat -n` せめて数字は振ろう
-数字を振ることで、ChatGPTに投げるときに "○行目を修正して"などとコミュニケーションがしやすくなる。
+数字を振ることで、ChatGPTに投げるときに "o行目を修正して"などとコミュニケーションがしやすくなる。
 また、エラーコードには大抵、
 > 何行目の何列目(何列目)で起きてます
 
@@ -47,7 +47,7 @@ $ cat -n example.txt
 
 ---
 
-## 1. エディタ比較
+## 1 エディタ比較
 
 ### Summary Table
 
@@ -93,7 +93,7 @@ $ cat -n example.txt
 
 ---
 
-## 2. Neovim 実践コマンド集
+## 2 Neovim 実践コマンド集
 
 ### バッファ一覧 (Drafts)
 
@@ -149,7 +149,7 @@ stdout と stderr の両方をリダイレクトすることで、Neovim の表�
 
 ---
 
-## 3. Neovim 設定リファレンス
+## 3 Neovim 設定リファレンス
 
 ### Contents
 
@@ -506,7 +506,7 @@ gr           →  references (in Telescope)
 
 ---
 
-## 4. init.lua 逐行解説
+## 4 init.lua 逐行解説
 
 ### Line 1: Leader Key
 
@@ -959,7 +959,7 @@ vim.opt.rtp:prepend(lazypath)
 
 ---
 title: "エンジニアなら文章はnanoで書こう"
-emoji: "📑"
+emoji: ""
 type: "tech" # tech: 技術記事 / idea: アイデア
 topics: ['nano', 'vi', 'vim', 'emacs']
 published: false
@@ -969,11 +969,11 @@ published: false
 「文書エディタ」と聞くと、多くの人はMicrosoft Wordやデバイスに元から入っているメモアプリを想像するかもしれません。しかし、これらはごく最近にできたものです。
 元々は**CLI**(真っ黒な画面に白い文字でコードを書くソフト)で文章を書いたり編集したりしていました。それらは、[ビル・ゲイツ](https://en.wikipedia.org/wiki/Bill_Gates)が**GUI**を広めたことであまり使われなくなってしまいました。
 :::message
-### **GUI**とは...
+### GUIとは...
 マウスでアイコンをクリックするだけでコンピュータを使えるようにしたもの。これによって誰でも直感的にコンピュータを操作できるようになり、PCが世界中に広まるきっかけとなった。
 :::
 # マウスでは高速化に限界がある
-**GUI**は、僕が撲滅運動を行なっている**マウスの使用を前提としています😡**。
+**GUI**は、僕が撲滅運動を行なっている**マウスの使用を前提としています**。
 それに対し、**CLIは全てキーボードだけで全てが完結**します。
 つまり、慣れてしまえば**CLIエディタが最も高速化を実現できる**のです。
 
@@ -1045,18 +1045,18 @@ Alt+;	Replay macro
 ### カーソル移動
 |ショートカット|機能|由来・覚え方|
 |---|---|---|
-|←|One character backward
-|→|One character forward
-|Ctrl+←|One word backward
-|Ctrl+→|One word forward
+|<-|One character backward
+|->|One character forward
+|Ctrl+Left|One word backward
+|Ctrl+Right|One word forward
 |Ctrl+A|To start of line
 |Ctrl+E|To end of line
 
 |Ctrl+P|One line up
 |Ctrl+N|One line down
 
-|Ctrl+↑|To previous block
-|Ctrl+↓|To next block
+|Ctrl+Up|To previous block
+|Ctrl+Down|To next block
 
 |Ctrl+Y|One page up
 |Ctrl+V|One page down
@@ -1067,8 +1067,8 @@ Alt+;	Replay macro
 Special movement
 Alt+G    	Go to specified line
 Alt+]	Go to complementary bracket
-Alt+↑	Scroll viewport up
-Alt+↓	Scroll viewport down
+Alt+Up	Scroll viewport up
+Alt+Down	Scroll viewport down
 Alt+<	Switch to preceding buffer
 Alt+>	Switch to succeeding buffer
 
@@ -1113,7 +1113,7 @@ https://www.nano-editor.org/
 ## `cat -n` せめて数字は振ろう
 
 
-数字を振ることで、ChatGPTに投げるときに "○行目を修正して"などとコミュニケーションがしやすくなる。
+数字を振ることで、ChatGPTに投げるときに "o行目を修正して"などとコミュニケーションがしやすくなる。
 また、エラーコードには大抵、
 
 > 

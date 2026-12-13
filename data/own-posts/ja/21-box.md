@@ -18,7 +18,7 @@ title: ボックスモデルとは？ －直感的に
 > 3. カーソルを任意の部分に当てるとHTML/CSSの情報が分かる。
 
 
-#### 「検証」機能を使って様々なサイトのCSSを眺めていると、Web上のパーツは全て長方形だと気づくでしょう。そして、その長方形たちこそが、本稿のテーマである「ボックスモデル」に基づいて設定された長方形たちなのです。
+#### 「検証」機能を使って様々なサイトのCSSを眺めていると、Web上のパーツは全て長方形だと気づくでしょう。そして、その長方形たちこそが、本稿のテーマである「ボックスモデル」に基づいて設定された長方形たちなのです
 
 # ボックスモデルとは？ －理論的に
 次に、下の図を見てください。これは、ボックスモデルと呼ばれるモデルの、各パーツの名称を表したものです。
@@ -38,8 +38,8 @@ title: ボックスモデルとは？ －直感的に
 |border|ボーダー|境界|「ボーダーライン」、「ボーダレスな世界」|
 |margin|マージン|周縁、すみっこ|「マージンを取る」などというが、「周縁、すみっこ」の意味とは異なる...|
 
-💡**覚え方**
-**やめてほしい覚え方**: 内側から**コンテンツ**→**パディング**→**ボーダー**...」と丸暗記すること。
+**覚え方**
+**やめてほしい覚え方**: 内側から**コンテンツ**->**パディング**->**ボーダー**...」と丸暗記すること。
 **本質的な覚え方**:
 - まず、**コンテンツ**という長方形がある
 - 次に、それを囲む**ボーダー**がある
@@ -51,7 +51,7 @@ title: ボックスモデルとは？ －直感的に
 3. パディング
 4. マージン
 
-# 1. コンテンツ
+# 1 コンテンツ
 では早速、コンテンツの設定をしましょう。ボックスモデルで確認すると、以下のオレンジ色の部分に該当します。
 ![](https://storage.googleapis.com/zenn-user-upload/d4783b270fc6-20240513.png =500x)
 
@@ -87,13 +87,13 @@ title: ボックスモデルとは？ －直感的に
 }
 ```
 
-# 2. ボーダー
+# 2 ボーダー
 続いて、ボーダーの設定をしましょう。ボックスモデルで確認すると、以下の緑色の部分に該当します。
 ![](https://storage.googleapis.com/zenn-user-upload/e4634fc393e2-20240505.png =500x)
 ボーダーに関しては、(**2.1.**)スタイル(**2.2.**)太さ(**2.3.**)色の３つの要素を設定できます。
 これら三つは、2.1~2.3
 
-## 2.1. ボーダーのスタイルのみを設定する
+## 2.1 ボーダーのスタイルのみを設定する
 ```css:style.css
 .box {
     /* 辺ごとに分けて設定する */
@@ -106,7 +106,7 @@ title: ボックスモデルとは？ －直感的に
     border-style: TOP RIGHT BOTTOM LEFT;
 }
 ```
-## 2.2. ボーダーの太さのみを設定する
+## 2.2 ボーダーの太さのみを設定する
 ```css:style.css
 .box {
     /* 辺ごとに分けて設定をする */
@@ -119,7 +119,7 @@ title: ボックスモデルとは？ －直感的に
     border-width: TOP RIGHT BOTTOM LEFT;
 }
 ```
-## 2.3. ボーダーの色のみを設定する
+## 2.3 ボーダーの色のみを設定する
 ```css:style.css
 .box {
     /* 辺ごとに異なる設定をする */
@@ -132,7 +132,7 @@ title: ボックスモデルとは？ －直感的に
     border-color: TOP RIGHT BOTTOM LEFT;
 }
 ```
-## 2.４. スタイル・太さ・色を一括で設定する
+## 2.４ スタイル・太さ・色を一括で設定する
 ```css:style.css
 .box {
     /* 辺ごとに分けて設定をする */
@@ -145,7 +145,7 @@ title: ボックスモデルとは？ －直感的に
     border: STYLE WIDTH COLOR;
 }
 ```
-## 2. 【番外編】 角丸を設定する
+## 2 【番外編】 角丸を設定する
 ボーダーは長方形ですが、角に丸みを持たせることもできます。
 丸みの半径を指定することで丸みの程度をカスタマイズできます。
 ```css:style.css
@@ -159,12 +159,12 @@ title: ボックスモデルとは？ －直感的に
     /* 4辺まとめて設定する */
     border-radius: TOP-LEFT TOP-RIGHT BOTTOM-RIGHT BOTTOM-LEFT;
 ```
-## 2. 【番外編】　ボーダーを画像に設定する
+## 2 【番外編】　ボーダーを画像に設定する
 実は、細長い画像をボーダーとして使うこともできます。
 気になる方はこちらをご覧ください。
 https://zenn.dev/yunaimatsu/articles/43adb58779c5c2
 
-# 3. パディング
+# 3 パディング
 そして、パディングの設定をしましょう。ボックスモデルで確認すると、以下のオレンジ色の部分に該当します。
 ![](https://storage.googleapis.com/zenn-user-upload/648d34bcb6d5-20240513.png =500x)
 ```css:style.css
@@ -180,7 +180,7 @@ https://zenn.dev/yunaimatsu/articles/43adb58779c5c2
 }
 ```
 
-# 4. マージン
+# 4 マージン
 最後に、マージンの設定をしましょう。ボックスモデルで確認すると、以下のオレンジ色の部分に該当します。
 ![](https://storage.googleapis.com/zenn-user-upload/648d34bcb6d5-20240513.png =500x)
 ```css:style.css
@@ -230,7 +230,6 @@ p {
     filter: blur();
     filter: brightness();
     filter: contrast();
-    filter: drop-shadow();
     filter: grayscale();
     filter: hue-rotate();
     filter: invert();
@@ -242,7 +241,6 @@ p {
     background-filter: blur();
     background-filter: brightness();
     background-filter: contrast();
-    background-filter: drop-shadow();
     background-filter: grayscale();
     background-filter: hue-rotate();
     background-filter: invert();
@@ -303,7 +301,7 @@ p {
 }
 ```
 
-### 1. Box itself
+### 1 Box itself
 ```css:style.css
 * {
     width: ;
@@ -316,7 +314,7 @@ p {
     min-height: ;
     }
 ```
-### 2. Padding
+### 2 Padding
 パディングの大きさの設定の仕方は2通り。
 1. 四辺ごとに設定する
 ```css:style.css
@@ -334,8 +332,8 @@ p {
     margin: TOP RIGHT BOTTOM LEFT;
     }
 ```
-### 3. Border
-### 4. Margin
+### 3 Border
+### 4 Margin
 マージンの大きさの設定の仕方は2通り。
 1. 四辺ごとに設定する
 ```css:style.css
@@ -354,7 +352,7 @@ p {
     }
 ```
 
-### Each HTML element has its own box model.
+### Each HTML element has its own box model
 Every element in HTML is rendered as a rectangular box, and each box has its own:
 - Content - the actual content (text, images, etc.)
 - Padding - space between the content and border

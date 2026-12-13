@@ -18,13 +18,13 @@ Science Philosophy
 
 音声学とか音楽とかやりたい
 
-→ 波動・振動論
+-> 波動・振動論
 
-→ 運動方程式
+-> 運動方程式
 
-→ 微分方程式
+-> 微分方程式
 
-→微積
+->微積
 
 [FFT（Fast Fourier Transform） | IoT用語辞典 | キーエンス](https://www.keyence.co.jp/ss/general/iot-glossary/fft.jsp)
 
@@ -88,8 +88,8 @@ Astronomy
 場と系
 場は静的になる。
 系は動的になる。
-- 太陽→外的営力→
-- 内的営力が大地形を形成する。
+- 太陽->外的営力->
+- 内的営力が大地形を形成する
 - 
 # 幾何学は目、代数学は手、解析学は脳
 # Index of Blue Chart

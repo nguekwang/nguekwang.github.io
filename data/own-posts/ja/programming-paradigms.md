@@ -33,7 +33,7 @@ console.log(doubledNumbers);  // [2, 4, 6, 8, 10]
 
 `map` メソッドを使うことで、どのように処理するかではなく、何をしたいのかに集中している。
 
-## 1. フィルタリング（配列の中で特定の条件に一致する要素を抽出）
+## 1 フィルタリング（配列の中で特定の条件に一致する要素を抽出）
 
 ### 命令的スタイル
 
@@ -60,7 +60,7 @@ const evenNumbers = numbers.filter(num => num % 2 === 0);
 console.log(evenNumbers);  // [2, 4, 6, 8]
 ```
 
-## 2. 合計の計算
+## 2 合計の計算
 
 ### 命令的スタイル
 
@@ -85,7 +85,7 @@ const sum = numbers.reduce((acc, num) => acc + num, 0);
 console.log(sum);  // 15
 ```
 
-## 3. 配列の要素を並べ替え
+## 3 配列の要素を並べ替え
 
 ### 命令的スタイル
 
@@ -115,7 +115,7 @@ const sortedNumbers = numbers.sort((a, b) => a - b);
 console.log(sortedNumbers);  // [1, 2, 5, 5, 6, 9]
 ```
 
-## 4. 配列の要素を文字列に結合
+## 4 配列の要素を文字列に結合
 
 ### 命令的スタイル
 

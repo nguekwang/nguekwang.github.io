@@ -106,7 +106,7 @@ Oscillation](Oscillation%20and%20Wave%20273db05de86a4d22a66cbe440398a238/Oscilla
 
 # Circle motion
 
-# **角速度と速度を峻別せよ！！**
+# 角速度と速度を峻別せよ！！
 
 - 【大前提】当たり前かもだけど、弧度法とは？
     半径と等しい長さの円弧に対する中心角を1radと定義する。
@@ -132,7 +132,7 @@ Oscillation](Oscillation%20and%20Wave%20273db05de86a4d22a66cbe440398a238/Oscilla
             
             速さとは？
             
-            →単位時間当たりの変位。
+            ->単位時間当たりの変位。
             
             単位時間当たりの弧arcの長さ。
             
@@ -140,7 +140,7 @@ Oscillation](Oscillation%20and%20Wave%20273db05de86a4d22a66cbe440398a238/Oscilla
             
             - 割合θ/360°(度数法)
                 
-                →θ/2π(ラジアン法)
+                ->θ/2π(ラジアン法)
                 
             
             2π・半径・割合
@@ -220,7 +220,7 @@ Oscillation](Oscillation%20and%20Wave%20273db05de86a4d22a66cbe440398a238/Oscilla
             
     - 角振動数angular frequencyとは？
         
-        1s当たりの角の変位→等速円運動に於ける角速度
+        1s当たりの角の変位->等速円運動に於ける角速度
         
         - Displacement xでいうところの何？
             

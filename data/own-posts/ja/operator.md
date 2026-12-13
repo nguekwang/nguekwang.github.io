@@ -683,7 +683,7 @@ Take boolean as operand.
 3. 最後までtruthyがなかった場合は最後のoperandを返す。
 
 <aside>
-💡
+
 
 つまり、返された値がtruthyだったらtrue、falsyだったらfalse。
 

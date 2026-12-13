@@ -266,7 +266,6 @@ p {
 
     background-image: none;
     background-image: url(); /* 複数指定可能。指定した順に一番前に来る。 */
-    background-image: linear-gradient(); /* 複数指定可能。指定した順に一番前に来る。 */
      
     background-repeat: repeat; /* 背景画像を繰り返し表示.はみ出たら切り取る. */
     background-repeat: space; /* 背景画像を繰り返し表示.はみ出ないよう間隔を調整. */
@@ -326,12 +325,6 @@ p {
 
 p {
     text-underline-position: ( auto | under | left | right );
-}
-```
-## かげ
-```css:style.css
-p {
-    text-shadow: X-COR Y-COR WIDTH COLOR;
 }
 ```
 ## スペース、改行

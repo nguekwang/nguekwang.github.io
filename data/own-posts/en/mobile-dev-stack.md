@@ -55,8 +55,8 @@ This page provides a structured overview of the technology stack used in mobile 
 
 **Architecture:**
 
-- Old Architecture: JS ↔ Bridge (JSON serialization) ↔ Native — asynchronous, latency-prone
-- New Architecture (JSI): JS ↔ C++ direct call via JavaScript Interface — synchronous, bridge-free
+- Old Architecture: JS <-> Bridge (JSON serialization) <-> Native — asynchronous, latency-prone
+- New Architecture (JSI): JS <-> C++ direct call via JavaScript Interface — synchronous, bridge-free
 
 **OTA updates:** Only the JS bundle can be updated over-the-air (e.g. via CodePush), bypassing App Store review. Native modules still require a full release.
 
@@ -126,7 +126,7 @@ For teams using non-primary languages or cross-platform frameworks:
 
 This pattern is the standard approach when an SDK does not publish an official wrapper for your framework.
 
-### 1. React Native
+### 1 React Native
 
 ```plain text
 HelloWorld/
@@ -156,7 +156,7 @@ export default function App() {
 
 ---
 
-### 2. Objective-C (iOS Native)
+### 2 Objective-C (iOS Native)
 
 ```plain text
 HelloWorld/
@@ -190,7 +190,7 @@ HelloWorld/
 
 ---
 
-### 3. Swift / SwiftUI (iOS Native)
+### 3 Swift / SwiftUI (iOS Native)
 
 ```plain text
 HelloWorld/
@@ -217,7 +217,7 @@ struct ContentView: View {
 
 ---
 
-### 4. Kotlin / Jetpack Compose (Android Native)
+### 4 Kotlin / Jetpack Compose (Android Native)
 
 ```plain text
 HelloWorld/

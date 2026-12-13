@@ -44,7 +44,7 @@ SPF / DKIM / DMARC のレコードは、**ドメインのネームサーバー�
 - Cloudflare、Amazon Route 53、Google Cloud DNS などの DNS サービス
 - レンタルサーバーに DNS を任せている場合は、そのサーバーのコントロールパネル
 
-> **注意** ▼
+> **注意** 
 > これは Web サイトのホスティング（GitHub Pages など）とは**別の話**です。`yunaimatsu.github.io` のような GitHub Pages のサイトそのものには、メール認証レコードは関係しません。メール認証は「**そのドメインを差出人にしてメールを送る**」場合に必要になります。
 
 レコードを追加する際の共通項目は次の 3 つです。
@@ -85,10 +85,10 @@ v=spf1 include:_spf.google.com ~all
 ```
 
 - `include:` の中身は**使っている送信サービスごとに異なります**。
-  - Google Workspace → `_spf.google.com`
-  - Microsoft 365 → `spf.protection.outlook.com`
-  - SendGrid → `sendgrid.net`
-  - さくらのメール → `_spf.sakura.ne.jp`
+  - Google Workspace -> `_spf.google.com`
+  - Microsoft 365 -> `spf.protection.outlook.com`
+  - SendGrid -> `sendgrid.net`
+  - さくらのメール -> `_spf.sakura.ne.jp`
 - 末尾の指定は次の意味です。
   - `~all`（ソフトフェイル）… 許可外でも拒否せず「怪しい」と印を付ける。**まずはこれが無難**。
   - `-all`（ハードフェイル）… 許可外は明確に拒否。運用が固まってから。
@@ -96,7 +96,7 @@ v=spf1 include:_spf.google.com ~all
 
 ## 3.4　重要なルール
 
-> **SPF レコードは 1 ドメインにつき 1 つだけ** ▼
+> **SPF レコードは 1 ドメインにつき 1 つだけ** 
 > 複数のサービスからメールを送る場合でも、TXT レコードを 2 つ作ってはいけません。`include:` を並べて **1 行にまとめます**。
 >
 > ```
@@ -143,12 +143,12 @@ Google Workspace の場合（TXT）の例：
 
 ## 4.4　設定の流れ（Google Workspace の例）
 
-1. 管理コンソール → アプリ → Google Workspace → Gmail → **メールの認証** を開く
+1. 管理コンソール -> アプリ -> Google Workspace -> Gmail -> **メールの認証** を開く
 2. ドメインを選んで鍵を生成（**DKIM レコードの値**が表示される）
 3. 表示された **ホスト名と値**を DNS に TXT として登録
 4. DNS 反映後、管理コンソールに戻って **「認証を開始」** を押す
 
-> Microsoft 365 や SendGrid など他サービスでも流れは同様で、「**管理画面で鍵を発行 → 提示された値を DNS に登録 → 管理画面側で有効化**」という 3 ステップです。
+> Microsoft 365 や SendGrid など他サービスでも流れは同様で、「**管理画面で鍵を発行 -> 提示された値を DNS に登録 -> 管理画面側で有効化**」という 3 ステップです。
 
 ---
 
@@ -195,7 +195,7 @@ v=DMARC1; p=none; rua=mailto:report@example.com; pct=100; aspf=r; adkim=r
 
 ## 5.4　段階的に厳しくするのが鉄則
 
-> **最初は必ず `p=none` から始めます** ▼
+> **最初は必ず `p=none` から始めます** 
 > いきなり `reject` にすると、設定漏れがあった場合に**正規のメールまで届かなくなる**危険があります。次のように段階を踏みます。
 
 ```mermaid
@@ -281,7 +281,7 @@ nslookup -type=TXT _dmarc.yourdomain.com
 
 ---
 
-> ▼ 印は補足・注意を表します。
+> 印は補足・注意を表します。
 
 
 SMTP

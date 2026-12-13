@@ -16,7 +16,7 @@ title: Amazon Web Services (AWS)
 ---
 
 
-# 1. Purpose
+# 1 Purpose
 
 
 This page provides a structured reference for Amazon Web Services (AWS) — the world's leading cloud computing platform. Services and operations are organised using the **Command Hierarchy schema**: a MECE two-category classification of **meta / config** (platform-level setup and identity) and **manipulation** (resource lifecycle operations split by CRUD). This structure mirrors the template used for CLI tools, adapted for cloud service operations.
@@ -25,7 +25,7 @@ This page provides a structured reference for Amazon Web Services (AWS) — the 
 ---
 
 
-# 2. Service Classification Schema
+# 2 Service Classification Schema
 
 
 ## Top-Level Categories
@@ -51,7 +51,7 @@ This page provides a structured reference for Amazon Web Services (AWS) — the 
 ---
 
 
-# 3. meta / config
+# 3 meta / config
 
 
 Services that configure, secure, and govern the AWS environment itself — not the workloads running within it.
@@ -108,7 +108,7 @@ Services that configure, secure, and govern the AWS environment itself — not t
 ---
 
 
-# 4. manipulation
+# 4 manipulation
 
 
 Services organised by their primary effect on cloud resources.
@@ -300,7 +300,7 @@ Services and operations that **terminate or deprovision** resources.
 ---
 
 
-# 5. Auxiliary Operations
+# 5 Auxiliary Operations
 
 
 The following services do not map cleanly to CRUD on a single resource type. They operate across multiple resource lifecycles or serve as integration and orchestration layers.
@@ -334,7 +334,7 @@ Managed platforms for building and deploying ML models.
 ---
 
 
-# 6. Key Concepts
+# 6 Key Concepts
 
 
 ## Regions and Availability Zones
@@ -363,7 +363,7 @@ All access to AWS resources is governed by **IAM policies**. Always grant the mi
 ---
 
 
-# 7. Common Architectural Patterns
+# 7 Common Architectural Patterns
 
 
 | Pattern         | Key Services                          | Use Case                                           |
@@ -379,7 +379,7 @@ All access to AWS resources is governed by **IAM policies**. Always grant the mi
 ---
 
 
-# 8. Useful Resources
+# 8 Useful Resources
 
 - [AWS Official Documentation](https://docs.aws.amazon.com/)
 - [AWS Well-Architected Framework](https://aws.amazon.com/architecture/well-architected/)
@@ -469,12 +469,12 @@ Initialize / add / upload a resource.
   - `--region <region>` — region to create the bucket in
 
 #### `aws s3 cp <src> s3://<bucket>/<key>`
-  - Copy / **upload** a single object (local→S3, S3→local, S3→S3)
+  - Copy / **upload** a single object (local->S3, S3->local, S3->S3)
   - `--recursive` — copy a whole directory tree
   - `--sse AES256 | aws:kms` — server-side encryption on upload
   - `--sse-kms-key-id <id>` — KMS key for `--sse aws:kms`
   - `--storage-class STANDARD_IA|GLACIER|...` — target storage class
-  - ⚠️ Do **not** pass `--acl public-read` if the object must stay private — omitting it keeps the bucket default (private)
+  - Do **not** pass `--acl public-read` if the object must stay private — omitting it keeps the bucket default (private)
 
 #### `aws s3 sync <src> s3://<bucket>/<prefix>`
   - Upload only changed/new files in a directory (idempotent)
@@ -620,5 +620,5 @@ aws s3 presign s3://my-private-bucket/docs/secret.pdf --expires-in 3600
 ## See also
 
 - `[Amazon Web Services (AWS)](../../../../notion/export/computer-science/amazon-web-services-(aws)/index.md)` — service-level CRUD classification
-- `cli-command-template` skill → *CLI Command Organization Template* — the schema this page follows
+- `cli-command-template` skill -> *CLI Command Organization Template* — the schema this page follows
 - [AWS CLI Command Reference](https://docs.aws.amazon.com/cli/latest/reference/)

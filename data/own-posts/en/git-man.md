@@ -454,7 +454,7 @@ For defining command aliases, see git-config(1) and look for descriptions of ali
 2. commands that interrogate and compare objects
 3. commands that move objects and references between repositories.
 
-### 1. Manipulation commands
+### 1 Manipulation commands
      git-apply(1)
          Apply a patch to files and/or to the index.
 
@@ -515,7 +515,7 @@ For defining command aliases, see git-config(1) and look for descriptions of ali
      git-write-tree(1)
          Create a tree object from the current index.
 
-### 2. Interrogation commands
+### 2 Interrogation commands
      git-cat-file(1)
          Provide contents or details of repository objects.
 
@@ -593,7 +593,7 @@ For defining command aliases, see git-config(1) and look for descriptions of ali
 
      In general, the interrogate commands do not touch the files in the working tree.
 
-### 3. Syncing repositories
+### 3 Syncing repositories
      git-daemon(1)
          A really simple server for Git repositories.
 
@@ -801,7 +801,7 @@ CONFIGURATION MECHANISM
      look like this:
 
          #
-         # A '#' or ';' character indicates a comment.
+         # A '#' or ';' character indicates a comment
          #
 
          ; core variables

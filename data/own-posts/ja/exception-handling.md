@@ -3,7 +3,7 @@ title: Exception handling
 ---
 
 <aside>
-💡
+
 
 It is done to prevent the unfortunate situation where the entire system comes to a halt due to a trivial error.
 

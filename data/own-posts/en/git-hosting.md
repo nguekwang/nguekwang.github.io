@@ -2,7 +2,7 @@
 title: Github
 ---
 
-# GitHub, GitLab, Gitea, Bitbucket, ...知ってる？Gitホスティングサービスとは。
+# GitHub, GitLab, Gitea, Bitbucket, ...知ってる？Gitホスティングサービスとは
 
 GitHubは、作れる。
 bareリポジトリについて
@@ -312,7 +312,7 @@ MECE organization: each command appears in exactly one category.
 
 ---
 
-## 1. Account & Auth
+## 1 Account & Auth
 
 Manage your identity, credentials, and CLI preferences.
 
@@ -344,7 +344,7 @@ Manage your identity, credentials, and CLI preferences.
 
 ---
 
-## 2. Repository
+## 2 Repository
 
 Create, clone, and manage repositories and code snippets.
 
@@ -374,7 +374,7 @@ Create, clone, and manage repositories and code snippets.
 
 ---
 
-## 3. Collaboration
+## 3 Collaboration
 
 Manage pull requests, issues, and labels — the day-to-day review workflow.
 
@@ -414,7 +414,7 @@ Manage pull requests, issues, and labels — the day-to-day review workflow.
 
 ---
 
-## 4. Projects & Organizations
+## 4 Projects & Organizations
 
 Manage GitHub Projects boards and organization membership.
 
@@ -437,7 +437,7 @@ Manage GitHub Projects boards and organization membership.
 
 ---
 
-## 5. CI/CD (GitHub Actions)
+## 5 CI/CD (GitHub Actions)
 
 Manage workflows, runs, caches, and the secrets/variables they consume.
 
@@ -470,7 +470,7 @@ Manage workflows, runs, caches, and the secrets/variables they consume.
 
 ---
 
-## 6. Releases
+## 6 Releases
 
 Publish and distribute versioned artifacts.
 
@@ -487,7 +487,7 @@ Publish and distribute versioned artifacts.
 
 ---
 
-## 7. Developer Environments
+## 7 Developer Environments
 
 Cloud-based development environments.
 
@@ -507,7 +507,7 @@ Cloud-based development environments.
 
 ---
 
-## 8. Discovery & Navigation
+## 8 Discovery & Navigation
 
 Find content and get an at-a-glance overview.
 
@@ -522,7 +522,7 @@ Find content and get an at-a-glance overview.
 
 ---
 
-## 9. Extensibility & API
+## 9 Extensibility & API
 
 Raw API access, extensions, and tooling integration.
 

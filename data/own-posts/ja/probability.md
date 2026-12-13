@@ -70,11 +70,11 @@ $V(X)$の例
     x-axisとy-axisが何を表すかは押さえておく。そこからどういう関数か考えたら導出できる。
     
 
-### 1. Bernoulli Distribution
+### 1 Bernoulli Distribution
 
 The PMF (Probability Mass Function) represents the probability of an event occurring in a single trial.
 
-### 2. Binomial Distribution
+### 2 Binomial Distribution
 
 The PMF (Probability Mass Function) represents the probability of an event occurring $k$ times in $n$ trials.
 
@@ -194,7 +194,7 @@ Probability mass function
 
 the Bernoulli distribution deals with the probability of success in a single trial, whereas the binomial distribution deals with the number of successes in multiple independent trials
 
-Bernoulli distribution → Binomial distribution → Nomial distro → $\chi^{2}$distro → $t$distro → $F$distro
+Bernoulli distribution -> Binomial distribution -> Nomial distro -> $\chi^{2}$distro -> $t$distro -> $F$distro
 
 
 
@@ -228,7 +228,7 @@ $$
 
 # Binomial
 
-## 0. Let $Bin(2n, \frac{1}{2})$.
+## 0 Let $Bin(2n, \frac{1}{2})$
 
 - How to write TeX of matrix
     
@@ -263,7 +263,7 @@ $$
 P(X=k)=\begin{pmatrix}2n\\k\end{pmatrix}(\frac{1}{2})^{2n}\\ \text{where }k=0,1,2,\cdots,2n
 $$
 
-## 1. Make it continuous
+## 1 Make it continuous
 
 $$
 f(x)=\begin{pmatrix}2n\\n+k\end{pmatrix}\begin{pmatrix}\frac{1}{2}\end{pmatrix}^{2n}
@@ -273,7 +273,7 @@ $$
 
 ここで、$x$を標準化する。
 
-## 2. Standardization(わる、ひく)
+## 2 Standardization(わる、ひく)
 
 $$
 V(X)=\frac{n}{2}\\{}\\ \sigma=\sqrt{\frac{n}{2}}
@@ -316,11 +316,11 @@ $$
 P(X=k)=\begin{pmatrix}2n\\k\end{pmatrix}(\frac{1}{2})^{2n}\\ \text{where }k=-n,-n+1,\cdots,-1,0,1,\cdots,n-1,n
 $$
 
-## 3. $\lim\limits_{n\to \infty}$
+## 3 $\lim\limits_{n\to \infty}$
 
 # Standardized binomial
 
-なぜ標準化？$n→\infty$しても、最大値が$0$になるから。
+なぜ標準化？$n->\infty$しても、最大値が$0$になるから。
 
 階段上の連続関数（微分不可能）
 

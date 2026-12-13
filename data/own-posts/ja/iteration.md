@@ -4,7 +4,7 @@ title: Iteration
 
 If iteration did not exist in programming, the approach to writing code would be significantly different, and several implications would arise. Here are some key aspects of how programming might be affected:
 
-### 1. **Increased Code Redundancy**
+### 1 Increased Code Redundancy
 
 - Without loops, tasks that require repetition would have to be coded explicitly for each iteration. This would lead to significant code duplication, making programs longer and harder to maintain.
 - For example, to sum the numbers from 1 to 10, you would need to write out each addition individually:
@@ -23,25 +23,25 @@ sum += 9;
 sum += 10;
 ```
 
-### 2. **Limited Problem-Solving Capabilities**
+### 2 Limited Problem-Solving Capabilities
 
 - Many algorithms and data structures rely on iteration to function effectively, such as searching algorithms (e.g., linear search, binary search) and sorting algorithms (e.g., bubble sort, quicksort).
 - Without iteration, it would be challenging to implement these algorithms, limiting the efficiency and effectiveness of many applications.
 
-### 3. **Increased Complexity in Logic**
+### 3 Increased Complexity in Logic
 
 - The lack of iteration would necessitate more complex control structures to achieve repetitive tasks. Developers might have to rely heavily on recursion, which can lead to additional challenges such as stack overflow if not handled carefully.
 - Recursive functions would need to be carefully designed to avoid excessive memory usage and to ensure that base cases are clearly defined.
 
-### 4. **Inefficient Use of Resources**
+### 4 Inefficient Use of Resources
 
 - Without the ability to iterate, certain tasks would require more computational resources and time. The lack of loops might lead to inefficient algorithms that are not scalable, making it difficult to handle larger datasets or complex operations.
 
-### 5. **More Difficult Maintenance and Readability**
+### 5 More Difficult Maintenance and Readability
 
 - Code without iteration would be more verbose and less readable due to the repetition of similar code blocks. This would make it harder for other developers to understand, maintain, and modify the code.
 
-### 6. **Limited Functionality in User Interfaces**
+### 6 Limited Functionality in User Interfaces
 
 - User interfaces often require dynamic elements that update based on user interactions (e.g., animations, real-time updates). Without iteration, creating responsive and interactive applications would be significantly more complex and cumbersome.
 
@@ -101,7 +101,7 @@ Same as conditional of while-sentence
 Executed after all processes in `{}` are done
 
 <aside>
-⌨️
+⌨
 
 Each parameter can be omitted.
 

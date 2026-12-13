@@ -20,7 +20,7 @@ title: Variable Declaration
     //Here the two variables are defined separately.
     ```
     
-- `var` ↔ `const`&`let`
+- `var` <-> `const`&`let`
     
     `var`: 同じ名前の変数を再定義できてしまう。
     
@@ -48,7 +48,7 @@ title: Variable Declaration
     
     [コラム] なぜ`let`や`const`は追加されたのか？
     
-- `const` ↔ `let`
+- `const` <-> `let`
     
     変数への再代入はという参照透過性(変数の値はfirst-defined-valueと常に同じ)を壊すため、in generalバグを発生させやすい要因。Basically, `const` should be used.
     
@@ -93,7 +93,7 @@ title: Variable Declaration
             `var`による変数の巻き上げの問題については「[関数とスコープ](https://jsprimer.net/basic/function-scope/)」の章で解説します。 そのため、現時点では「`let`は`var`を改善したバージョン」ということだけ覚えておくとよいです。
             
     
-    ほぼ全ケースで`var`は`const`か`let`に置き換えが可能→これから書くコードに対して`var`を使うことは避けるべき。
+    ほぼ全ケースで`var`は`const`か`let`に置き換えが可能->これから書くコードに対して`var`を使うことは避けるべき。
     
     ```jsx
     const variable_band = primary_value;
@@ -151,19 +151,19 @@ title: Variable Declaration
     このように、ECMAScriptでは機能を追加する際にも後方互換性を重視しているため、`var`自体の挙動は変更されませんでした。
     
 
-### 🐍
+### 
 
 ```python
 AAA = BBB
 ```
 
-### ☕️
+### 
 
 ```java
 /type name;/
 ```
 
-## **manner_of_typing**
+## manner_of_typing
 
 **dynamically typed language**
 

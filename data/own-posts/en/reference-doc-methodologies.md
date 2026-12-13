@@ -47,7 +47,7 @@ A methodology for explaining an entire OSS repository's structure: enumerate eve
 
 ### Gold standard — read existing examples first
 
-Before writing a new one, read existing well-formed examples to match structure, tone, and granularity. (Originally: `data-lake/linux/docs/LINUX_REPO_DIRECTORY.md` organized around the OS's foundation→control→support axis, and `data-lake/browser/engines/chromium/CHROMIUM_REPO_DIRECTORY.md` organized around a layered-architecture axis — these lived in a separate personal repo, not this one.)
+Before writing a new one, read existing well-formed examples to match structure, tone, and granularity. (Originally: `data-lake/linux/docs/LINUX_REPO_DIRECTORY.md` organized around the OS's foundation->control->support axis, and `data-lake/browser/engines/chromium/CHROMIUM_REPO_DIRECTORY.md` organized around a layered-architecture axis — these lived in a separate personal repo, not this one.)
 
 ### Output structure (in this order)
 
@@ -81,8 +81,8 @@ Deeper dives into each directory's subdirectories are a **next step**: the first
    git ls-tree HEAD:<dir> | awk '{print $2,$4}' | head # or infer from the directory's contents
    ```
 4. **Choose the grouping axis (MECE)** — pick the one dominant structural axis for the project and partition top-level entries mutually-exclusively and exhaustively along it. Examples:
-   - **Linux kernel**: execution phase × resource domain → common libraries / boot-time execution / always-running (hardware-difference absorbers = resource-domain controllers) / development support
-   - **Chromium**: layered architecture (lower layers don't know about upper ones) → foundation → OS/hardware abstraction → core engine → shared/extensions → product (embedder) / external references / development support
+   - **Linux kernel**: execution phase x resource domain -> common libraries / boot-time execution / always-running (hardware-difference absorbers = resource-domain controllers) / development support
+   - **Chromium**: layered architecture (lower layers don't know about upper ones) -> foundation -> OS/hardware abstraction -> core engine -> shared/extensions -> product (embedder) / external references / development support
    - How to find the axis: look for the dependency backbone ("lower = more generic, upper = more product-specific"), the execution phases, the resource domains, or the layer-separation line ("this is product code / this is foundation"). Always break out a `# 開発・ビルドの支援` (dev/build support) group separately (`build/`, `tools/`, `testing/`, `docs/`, `third_party/`, etc.).
 5. **Articulate sibling boundaries** — for confusable neighboring directories, write `A vs B`: A is ~, B is ~. This is the highest-value part for the reader.
 6. **Classify top-level files** — bundle all files, dotfiles included, by function: build system / ownership & review governance / presubmit-CI / project management & licensing / static analysis & code style / Git & tooling control.

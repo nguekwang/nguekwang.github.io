@@ -6,7 +6,7 @@ Reading DVDs (and possibly CDs or Blu-rays) on **Arch Linux** requires a few pac
 
 ---
 
-## ✅ 1. **Install Required Packages**
+## 1 Install Required Packages
 
 ### For general DVD/CD/Blu-ray support:
 
@@ -14,7 +14,7 @@ Reading DVDs (and possibly CDs or Blu-rays) on **Arch Linux** requires a few pac
 sudo pacman -S dvd+rw-tools cdrtools cdrdao
 ```
 
-### For **mounting and accessing data discs** (e.g. CD-ROMs or data DVDs):
+### For mounting and accessing data discs (e.g. CD-ROMs or data DVDs):
 
 ```bash
 sudo pacman -S udftools
@@ -22,7 +22,7 @@ sudo pacman -S udftools
 
 ---
 
-## ✅ 2. **Install Media Playback Tools (for Video DVDs or Blu-rays)**
+## 2 Install Media Playback Tools (for Video DVDs or Blu-rays)
 
 ### VLC (most common video player):
 
@@ -40,7 +40,7 @@ These are needed especially for commercial DVDs which are encrypted (most movie 
 
 ---
 
-## ✅ 3. **Mounting Discs**
+## 3 Mounting Discs
 
 Once inserted, the system usually mounts them automatically under `/run/media/$USER/` if you're using a desktop environment like GNOME or KDE.
 
@@ -54,7 +54,7 @@ Replace `/dev/sr0` with the correct device if needed (`lsblk` or `dmesg | tail` 
 
 ---
 
-## ✅ 4. **Play DVD (video)**
+## 4 Play DVD (video)
 
 Just open VLC and choose:
 
@@ -76,7 +76,7 @@ vlc dvd://[device]@1:2
 
 ---
 
-## ✅ 5. **For Blu-ray Support**
+## 5 For Blu-ray Support
 
 This is more complicated due to DRM, but basic (unencrypted) discs may work.
 
@@ -99,7 +99,7 @@ And then:
 
 ---
 
-## ✅ 6. **Copy or Rip Media**
+## 6 Copy or Rip Media
 
 * **dd** for raw ISO image:
 
@@ -115,7 +115,7 @@ sudo pacman -S k3b
 
 ---
 
-## ✅ 7. **Troubleshooting**
+## 7 Troubleshooting
 
 * Check your user is in the `optical` group:
 
@@ -128,7 +128,7 @@ sudo usermod -aG optical $USER
 
 ---
 
-## 🔁 Optional: Enable Auto-mounting (if needed)
+##  Optional: Enable Auto-mounting (if needed)
 
 Install and enable `udisks2` or use a DE that manages automount (GNOME, KDE, etc.).
 

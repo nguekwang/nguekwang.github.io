@@ -6,7 +6,7 @@ A recurring, cumulative note on where new AI models, agentic CLI harnesses, MCP 
 
 Last scan: 2026-09-30
 
-## 1. Foundation Models
+## 1 Foundation Models
 
 ### 2026-09-30
 - **Official, per-lab**: [Anthropic Newsroom](https://www.anthropic.com/news) (blog + API changelog + model card, three-point pattern repeated at OpenAI/Google DeepMind/Meta/Mistral/xAI/DeepSeek/Qwen). [official]
@@ -18,7 +18,7 @@ Last scan: 2026-09-30
 - **Earliest signal**: [LMArena](https://arena.ai/) (formerly LMSYS Chatbot Arena) — anonymous new models often appear here before an official announcement. [aggregator]
 - Not verified this pass: r/LocalLLaMA, lab Discords, vLLM/SGLang model-support PRs as an early-signal channel — plausible but not source-confirmed.
 
-## 2. Agentic CLI Harnesses
+## 2 Agentic CLI Harnesses
 
 ### 2026-09-30
 - **opencode** — SST, OSS terminal coding agent. Site: [opencode.ai](https://opencode.ai/); repo `opencode-ai/opencode`, 165k+ stars, MIT. Distributed via curl/npm/Homebrew/Scoop/Chocolatey. [official]
@@ -31,7 +31,7 @@ Last scan: 2026-09-30
 - **Update tracking**: [claudeupdates.dev](https://www.claudeupdates.dev/) — unofficial but has RSS/search. [community]
 - Not yet confirmed: individual official channels for Cursor CLI, Cline, Aider, Continue.dev, Windsurf; AUR availability beyond Claude Code.
 
-## 3. MCP Servers & Connectors
+## 3 MCP Servers & Connectors
 
 ### 2026-09-30
 - **Official registry**: [registry.modelcontextprotocol.io](https://registry.modelcontextprotocol.io/) (repo `modelcontextprotocol/registry`) — metadata-only meta-registry; actual packages live on npm/PyPI/container registries. Anthropic donated MCP itself to the new **Agentic AI Foundation** in 2026, which now governs it ([announcement](https://www.anthropic.com/news/donating-the-model-context-protocol-and-establishing-of-the-agentic-ai-foundation)). Official reference servers: `github.com/modelcontextprotocol/servers`. [official]
@@ -42,7 +42,7 @@ Last scan: 2026-09-30
 - Not yet checked: this repo's currently configured MCP servers against the above directories for overlap/gaps — do this comparison on the first real `/scan-ecosystem` run.
 - Not found this pass: ChatGPT connector directory, Microsoft Copilot Studio connector list.
 
-## 4. Extensions (browser / editor / shell / IME / WM)
+## 4 Extensions (browser / editor / shell / IME / WM)
 
 ### 2026-09-30
 - **Browser**: Chrome Web Store, Mozilla AMO — both vendor-official, the only ones worth trusting; unofficial archive/alternative stores exist but are security-risk territory, not recommended. [official]

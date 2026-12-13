@@ -109,7 +109,7 @@ The account database — who may exist on this system.*
 | `/etc/fstab` | Static mount table — which devices mount where at boot |
 | `/etc/crypttab` | Encrypted block devices to unlock/map at boot (LUKS volumes) |
 | `/etc/cryptsetup-keys.d/` | Key files for automated LUKS unlock |
-| `/etc/mtab` | Symlink → `/proc/mounts` (live view of current mounts) |
+| `/etc/mtab` | Symlink -> `/proc/mounts` (live view of current mounts) |
 | `/etc/mke2fs.conf` | Defaults for `mkfs.ext2/3/4` (block size, features, reserved blocks) |
 | `/etc/e2scrub.conf` | Ext4 online scrub schedule configuration |
 | `/etc/mdadm.conf` | Software RAID (md) array definitions and monitoring |
@@ -191,10 +191,10 @@ The account database — who may exist on this system.*
 | `/etc/host.conf` | Legacy resolver library behavior (ordering, multi-homed) |
 | `/etc/gai.conf` | `getaddrinfo()` address-family preference ordering (IPv4 vs IPv6) |
 | `/etc/netconfig` | RPC transport binding (used by Sun RPC/NFS) |
-| `/etc/protocols` | IP protocol number → name mapping (`/etc/protocols 6 tcp`) |
+| `/etc/protocols` | IP protocol number -> name mapping (`/etc/protocols 6 tcp`) |
 | `/etc/rpc` | RPC program numbers (used by NFS, NIS, etc.) |
-| `/etc/services` | TCP/UDP port number → service name mapping |
-| `/etc/ethertypes` | Ethernet frame type number → name mapping |
+| `/etc/services` | TCP/UDP port number -> service name mapping |
+| `/etc/ethertypes` | Ethernet frame type number -> name mapping |
 | `/etc/NetworkManager/NetworkManager.conf` | NetworkManager global configuration |
 | `/etc/NetworkManager/system-connections/` | Saved Wi-Fi/ethernet connection profiles |
 | `/etc/NetworkManager/conf.d/` | Drop-in NM configs |
@@ -373,8 +373,8 @@ The account database — who may exist on this system.*
 | `/etc/wgetrc` | wget default options (proxy, timeout, retries) |
 | `/etc/rsyncd.conf` | rsync daemon module definitions and ACLs |
 | `/etc/man_db.conf` | man-db manual page database paths and caching behavior |
-| `/etc/mailcap` | MIME type → handler program registry (used by `run-mailcap`, mutt, etc.) |
-| `/etc/mime.types` | File extension → MIME type mapping |
+| `/etc/mailcap` | MIME type -> handler program registry (used by `run-mailcap`, mutt, etc.) |
+| `/etc/mime.types` | File extension -> MIME type mapping |
 | `/etc/xml/` | XML catalog — maps public XML DTD identifiers to local paths |
 | `/etc/ImageMagick-7/` | ImageMagick security policy, resource limits, codec delegates |
 | `/etc/dcmtk/` | DCMTK DICOM medical imaging toolkit configuration |

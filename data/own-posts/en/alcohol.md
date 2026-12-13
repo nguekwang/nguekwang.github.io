@@ -24,7 +24,7 @@ The document holds one axis per level.
 Mixer, serving style, and strength vary independently of production class, so
 they appear as separate cross axes at the end rather than as deeper levels.
 
-## 1. Fermented Drinks
+## 1 Fermented Drinks
 
 Fermented drinks are defined by their sugar source, because the feedstock is
 what survives into the flavor. Grain must be saccharified first; fruit and the
@@ -41,7 +41,7 @@ remaining sugar sources ferment directly.
 | Mead | Honey | 8 to 18 | Oldest attested class |
 | Pulque | Agave sap | 4 to 6 | Unaged, distills into mezcal |
 
-## 2. Distilled Drinks
+## 2 Distilled Drinks
 
 Distillation concentrates ethanol and volatile flavor. Categories are not
 defined on one criterion, so level 2 splits by which criterion defines them.
@@ -78,7 +78,7 @@ otherwise appear twice.
 | Aquavit | Caraway or dill | 40 | Scandinavian |
 | Absinthe | Wormwood, anise, fennel | 45 to 74 | Served diluted over sugar |
 
-## 3. Compounded Drinks
+## 3 Compounded Drinks
 
 A compounded drink takes a finished base and adds flavor, sugar, or spirit.
 Level 2 splits by what is added.
@@ -114,7 +114,7 @@ Spirit plus flavor plus sugar. The flavor source gives the subdivision.
 Cream and egg liqueurs carry dairy solids, so they curdle against acid. Keep
 them away from citrus and pair them with milk, coffee, or cola instead.
 
-## 4. Cocktails
+## 4 Cocktails
 
 A cocktail is a base alcohol plus one or more modifiers. Classify it by its
 base, on the same axis as above. Where a drink carries two alcohols, the base
@@ -230,7 +230,7 @@ Melon Milk. Knowing the convention replaces memorizing the list.
 | American Lemonade | Lemonade with red wine floated on top |
 | Mimosa | Sparkling wine, orange juice |
 
-## 5. Cross Axes
+## 5 Cross Axes
 
 ### 5.1 Mixer
 

@@ -25,11 +25,11 @@ A fact cannot be recorded until another, unrelated fact exists to accompany it i
 
 Normalization uses dependency theory as its analytical tool — identifying which structural dependencies cause redundancy, then decomposing the relation to remove them.
 
-### Functional dependency (X → Y)
+### Functional dependency (X -> Y)
 
 A set of attributes X functionally determines Y if every tuple with the same value of X also has the same value of Y. Functional dependencies are the basis for 1NF through BCNF.
 
-### Multivalued dependency (X ↠ Y)
+### Multivalued dependency (X ->> Y)
 
 X multidetermines Y if the set of Y-values associated with any X-value is independent of all other attributes in the relation. Multivalued dependencies are the basis for 4NF.
 
@@ -99,7 +99,7 @@ Imagine `EmployeeID → DepartmentID → DepartmentName`. Here `DepartmentName` 
 ### BCNF — Boyce–Codd Normal Form
 
 
-For every non-trivial functional dependency X → Y, X must be a superkey — no exceptions.
+For every non-trivial functional dependency X -> Y, X must be a superkey — no exceptions.
 
 <details>
 <summary>Breaking it down</summary>
@@ -118,7 +118,7 @@ No non-trivial multivalued dependency exists unless its determinant is a superke
 <details>
 <summary>Breaking it down</summary>
 
-A multivalued dependency (X ↠ Y) means the set of Y-values for a given X is completely independent of every other attribute. Consider `(Employee, Skill, Language)` where an employee can have any combination of skills and languages, with neither list depending on the other. Storing all `(Skill, Language)` pairs per employee creates redundant rows even though no functional dependency is broken. 4NF says: split independent multi-valued facts into separate tables — `(Employee, Skill)` and `(Employee, Language)`.
+A multivalued dependency (X ->> Y) means the set of Y-values for a given X is completely independent of every other attribute. Consider `(Employee, Skill, Language)` where an employee can have any combination of skills and languages, with neither list depending on the other. Storing all `(Skill, Language)` pairs per employee creates redundant rows even though no functional dependency is broken. 4NF says: split independent multi-valued facts into separate tables — `(Employee, Skill)` and `(Employee, Language)`.
 
 
 </details>
@@ -190,7 +190,7 @@ Relationship: **Natural key** and **Surrogate key** are MECE — every key is ei
 
 ## Mathematical Exposition
 
-## 0. Mathematical Foundations
+## 0 Mathematical Foundations
 
 
 ### 0.1 Formal Definition of a Relation
@@ -435,7 +435,7 @@ Given $R = \{A, B, C\}$ with candidate keys $\{A,B\}$ and $\{B,C\}$, and $A \rig
 - $A$ is not a superkey: $A^+ = \{A,C\} \neq R$
 - $C$ is a prime attribute: it belongs to candidate key $\{B,C\}$
 
-→ **Satisfies 3NF** ($C$ is prime) / **Violates BCNF** ($A$ is not a superkey)
+-> **Satisfies 3NF** ($C$ is prime) / **Violates BCNF** ($A$ is not a superkey)
 
 
 $\text{BCNF} \subsetneq \text{3NF}$

@@ -7,7 +7,7 @@ layout: '@layout/Layout.astro'
 ```
 
 ## 概念設計(3-Step Database Design Process)
-現実世界→（データ構造抽出、モデル化）→概念モデル
+現実世界->（データ構造抽出、モデル化）->概念モデル
 This step involves creating a high-level data model that captures the main entities, attributes, and relationships in the database
 **Entity-Relationship (ER) diagram**を作る概念データモデルの作成
 実世界のデータをその意味や関係を崩さず。
@@ -17,12 +17,12 @@ This step involves creating a high-level data model that captures the main entit
 概念データモデルの作成は、実世界のデータをその意味や関係を崩さずに行う。対応関係と主キー・外部キーの設計はここで固める。
 
 ## 論理設計
-概念モデル→データベースで表現可能な形式にする→論理モデル
+概念モデル->データベースで表現可能な形式にする->論理モデル
 The logical design step refines the conceptual model into a logical schema. This schema is a detailed representation that includes table structures, primary and foreign keys, normalization of the database, and constraints but still remains independent of the specific database management system (DBMS) or physical considerations. The logical design is aligned with the **Conceptual Schema (Logical Level)**, similar to the conceptual design, but goes deeper into defining the logical details.
 ### 正規化
 
 ## 物理設計
-論理モデル→実装する具体的な設計→物理モデル
+論理モデル->実装する具体的な設計->物理モデル
 In the physical design step, the logical schema is transformed into a physical schema that defines how the data will be stored in a specific DBMS. This includes decisions on file organization, indexing strategies, partitioning, clustering, and other performance optimization techniques. The physical design corresponds to the **Internal Schema (Physical Level)** of the 3-layer schema architecture.
 
 # 3-layer schema architecture

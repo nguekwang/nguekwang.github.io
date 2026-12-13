@@ -12,13 +12,13 @@ ITの分野では、オブジェクト指向プログラミングにおけるオ
 
 コンストラクタ
 
-**データ中心アプローチ（DOA）：考える優先順位が「データ」→「処理」**
+**データ中心アプローチ（DOA）：考える優先順位が「データ」->「処理」**
 
-**プロセス中心アプローチ（POA）：考える優先順位が「処理」→「データ」**
+**プロセス中心アプローチ（POA）：考える優先順位が「処理」->「データ」**
 
 通常、アプリケーション設計とデータベース設計は同時並行で行われます。今回は、きれいなデータベース設計を行うためのデータモデリングについて“王道”と“実際”という観点から解説しました。
 
-ツールの登場が“王道”の手順を変えることはままあります。例えば、昔の会計では仕訳入力→仕訳帳→総勘定元帳→試算表→精算表→決算書という手順が王道で、簿記試験でもこれに沿った問題が出ていました。でも会計システムの登場により、仕訳入力するだけで、必要に応じて各種の帳票がさっと出力できるようになっています。
+ツールの登場が“王道”の手順を変えることはままあります。例えば、昔の会計では仕訳入力->仕訳帳->総勘定元帳->試算表->精算表->決算書という手順が王道で、簿記試験でもこれに沿った問題が出ていました。でも会計システムの登場により、仕訳入力するだけで、必要に応じて各種の帳票がさっと出力できるようになっています。
 
 システムを積極的に活用して業務効率を飛躍的に上げる、現代のエンジニアにとってそんなスキルも重要なのだと思います。
 
@@ -56,7 +56,7 @@ web developmentのback-endとして`rails-like`な言語・プラットフォー
 | --- | --- | --- |
 | 実行速度 | 高速 | やや遅い |
 | ライブラリの種類 | 限定的 | 非常に豊富 |
-| 外部連携 | ◎ | △ |
+| 外部連携 | | ^ |
 - 引数の評価のタイミング(非正格関数 or 正格関数)
     
     [正格関数と非正格関数について - ogxwx’s blog](https://ogxwx.hatenablog.com/entry/2019/05/18/183427)
@@ -77,8 +77,8 @@ web developmentのback-endとして`rails-like`な言語・プラットフォー
 プログラミングは、実際に手を動かしてみないと分からない要素が多いのは事実だ。とはいえ、「インタプリタ」と「コンパイラ」の用語の説明は、全く難しい話ではない。なのに、日本人テックブロガーは「もっと厳密にはこういう仕組みで動いてて...」という初心者が全く欲していない情報まで付け加えてしまう。簡潔に「インタプリタはこう！」「コンパイラはこう！」と言い切った文献は見つけられなかった。
 
 ## ズバリ結論
-インタプリタ→翻訳と実行を**同時に**行う。
-コンパイラ→翻訳と実行を**分けて**行う。
+インタプリタ->翻訳と実行を**同時に**行う。
+コンパイラ->翻訳と実行を**分けて**行う。
 これだけだ。
 #### インタプリタ言語
 例えばPythonは、Visual Studio Codeの実行ボタンを押したり、ターミナルで`python3 main.py`と打つだけで実行される。実はこの時、Pythonから機械が理解できる「機械語」への**翻訳**と、**実行**を同時に行ってくれているのだ。
@@ -90,43 +90,43 @@ web developmentのback-endとして`rails-like`な言語・プラットフォー
 ## インタプリタ言語とコンパイラ言語で"Hello World!"を表示させてみよう
 これを実感してもらうために、インタプリタ言語であるShellと、コンパイラ言語であるC言語で"Hello World!"を表示させてみる。この二つにした理由は、ほとんど環境構築をせずに実行できるからだ。
 
-#### 0. ターミナルを開く
+#### 0 ターミナルを開く
 ターミナルの開き方が分からない人は、以下の記事でできるようになっておいてほしい。
 https://qiita.com/yunaimatsu/items/ef407e1325e0f537d0a0
 
-#### 1. 必要なファイル等を作る。
+#### 1 必要なファイル等を作る
 * Bash（インタプリタ言語）用のフォルダを作る。
 * そのフォルダの中に`hello_world.sh`というファイルを作る（Windowsは`hello_world.bat`というファイルを作る）。
 * C言語（コンパイラ言語）用のフォルダを作る。
 * そのフォルダの中に`hello_world.c`というファイルを作る。
 
-これらの作業を一発でするためには、↓このコマンドをターミナルにコピペして`Enter`。
+これらの作業を一発でするためには、(以下)このコマンドをターミナルにコピペして`Enter`。
 
-↓**Mac, Linux**用
+(以下)**Mac, Linux**用
 ```
 mkdir bash c && touch bash/hello_world.sh c/hello_world.c
 ```
-↓**Windows**用
+(以下)**Windows**用
 ```
 mkdir bash; mkdir c; New-Item -ItemType file -Path bash/hello_world.bat; New-Item -ItemType file -Path c/hello_world.c
 ```
-### 2. インタプリタ言語で"Hello World!"
+### 2 インタプリタ言語で"Hello World!"
 まず、**翻訳**と**実行**を同時にやってくれるインタプリタ言語で"Hello World!"を表示させよう。
 * ①`bash`フォルダの中の、`hello_world.sh`（Windowsの人は`hello_world.bat`）を開く。
 `![image.png](https://qiita-image-store.s3.ap-northeast-1.amazonaws.com/0/3629535/8090f51b-1fed-1a8a-22fe-fef3778e2690.png)`
-* ➁Hello World!を表示させるコードをコピペ
+* (2)Hello World!を表示させるコードをコピペ
 
-↓**Mac, Linux**用コード
+(以下)**Mac, Linux**用コード
 ```
 
 ```
-↓**Windows**用コード
+(以下)**Windows**用コード
 ```
 @echo off
 echo Hello World!
 ```
 
-### 3. コンパイル言語で"Hello World!"
+### 3 コンパイル言語で"Hello World!"
 * `bash`フォルダの中の、`hello_world.c`を開く。
 `![image.png](https://qiita-image-store.s3.ap-northeast-1.amazonaws.com/0/3629535/8090f51b-1fed-1a8a-22fe-fef3778e2690.png)`
 * Hello World!を表示させるコードをコピペ
@@ -139,7 +139,7 @@ int main() {
 }
 ```
 
-## Linuxを使おう、英語のテックブログやGithub CopilotなどのAIでプログラミングを学ぶようにしよう。
+## Linuxを使おう、英語のテックブログやGithub CopilotなどのAIでプログラミングを学ぶようにしよう
 
 A conceptual comparison of two foundational paradigms in data modeling, with focus on structure, philosophy, and practical trade-offs.
 
@@ -159,7 +159,7 @@ A conceptual comparison of two foundational paradigms in data modeling, with foc
 
 ---
 
-## 1. Relational Model
+## 1 Relational Model
 
 ### Core Philosophy
 
@@ -171,7 +171,7 @@ The relational model treats all data as **relations** — two-dimensional tables
 - **Schema-first design**: Structure is defined before data is stored.
 - **Declarative querying**: SQL lets you specify *what* you want, not *how* to retrieve it.
 - **Referential integrity**: Relationships are enforced via foreign key constraints.
-- **Normalization**: Data is decomposed to minimize redundancy (1NF → BCNF).
+- **Normalization**: Data is decomposed to minimize redundancy (1NF -> BCNF).
 
 ### Strengths
 
@@ -188,7 +188,7 @@ The relational model treats all data as **relations** — two-dimensional tables
 
 ---
 
-## 2. Object-Oriented Model
+## 2 Object-Oriented Model
 
 ### Core Philosophy
 
@@ -218,7 +218,7 @@ The object-oriented data model stores data as **objects** — the same construct
 
 ---
 
-## 3. The Impedance Mismatch Problem
+## 3 The Impedance Mismatch Problem
 
 One of the most practically important differences is the **object-relational impedance mismatch** — the friction that arises when an application written in an OOP language (Python, Java, etc.) interacts with a relational database.
 
@@ -234,7 +234,7 @@ ORMs (Object-Relational Mappers) like **SQLAlchemy**, **Django ORM**, and **Hibe
 
 ---
 
-## 4. Object-Relational Model (Hybrid)
+## 4 Object-Relational Model (Hybrid)
 
 Modern relational databases have adopted features from the object-oriented world, giving rise to the **object-relational model**:
 
@@ -245,7 +245,7 @@ This hybrid approach allows structured querying via SQL while supporting richer,
 
 ---
 
-## 5. When to Use Which
+## 5 When to Use Which
 
 | Use Case | Recommended Model |
 | --- | --- |

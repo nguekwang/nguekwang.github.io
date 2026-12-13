@@ -78,7 +78,7 @@ WITH clause   →  Pre-processing layer (define named intermediate tables)
 Both CTEs and subqueries allow a query to be embedded within another query. They differ across four dimensions.
 
 
-## 1. Readability
+## 1 Readability
 
 
 Subqueries nest inside the main query and must be read from the inside out. CTEs are declared before the main query and read from top to bottom, matching the natural order of the processing steps.
@@ -119,7 +119,7 @@ WHERE avg_amount > 1000;
 **Winner: CTE**
 
 
-## 2. Reusability
+## 2 Reusability
 
 
 A subquery is anonymous and inline — if the same logic is needed twice within the same query, it must be written twice. A CTE is named and can be referenced any number of times within the same query.
@@ -128,7 +128,7 @@ A subquery is anonymous and inline — if the same logic is needed twice within 
 **Winner: CTE**
 
 
-## 3. Performance
+## 3 Performance
 
 
 Subqueries are fully visible to the query optimizer and can be inlined and optimized together with the main query. CTEs introduce an optimization boundary in some engines.
@@ -158,7 +158,7 @@ When the same CTE is referenced multiple times, `MATERIALIZED` can reduce total 
 **Winner: case-by-case**
 
 
-## 4. Placement and Capabilities
+## 4 Placement and Capabilities
 
 
 Subqueries can appear inside `WHERE`, `FROM`, or `SELECT`. CTEs must be declared before the main query and cannot be defined inline. However, CTEs uniquely support recursive queries via `WITH RECURSIVE`, which subqueries cannot express.

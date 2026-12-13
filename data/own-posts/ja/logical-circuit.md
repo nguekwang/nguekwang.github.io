@@ -119,13 +119,13 @@ In summary, semiconductors are the foundation material that allows ICs to be cre
 順序回路では、出力が現在の入力と過去の入力（状態）どちらもに依存する。
 
 
-### Applications: Used in creating memory elements, control systems, and for implementing complex digital behaviors.
+### Applications: Used in creating memory elements, control systems, and for implementing complex digital behaviors
 
 
 In your hardware-home.md file, while feedback loops aren't explicitly mentioned, they are implicit in the sequential circuits like registers and counters that are listed under the logic circuit section.
 
 
-### 組み合わせ回路にはフィードバックループがないが、順序回路は大抵フィードバックパスがあり、アウトプットがインプットとして使われる。
+### 組み合わせ回路にはフィードバックループがないが、順序回路は大抵フィードバックパスがあり、アウトプットがインプットとして使われる
 
 
 ### Timing:
@@ -164,7 +164,7 @@ Stability: Proper design is crucial to avoid unstable oscillations or race condi
 
 ## combinational circuits
 
-## **回路ゲートLogic Gates**
+## 回路ゲートLogic Gates
 
 根本的なNOT, AND, ORの三つ。その中でもとりわけNOTが特別な存在。NOTはANDとORにくっついて**N**ANDや**N**ORを形成する。
 
@@ -354,25 +354,25 @@ $$
 最大出力は$1+1=11$である。よって、出力は2つでも大丈夫。
 
 
-### **Registers**
+### Registers
 
 - **Definition**: Registers are small storage devices that hold data. They are made up of a group of flip-flops, each storing a single bit of information.
 - **Function**: Registers temporarily hold data, such as the intermediate results of computations, instructions, or addresses. They are a fundamental component in the architecture of CPUs and other digital systems.
 - **Types**: Common types include data registers, address registers, and special-purpose registers like instruction registers.
 
-### **Counters**
+### Counters
 
 - **Definition**: Counters are a type of sequential circuit that goes through a prescribed sequence of states upon the application of input pulses.
 - **Function**: Counters are used to count the number of occurrences of an event. They can count up, count down, or both. They are widely used in digital clocks, timers, and in the control units of processors.
 - **Types**: There are various types of counters, such as binary counters, decade counters, and ring counters.
 
-### **Shift Registers**
+### Shift Registers
 
 - **Definition**: Shift registers are a type of register where the stored data can be shifted left or right. They are made up of a series of flip-flops connected in a chain.
 - **Function**: Shift registers are used to store data and move it to the left or right. They are commonly used for data serialization, data transfer, and in various digital communication systems.
 - **Types**: Shift registers can be classified as serial-in-serial-out (SISO), serial-in-parallel-out (SIPO), parallel-in-serial-out (PISO), or parallel-in-parallel-out (PIPO).
 
-### **Finite State Machines (FSMs)**
+### Finite State Machines (FSMs)
 
 - **Definition**: A Finite State Machine (FSM) is a computational model used to design sequential logic circuits. It consists of a finite number of states, transitions between those states, and actions.
 - **Function**: FSMs are used to model systems that can be in exactly one of a finite number of states at any given time. FSMs are integral in designing control logic in hardware, software protocols, and more.
@@ -380,19 +380,19 @@ $$
     - **Mealy Machine**: Output depends on both the current state and the input.
     - **Moore Machine**: Output depends only on the current state.
 
-### **Latches**
+### Latches
 
 
 Yes, there are several types of latches other than the SR latch. Here are the most common ones:
 
 
-### 1. **D Latch (Data or Delay Latch)**
+### 1 D Latch (Data or Delay Latch)
 
 - **Description**: The D latch is a modification of the SR latch that ensures the inputs S and R are never equal simultaneously. It has a single data input (D) and a clock or enable signal (often labeled as E or CLK).
 - **Function**: When the enable signal is active, the output Q takes the value of the data input (D). When the enable signal is inactive, the output remains unchanged.
 - **Application**: The D latch is commonly used to store a single bit of data and is often used in memory devices and flip-flops.
 
-### 2. **JK Latch**
+### 2 JK Latch
 
 - **Description**: The JK latch is a refinement of the SR latch that eliminates the indeterminate state. It has two inputs, labeled J and K, as well as a clock or enable input.
 - **Function**: Depending on the values of J and K:
@@ -402,13 +402,13 @@ Yes, there are several types of latches other than the SR latch. Here are the mo
     - If J = 0 and K = 0, the latch retains its current state.
 - **Application**: The JK latch is used in digital circuits where toggling behavior is needed, such as in counters and flip-flops.
 
-### 3. **T Latch (Toggle Latch)**
+### 3 T Latch (Toggle Latch)
 
 - **Description**: The T latch is derived from the JK latch by tying the J and K inputs together to form a single input, called T.
 - **Function**: When the T input is 1 and the enable signal is active, the output toggles (switches between 0 and 1). If T = 0, the latch retains its current state.
 - **Application**: The T latch is used in applications requiring a toggling action, such as in binary counters.
 
-### 4. **Gated SR Latch**
+### 4 Gated SR Latch
 
 - **Description**: A gated SR latch is an extension of the basic SR latch with an additional enable or clock input. This ensures that the latch only changes state when the enable signal is active.
 - **Function**: The output changes according to the S and R inputs only when the enable signal is active; otherwise, it holds its state.
@@ -450,8 +450,8 @@ graph TB
 
 1. SetかResetを入力。あるいはどちらも入力しない。どちらも入力しない、というのはしないという同意がある（どちらも入力したら値が定まらないため）。
 2. そのまま($Q$)か否定($\bar{Q}$)かを出力
-    1. Setを入力→$Q$
-    2. Resetを入力→$\bar{Q}$
+    1. Setを入力->$Q$
+    2. Resetを入力->$\bar{Q}$
 
 Reset, Setという二つのsignal-patternで、記憶させる値を切り替える。
 
@@ -633,7 +633,7 @@ PLD (Programmable Logic Device)
 - CPLD (Complex Programmable Logic Device)
 - FPGA (Field-Programmable Gate Array)
 
-# 市販のICgeneral-purpose, off-the-shelf ICs.
+# 市販のICgeneral-purpose, off-the-shelf ICs
 
 
 ---
@@ -668,9 +668,9 @@ CPUの内部でも青(0)と赤(1)がチカチカしています。 目を凝ら�
 例えば ソ連のSetunというコンピュータ は -1,0,1 という三つの値で動いていました。 他にも様々な方式が提案されています。 詳しく知りたい方は「多値論理・コンピュータ」でweb検索すると良いでしょう。
 コンピュータの本質とは何か？さてここからが本題です。
 コンピュータは、普通の物体とは明らかに異なる、不思議な動きをするモノだと思うのですが、あの不思議さの源泉って何なのでしょう？ 要するにコンピュータの本質って何ですか？という質問です。 答えは人によって違うと思いますが、しかし私としては
-🤔「コンピュータの本質は0と1だ」
+「コンピュータの本質は0と1だ」
 という意見にはノーと言いたくなります2。 0と1でなくてもコンピュータは作れるわけで、そんな制約をコンピュータの本質として尊ぶのは、歪んだ思想に見えて仕方ありません。 もっと重大な
-😱「xxxxという制約が無いと、コンピュータという概念自体が崩壊する！」
+「xxxxという制約が無いと、コンピュータという概念自体が崩壊する！」
 みたいな制約は無いのでしょうか。 ここで、さっき説明したCPUの動作を思い出して下さい。
 0や1が入力されそれを加工し0や1を出力するつまりこの
 「入力と出力こそが、本質だ」
@@ -686,7 +686,7 @@ CPUの内部でも青(0)と赤(1)がチカチカしています。 目を凝ら�
 
 
 CPU内部の全ワイヤーに矢印が描かれました。 これは強烈な制約です。 実は1と0の他に、こんな制約が潜んでいたのです。 二つの制約を比較すると
-全ワイヤーが0か1の値を持つ全ワイヤーが→か←の向きを持つどちらもワイヤーに対する2値性を要求しており、制約の厳しさは同レベルと考えて良いでしょう。 そしてこの矢印の存在は、決して自明ではありません。
+全ワイヤーが0か1の値を持つ全ワイヤーが->か<-の向きを持つどちらもワイヤーに対する2値性を要求しており、制約の厳しさは同レベルと考えて良いでしょう。 そしてこの矢印の存在は、決して自明ではありません。
 矢印があるか？コンピュータ	ある普通の電気回路	ない小中学校の理科を思い出してほしいのですが、回路図に矢印を描いた記憶はありますか？ ないですよね。 普通の回路には矢印なんて無いのです。 もしかすると「電流の向きを矢印で描いた記憶が…」と思ったかもしれません。 しかし現在普及しているコンピュータの矢印は、電流とは関係ないものです3。 この矢印はコンピュータに特有なのです。
 矢印があると何が嬉しいの？矢印のメリットは、信号の追跡が簡単になることです。
 まず外部から入力信号が来てそれが論理ゲートAで加工されてさらに論理ゲートBで加工されてさらに論理ゲートCで加工されて出力信号として外部に送られるみたいな感じで情報の流れが追えます。 プログラミングに例えると、関数を呼び出して、引数を渡し、返値を受け取り、それを別の関数に渡し、、、をやる感覚で、情報の流れが追跡できるのです。 雑にまとめると
@@ -709,14 +709,14 @@ CPU内部の全ワイヤーに矢印が描かれました。 これは強烈な�
 ブール代数の重要性別の視点としては、ブール代数自体の重要性が挙げられます。 論理回路とは無関係の話として、ブール代数は習得すべき知識です。 プログラミングや数学などで幅広く役立つ(というか必須)なので、情報科学の学習カリキュラム的に、どこかにねじ込む必要があります。 となると論理回路の講義に入れてるのが安牌なのかなと思います。 実際、身の回りのコンピュータは0と1で動いているので、回路の動作を理解する上でブール代数は大いに役立ちます。 まぁその前に矢印の話をすべきだと思いますが。
 話題性最後はキャッチコピーの視点です8。 「0と1」という言葉は、大変キャッチーで、心を刺激し、人々をギョッとさせます。 冒頭の「あなたは0と1で考える機械人間なのよ」というセリフでは、0と1の響きが効いていますね。 いかにもキカイって感じです。 一方で「系の本質はグラフ構造の有向性である」とか言われても、なんかいまいち、グッとこないわけです。 0と1にはマーケティング上の絶大な利があるので、「矢印が本質だ」みたいな言説がメインストリームを占める日は当分来ないでしょう。
 なんでこんな文章を書いたのか本当は物理アドベントカレンダーとして、様々な計算機アーキテクチャにおける「矢印の物理実装」を概観する予定でした。 CMOS回路・リレー回路・マリオメーカー・マインクラフト等で作られた論理回路を、矢印を中心に眺める予定だったのです。 ところが書き進めるうちに、「そもそもなぜ矢印を重視するのか？」というモチベーションを語らないと話にならないという認識に達し、こういう記事になってしまいました。 物理っぽい話はまた別の機会に。。。
-脚注わかりやすさを優先するため、キーボードやディスプレイをCPUに直結した回路図を描いた。実際のコンピュータではCPUの前段に様々なモジュールが挟まる。 ↩
-ちなみに「ワイヤーの信号が離散値化されている」という性質はまぁまぁ本質的だと思うが、しかしそれより矢印の方が重要だと思う。まぁこのあたりの優先順位は答えが定まるものでは無いだろう。 ↩
-リレー式のコンピュータにおける矢印の正体は、おおむね電流の向きと考えて良い。本当はこうした矢印の実装をアドベントカレンダーで詳述したかったのだが、その前提の話題で分量が逼迫したので、割愛した。 ↩
-和書だけでも膨大な量の解説書が出版されており、洋書まで含めるとチェックしきれなかった。 ↩
-アドベントカレンダーに自著の紹介を載せて良いのか、Qiitaのレギュレーションを読んでもよく分からなかったのだが、しかし企業アカウントもあるので大丈夫だろう。たぶん。 ↩
-色覚異常者の方に読みにくい配色で出版してしまったので、色違いバージョンのPDFを提供しています。ご不便をおかけします。[https://book.mynavi.jp/pcbook/b/detail/id=119121](https://book.mynavi.jp/pcbook/b/detail/id=119121) ↩
-スイッチング理論の発見史については、この資料が大変詳しい。 [https://www.jstage.jst.go.jp/article/essfr/3/4/3_4_4_9/_pdf](https://www.jstage.jst.go.jp/article/essfr/3/4/3_4_4_9/_pdf) ↩
-正直これがめっちゃ効いてる気がする。 ↩
+脚注わかりやすさを優先するため、キーボードやディスプレイをCPUに直結した回路図を描いた。実際のコンピュータではCPUの前段に様々なモジュールが挟まる。 <-
+ちなみに「ワイヤーの信号が離散値化されている」という性質はまぁまぁ本質的だと思うが、しかしそれより矢印の方が重要だと思う。まぁこのあたりの優先順位は答えが定まるものでは無いだろう。 <-
+リレー式のコンピュータにおける矢印の正体は、おおむね電流の向きと考えて良い。本当はこうした矢印の実装をアドベントカレンダーで詳述したかったのだが、その前提の話題で分量が逼迫したので、割愛した。 <-
+和書だけでも膨大な量の解説書が出版されており、洋書まで含めるとチェックしきれなかった。 <-
+アドベントカレンダーに自著の紹介を載せて良いのか、Qiitaのレギュレーションを読んでもよく分からなかったのだが、しかし企業アカウントもあるので大丈夫だろう。たぶん。 <-
+色覚異常者の方に読みにくい配色で出版してしまったので、色違いバージョンのPDFを提供しています。ご不便をおかけします。[https://book.mynavi.jp/pcbook/b/detail/id=119121](https://book.mynavi.jp/pcbook/b/detail/id=119121) <-
+スイッチング理論の発見史については、この資料が大変詳しい。 [https://www.jstage.jst.go.jp/article/essfr/3/4/3_4_4_9/_pdf](https://www.jstage.jst.go.jp/article/essfr/3/4/3_4_4_9/_pdf) <-
+正直これがめっちゃ効いてる気がする。 <-
 
 
 ---
@@ -734,7 +734,7 @@ ICは静電気に弱い
 
 1. 静電気を溜めない
 2. 静電気を発生させない
-3. 人間は電気をよく通す→静電気がたまらない
+3. 人間は電気をよく通す->静電気がたまらない
 4. しかし、スリッパなどの絶縁体の上にいるとバリバリ帯電する
 5. ICに静電気を流さない
 6. 他の方法で放電する。人間-IC-机で放電したら最悪

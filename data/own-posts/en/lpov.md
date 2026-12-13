@@ -27,7 +27,7 @@ Some executable files which aren’t stored in `/bin` are used
 ## `/boot` "
 
 
-## `/root` Home directory of `root` user.
+## `/root` Home directory of `root` user
 
 
 ```plain text
@@ -282,7 +282,7 @@ OS の種類(Android, DOS, iOS, Mac OS, Linux ディストリビューション)
 # Contents
 
 
-### [**A guide to the Kernel Development Process**](https://docs.kernel.org/process/development-process.html#)
+### [A guide to the Kernel Development Process](https://docs.kernel.org/process/development-process.html#)
 
 - [1. Introduction](https://docs.kernel.org/process/1.Intro.html)
 - [2. How the development process works](https://docs.kernel.org/process/2.Process.html)

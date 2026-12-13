@@ -163,7 +163,7 @@ If the opening and closing quotes do not match, an error will occur.
 
 not directly stored in the memory location of a variable, but rather hold a reference to the memory location where the data is actually stored.
 
-# 2. Non-primitive type (reference types) in JavaScript
+# 2 Non-primitive type (reference types) in JavaScript
 
 ﻿Title,Executable
 Object[Collection],No

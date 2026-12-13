@@ -53,7 +53,7 @@ Reading the above article, you’ll realize the importance of static typing.
 - Functions
     
     <aside>
-    🖥️ in ts, i/o type can be specified.
+     in ts, i/o type can be specified.
     
     </aside>
     

@@ -7,7 +7,7 @@ In Node.js dev, we use a lot of Packages. A package is program developed by thir
 npm <command> <option>
 ```
 
-💡 You don’t have to memorize any commands. Just execute `npm --help`. The following sentence would be returned.
+ You don’t have to memorize any commands. Just execute `npm --help`. The following sentence would be returned.
 
 However, we should grasp the overall picture.
 
@@ -321,7 +321,7 @@ Commands for management of packages
 6. Obtain information
 7. Open document
 
-### 1. Initialization
+### 1 Initialization
 
 ```bash
 npm init
@@ -742,7 +742,7 @@ npm <command> <option>
 ```
 
 <aside>
-💡
+
 
 You don’t have to memorize any commands. Just execute `npm --help`. The following sentence would be returned.
 

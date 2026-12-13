@@ -49,10 +49,10 @@ Miscellaneous notes that don't yet warrant their own dedicated file: workflow co
 - ペイロード(フロント)
 - レスポンス(バック)
 1. 絵を描く。
-2. 技術検証→実現できる！
+2. 技術検証->実現できる！
 3. データのモデリング(E-R図)。
 
-[ルール] 分からない→調べる→調べてもよく分からない事があれば、
+[ルール] 分からない->調べる->調べてもよく分からない事があれば、
 
 [意義] いろんな技術を学ぶこと。大規模新機能の開発をできるようにするための小規模機能追加、バグ改修。
 
@@ -78,10 +78,10 @@ Miscellaneous notes that don't yet warrant their own dedicated file: workflow co
 
 直列・並列の英語表記
 
-- 直列 → Series
-- 並列 → Parallel
+- 直列 -> Series
+- 並列 -> Parallel
 
-例: 直列回路 → Series circuit / 並列回路 → Parallel circuit
+例: 直列回路 -> Series circuit / 並列回路 -> Parallel circuit
 
 **稼働率の求め方**
 
@@ -109,7 +109,7 @@ A_series = A1 × A2 × A3 × ... × An
 A_parallel = 1 - (1 - A1) × (1 - A2) × (1 - A3) × ... × (1 - An)
 ```
 
-（例）2つの機器の稼働率が 0.95, 0.90 の場合、`A_parallel = 1 - (1 - 0.95) × (1 - 0.90) = 1 - 0.005 = 0.995` → 並列では全体の稼働率が向上しやすい。
+（例）2つの機器の稼働率が 0.95, 0.90 の場合、`A_parallel = 1 - (1 - 0.95) × (1 - 0.90) = 1 - 0.005 = 0.995` -> 並列では全体の稼働率が向上しやすい。
 
 直列と並列の組み合わせによっても稼働率が変わるので、実際のシステムに応じて適切な構成を選ぶことが重要。
 
@@ -222,7 +222,7 @@ DNSSEC (Domain Name System Security Extensions) protects DNS data integrity by u
 - 物理的な解析に対して内部回路が破壊されるようにすると耐タンパ性を高める
 - 内部のメモリを物理アドレスに合わせて整然と配置すると容易に把握できるので Tamper Resistance が下がる
 
-**コンパイルの流れ**: Source Code → 字句解析 → 構文解析 → 意味解析 → 最適化 → Target Program
+**コンパイルの流れ**: Source Code -> 字句解析 -> 構文解析 -> 意味解析 -> 最適化 -> Target Program
 
 **関連用語**
 
@@ -371,7 +371,7 @@ WantedBy=default.target
 sudo systemctl enable --now kanata
 ```
 
-Quick config example (maps Caps Lock → Escape):
+Quick config example (maps Caps Lock -> Escape):
 
 ```
 (defsrc
@@ -425,7 +425,7 @@ Archのパッケージ(repo)は分散されている。そのパッケージを�
 | **3. importの方法** | 静的import vs 動的import（`import()`） |
 | **4. 実行環境** | ブラウザ vs Node.js |
 
-### 1. Module type
+### 1 Module type
 
 **CommonJS（Node.js専用、HTML/CSSでは不可）**
 
@@ -454,7 +454,7 @@ greet('YuNai');
 
 ブラウザでも `type="module"` を使えば使用可能。ファイル拡張子 `.js` を忘れないこと。
 
-### 2. Exportion
+### 2 Exportion
 
 **Named Export**
 
@@ -482,7 +482,7 @@ hello();
 
 ファイルごとに1つだけ設定可能。`import 名前` で受け取る（`{}`なし）。
 
-### 3. Importion
+### 3 Importion
 
 **静的 import（トップレベル）**
 
@@ -503,7 +503,7 @@ async function loadUtil() {
 
 実行時に必要なときだけ読み込む（コード分割に便利）。条件付きやユーザーアクション後に有効。
 
-### 4. 実行環境
+### 4 実行環境
 
 ブラウザでESMを使う：
 
@@ -709,7 +709,7 @@ Link to a detail page:
 
 ### 開発工程
 
-要件定義 → 設計 → 実装
+要件定義 -> 設計 -> 実装
 
 ### コンセプト
 

@@ -10,7 +10,7 @@ title: overview-sociology-airports-japan
 
 # airports_in_japan
 
-### **北海道地方**
+### 北海道地方
 
 ※現在日本の[実効支配](https://ja.wikipedia.org/wiki/%E5%AE%9F%E5%8A%B9%E6%94%AF%E9%85%8D)下にない[北方領土](https://ja.wikipedia.org/wiki/%E5%8C%97%E6%96%B9%E5%9C%B0%E5%9F%9F)に存在する空港は除外する。
 
@@ -30,7 +30,7 @@ title: overview-sociology-airports-japan
 
 [新千歳](https://ja.wikipedia.org/wiki/%E6%96%B0%E5%8D%83%E6%AD%B3%E7%A9%BA%E6%B8%AF)と[丘珠](https://ja.wikipedia.org/wiki/%E6%9C%AD%E5%B9%8C%E9%A3%9B%E8%A1%8C%E5%A0%B4)の両空港（飛行場）は、特定の[航空会社](https://ja.wikipedia.org/wiki/%E8%88%AA%E7%A9%BA%E4%BC%9A%E7%A4%BE)により[マルチエアポート](https://ja.wikipedia.org/wiki/%E3%83%9E%E3%83%AB%E3%83%81%E3%82%A8%E3%82%A2%E3%83%9D%E3%83%BC%E3%83%88)として対応がなされている。
 
-### **東北地方**
+### 東北地方
 
 *詳細は「[東北地方#空港](https://ja.wikipedia.org/wiki/%E6%9D%B1%E5%8C%97%E5%9C%B0%E6%96%B9#%E7%A9%BA%E6%B8%AF)」を参照*
 
@@ -44,7 +44,7 @@ title: overview-sociology-airports-japan
 - [庄内空港](https://ja.wikipedia.org/wiki/%E5%BA%84%E5%86%85%E7%A9%BA%E6%B8%AF)（おいしい庄内空港）〔山形県[酒田市](https://ja.wikipedia.org/wiki/%E9%85%92%E7%94%B0%E5%B8%82)・[鶴岡市](https://ja.wikipedia.org/wiki/%E9%B6%B4%E5%B2%A1%E5%B8%82)〕
 - [福島空港](https://ja.wikipedia.org/wiki/%E7%A6%8F%E5%B3%B6%E7%A9%BA%E6%B8%AF)〔[福島県](https://ja.wikipedia.org/wiki/%E7%A6%8F%E5%B3%B6%E7%9C%8C)[石川郡](https://ja.wikipedia.org/wiki/%E7%9F%B3%E5%B7%9D%E9%83%A1)[玉川村](https://ja.wikipedia.org/wiki/%E7%8E%89%E5%B7%9D%E6%9D%91)・[須賀川市](https://ja.wikipedia.org/wiki/%E9%A0%88%E8%B3%80%E5%B7%9D%E5%B8%82)〕
 
-### **関東地方**
+### 関東地方
 
 - [東京国際空港](https://ja.wikipedia.org/wiki/%E6%9D%B1%E4%BA%AC%E5%9B%BD%E9%9A%9B%E7%A9%BA%E6%B8%AF)（羽田空港）〔[東京都](https://ja.wikipedia.org/wiki/%E6%9D%B1%E4%BA%AC%E9%83%BD)[大田区](https://ja.wikipedia.org/wiki/%E5%A4%A7%E7%94%B0%E5%8C%BA)〕
 - [成田国際空港](https://ja.wikipedia.org/wiki/%E6%88%90%E7%94%B0%E5%9B%BD%E9%9A%9B%E7%A9%BA%E6%B8%AF)（成田空港）〔[千葉県](https://ja.wikipedia.org/wiki/%E5%8D%83%E8%91%89%E7%9C%8C)[成田市](https://ja.wikipedia.org/wiki/%E6%88%90%E7%94%B0%E5%B8%82)・[山武郡](https://ja.wikipedia.org/wiki/%E5%B1%B1%E6%AD%A6%E9%83%A1)[芝山町](https://ja.wikipedia.org/wiki/%E8%8A%9D%E5%B1%B1%E7%94%BA)・[香取郡](https://ja.wikipedia.org/wiki/%E9%A6%99%E5%8F%96%E9%83%A1)[多古町](https://ja.wikipedia.org/wiki/%E5%A4%9A%E5%8F%A4%E7%94%BA)〕
@@ -58,7 +58,7 @@ title: overview-sociology-airports-japan
 
 [羽田](https://ja.wikipedia.org/wiki/%E6%9D%B1%E4%BA%AC%E5%9B%BD%E9%9A%9B%E7%A9%BA%E6%B8%AF)と[成田](https://ja.wikipedia.org/wiki/%E6%88%90%E7%94%B0%E5%9B%BD%E9%9A%9B%E7%A9%BA%E6%B8%AF)の両空港は、[国際航空運送協会](https://ja.wikipedia.org/wiki/%E5%9B%BD%E9%9A%9B%E8%88%AA%E7%A9%BA%E9%81%8B%E9%80%81%E5%8D%94%E4%BC%9A) (IATA) 公認のマルチエアポートとして対応がなされている。
 
-### **中部地方**
+### 中部地方
 
 *詳細は「[北陸地方#空港](https://ja.wikipedia.org/wiki/%E5%8C%97%E9%99%B8%E5%9C%B0%E6%96%B9#%E7%A9%BA%E6%B8%AF)」および「[東海地方#空港](https://ja.wikipedia.org/wiki/%E6%9D%B1%E6%B5%B7%E5%9C%B0%E6%96%B9#%E7%A9%BA%E6%B8%AF)」を参照*
 
@@ -77,7 +77,7 @@ title: overview-sociology-airports-japan
 
 このほか[2009年](https://ja.wikipedia.org/wiki/2009%E5%B9%B4)[4月1日](https://ja.wikipedia.org/wiki/4%E6%9C%881%E6%97%A5)から[2016年](https://ja.wikipedia.org/wiki/2016%E5%B9%B4)[3月31日](https://ja.wikipedia.org/wiki/3%E6%9C%8831%E6%97%A5)まで特定の航空会社により[富山](https://ja.wikipedia.org/wiki/%E5%AF%8C%E5%B1%B1%E7%A9%BA%E6%B8%AF)・[小松](https://ja.wikipedia.org/wiki/%E5%B0%8F%E6%9D%BE%E9%A3%9B%E8%A1%8C%E5%A0%B4)・[能登](https://ja.wikipedia.org/wiki/%E8%83%BD%E7%99%BB%E7%A9%BA%E6%B8%AF)の3空港をマルチエアポートとして扱っていた。
 
-### **関西地方**
+### 関西地方
 
 - **大阪国際空港（伊丹空港）**
     
@@ -96,7 +96,7 @@ title: overview-sociology-airports-japan
 
 [伊丹](https://ja.wikipedia.org/wiki/%E5%A4%A7%E9%98%AA%E5%9B%BD%E9%9A%9B%E7%A9%BA%E6%B8%AF)・[関西](https://ja.wikipedia.org/wiki/%E9%96%A2%E8%A5%BF%E5%9B%BD%E9%9A%9B%E7%A9%BA%E6%B8%AF)・[神戸](https://ja.wikipedia.org/wiki/%E7%A5%9E%E6%88%B8%E7%A9%BA%E6%B8%AF)の[関西三空港](https://ja.wikipedia.org/wiki/%E9%96%A2%E8%A5%BF%E4%B8%89%E7%A9%BA%E6%B8%AF)は、IATA 公認のマルチエアポートとして対応がなされている。
 
-### **中国地方**
+### 中国地方
 
 *詳細は「[中国地方#空港](https://ja.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%9C%B0%E6%96%B9#%E7%A9%BA%E6%B8%AF)」を参照*
 
@@ -113,7 +113,7 @@ title: overview-sociology-airports-japan
 
 [広島](https://ja.wikipedia.org/wiki/%E5%BA%83%E5%B3%B6%E7%A9%BA%E6%B8%AF)と[岩国](https://ja.wikipedia.org/wiki/%E5%B2%A9%E5%9B%BD%E9%A3%9B%E8%A1%8C%E5%A0%B4)の両空港（飛行場）は特定の航空会社によりマルチエアポートとして対応がなされている。
 
-### **四国地方**
+### 四国地方
 
 *詳細は「[四国#空港](https://ja.wikipedia.org/wiki/%E5%9B%9B%E5%9B%BD#%E7%A9%BA%E6%B8%AF)」を参照*
 
@@ -122,7 +122,7 @@ title: overview-sociology-airports-japan
 - [松山空港](https://ja.wikipedia.org/wiki/%E6%9D%BE%E5%B1%B1%E7%A9%BA%E6%B8%AF)〔[愛媛県](https://ja.wikipedia.org/wiki/%E6%84%9B%E5%AA%9B%E7%9C%8C)[松山市](https://ja.wikipedia.org/wiki/%E6%9D%BE%E5%B1%B1%E5%B8%82)〕
 - [高知空港](https://ja.wikipedia.org/wiki/%E9%AB%98%E7%9F%A5%E7%A9%BA%E6%B8%AF)（高知龍馬空港）〔[高知県](https://ja.wikipedia.org/wiki/%E9%AB%98%E7%9F%A5%E7%9C%8C)[南国市](https://ja.wikipedia.org/wiki/%E5%8D%97%E5%9B%BD%E5%B8%82)〕
 
-### **九州地方**
+### 九州地方
 
 *詳細は「[長崎県#空港](https://ja.wikipedia.org/wiki/%E9%95%B7%E5%B4%8E%E7%9C%8C#%E7%A9%BA%E6%B8%AF)」および「[鹿児島県#空港](https://ja.wikipedia.org/wiki/%E9%B9%BF%E5%85%90%E5%B3%B6%E7%9C%8C#%E7%A9%BA%E6%B8%AF)」を参照*
 
@@ -152,7 +152,7 @@ title: overview-sociology-airports-japan
 
 [福岡](https://ja.wikipedia.org/wiki/%E7%A6%8F%E5%B2%A1%E7%A9%BA%E6%B8%AF)・[北九州](https://ja.wikipedia.org/wiki/%E5%8C%97%E4%B9%9D%E5%B7%9E%E7%A9%BA%E6%B8%AF)・[佐賀](https://ja.wikipedia.org/wiki/%E4%BD%90%E8%B3%80%E7%A9%BA%E6%B8%AF)の3空港は特定の航空各社によりマルチエアポートとして対応がなされている。
 
-### **沖縄地方**
+### 沖縄地方
 
 *詳細は「[沖縄県#空港](https://ja.wikipedia.org/wiki/%E6%B2%96%E7%B8%84%E7%9C%8C#%E7%A9%BA%E6%B8%AF)」を参照*
 

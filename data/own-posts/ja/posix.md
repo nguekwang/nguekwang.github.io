@@ -9,13 +9,13 @@ ln -f # force (remove old ones)
 ```
 
 Great question! The numbers you set for `HISTSIZE` and `SAVEHIST` in Zsh control **how much command history you keep**, but they serve different roles:
-### 1. `HISTSIZE`
+### 1 `HISTSIZE`
 * **What it means**: The number of history entries **kept in memory during your current shell session**.
 * **Effect**:
 * This limits how many previous commands you can scroll back through *while the shell is running*.
 * If you set it too low (like 100), you’ll only be able to access the last 100 commands from your current session.
 * If you set it high (like 10,000), you can access many more commands using the up-arrow or `history` command.
-### 2. `SAVEHIST`
+### 2 `SAVEHIST`
 * **What it means**: The number of history entries **saved to the history file** (`$HISTFILE`) when your shell exits.
 * **Effect**:
 * Controls how much history is stored persistently *between sessions*.
@@ -413,12 +413,12 @@ bash: Bourne Again Shell
 
 SIGHUP is a signal in Unix-like operating systems. It stands for Signal Hang Up and is one of the original signals in the UNIX signal system.
 
-🔍 What Is SIGHUP?
+ What Is SIGHUP?
 Originally, SIGHUP (signal number 1) was used to notify a process that the terminal it was connected to had been disconnected—i.e., the user hung up their modem session (hence "hang up").
 
 Today, it’s still used to notify processes of a controlling terminal being closed, but it also has other uses.
 
-🧠 When Is SIGHUP Sent?
+ When Is SIGHUP Sent?
 A process receives SIGHUP when:
 
 The controlling terminal is closed
@@ -433,14 +433,14 @@ bash
 Copy
 Edit
 kill -HUP <pid>
-🛠 What Happens When a Process Receives SIGHUP?
+ What Happens When a Process Receives SIGHUP?
 That depends on the process:
 
 Default behavior:
-→ Terminate the process.
+-> Terminate the process.
 
 Custom behavior:
-→ A process can catch SIGHUP and perform cleanup or reload its config.
+-> A process can catch SIGHUP and perform cleanup or reload its config.
 
 Example:
 Many daemons (like nginx, sshd, etc.) interpret SIGHUP as:
@@ -451,7 +451,7 @@ bash
 Copy
 Edit
 sudo kill -HUP $(pidof nginx)
-💡 How Programs Handle SIGHUP
+ How Programs Handle SIGHUP
 Ignore it:
 c
 Copy
@@ -466,7 +466,7 @@ void handle_sighup(int sig) {
 }
 
 signal(SIGHUP, handle_sighup);
-🧪 Example (Shell)
+ Example (Shell)
 bash
 Copy
 Edit
@@ -998,7 +998,7 @@ last_start=$(date +%s)
 
 参考: 背景色 `#e1e1e1`。
 
-## 5. `file` コマンドの出力の読み方（ELF バイナリ例）
+## 5 `file` コマンドの出力の読み方（ELF バイナリ例）
 
 ```sh
 $ file /bin/ls

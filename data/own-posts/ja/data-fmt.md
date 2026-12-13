@@ -39,7 +39,7 @@ title: data-fmt
 ```
 
 
-### **Emphasis (Bold and Italics):**
+### Emphasis (Bold and Italics):
 
 
 ```bash
@@ -166,10 +166,10 @@ Typst
 
 - excel
 
-    **`.xls`** **→ が進化して2つに分化。**
+    **`.xls`** **-> が進化して2つに分化。**
 
 
-    **`.xlsx`**: **マクロなし(❌)の****`x`**
+    **`.xlsx`**: **マクロなし(NG)の****`x`**
 
 
     **`.xlsm`****: マクロの****`m`**

@@ -50,7 +50,7 @@ title: Functions
 
 - [amplitude](https://eow.alc.co.jp/search?q=amplitude&ref=awlj)《数学》（複素数の）〔【同】[argument](https://eow.alc.co.jp/search?q=argument&ref=awlj)〕
 - [angle](https://eow.alc.co.jp/search?q=angle&ref=awlj) of [deviation](https://eow.alc.co.jp/search?q=deviation&ref=awlj)《光学》
-- [argument](https://eow.alc.co.jp/search?q=argument&ref=awlj)《数学》（複素数の）〔【同】[amplitude](https://eow.alc.co.jp/search?q=amplitude&ref=awlj)◆【略】[arg](https://eow.alc.co.jp/search?q=arg&ref=awlj) ; [Arg](https://eow.alc.co.jp/search?q=Arg&ref=awlj)◆aを大文字にした略語[Arg](https://eow.alc.co.jp/search?q=Arg&ref=awlj)は、偏角の主値を表すことがある。〕
+- [argument](https://eow.alc.co.jp/search?q=argument&ref=awlj)《数学》（複素数の）〔【同】[amplitude](https://eow.alc.co.jp/search?q=amplitude&ref=awlj)【略】[arg](https://eow.alc.co.jp/search?q=arg&ref=awlj) ; [Arg](https://eow.alc.co.jp/search?q=Arg&ref=awlj)aを大文字にした略語[Arg](https://eow.alc.co.jp/search?q=Arg&ref=awlj)は、偏角の主値を表すことがある。〕
 - [declination](https://eow.alc.co.jp/search?q=declination&ref=awlj)
 - [deflection](https://eow.alc.co.jp/search?q=deflection&ref=awlj) [angle](https://eow.alc.co.jp/search?q=angle&ref=awlj)
 - [variation](https://eow.alc.co.jp/search?q=variation&ref=awlj)《物理》〔不可算・可算〕
@@ -101,9 +101,9 @@ y=a^x
 y=\exp x
 $$
 
-aが正→単調増加
+aが正->単調増加
 
-aが負→単調減少
+aが負->単調減少
 
 # Inverse Exponential Functions (Logarithmic Function)
 
@@ -146,14 +146,14 @@ $$
 [三角比の逆数](Inverse%20Trigonometric%20Functions%20(Cyclometric%20Funct%20013305298cab4efdb4931bde85662553/%E4%B8%89%E8%A7%92%E6%AF%94%E3%81%AE%E9%80%86%E6%95%B0%20335997bf410e4f93a45212c5a4bcd48d.md)
 
 
-⬇️
+->
 
 
 倍角、3倍角
 
 2倍角のcosの方の公式から半角の公式
 
-⬇️
+->
 
 
 公式を作れば良い。それも、一回公式を作る…とかではなく、実際にその値を最初から代入したままで…。
@@ -162,7 +162,7 @@ $$
 
 
 
-⬇️
+->
 
 ## Additional Theorem
 
@@ -188,7 +188,7 @@ e^(i(A+B)) = e^(iA) ・ e^(iB)
 
 2倍角のcosの方の公式から半角の公式
 
-⬇️
+->
 
 
 公式を作れば良い。それも、一回公式を作る…とかではなく、実際にその値を最初から代入したままで…。

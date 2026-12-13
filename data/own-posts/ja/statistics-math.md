@@ -8,14 +8,14 @@ title: '[EXP]Statistics and Math'
 
 データセットの**平均**（期待値）と**分散**（標準偏差）と、確率変数のそれらはやや異なるもの。FrequentismとBeyesianismの関係と同じ？
 
-### **Statistics of Datasets vs Theoretical Statistics of Random Variables:**
+### Statistics of Datasets vs Theoretical Statistics of Random Variables:
 
 - **Mean and Variance of Datasets:** These are calculated based on the actual values obtained from the data. They are sometimes referred to as "sample mean" and "sample variance."
 - **Expected Value and Variance of Random Variables:** These are theoretical values defined based on the probability distribution. They are sometimes referred to as "population mean" and "population variance."
 
 The sample mean and sample variance are considered estimators of the expected value and variance of random variables, but due to the finiteness of the sample data, they may not completely match the population parameters.
 
-### 2. **Relationship between Frequentism and Bayesianism:**
+### 2 Relationship between Frequentism and Bayesianism:
 
 - **Frequentism:** Interprets probability based on long-term frequency. It considers the parameters of the population to be fixed and estimates these parameters from the data. For frequentists, parameters are constants and are estimated based on the data.
 - **Bayesianism:** Interprets probability as a degree of subjective belief. It treats parameters themselves as random variables and updates the posterior distribution based on prior distribution and data. For Bayesians, parameters have uncertainty as beliefs about them change with the data.
@@ -76,9 +76,9 @@ Frequentism: Population parameterをInvariableとして扱う
 
 データの特徴を把握する
 
-←データの要約[統計量]/可視化[グラフ化]
+<-データの要約[統計量]/可視化[グラフ化]
 
-←データの加工・整理
+<-データの加工・整理
 
 
 ### Inferential

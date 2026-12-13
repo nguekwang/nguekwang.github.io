@@ -2,7 +2,7 @@
 title: curl
 ---
 
-### 1. Protocol Interaction
+### 1 Protocol Interaction
 
 Use curl to communicate with a wide range of protocols.
 
@@ -26,7 +26,7 @@ RTMP (streaming)
 
 GOPHER
 
-### 2. Request Types and Methods
+### 2 Request Types and Methods
 
 Control the HTTP request method.
 
@@ -44,7 +44,7 @@ HEAD request (-I or --head)
 
 ---
 
-✅ 3. Data Handling
+3. Data Handling
 
 Send or receive data in specific ways.
 
@@ -62,7 +62,7 @@ Output to stdout, file, or pipe
 
 ---
 
-✅ 4. Header & Cookie Management
+4. Header & Cookie Management
 
 Customize headers and session data.
 
@@ -80,7 +80,7 @@ Modify User-Agent (-A)
 
 ---
 
-✅ 5. Authentication & Security
+5. Authentication & Security
 
 Secure your requests.
 
@@ -98,7 +98,7 @@ SSH keys for SFTP
 
 ---
 
-✅ 6. Redirects and Connection Behavior
+6. Redirects and Connection Behavior
 
 Control how curl connects and follows requests.
 
@@ -118,7 +118,7 @@ IPv4/IPv6 preference (-4, -6)
 
 ---
 
-✅ 7. Debugging and Output Control
+7. Debugging and Output Control
 
 Help inspect and debug requests.
 
@@ -136,7 +136,7 @@ Measure timings (-w)
 
 ---
 
-✅ 8. Proxy & Network Options
+8. Proxy & Network Options
 
 Manage network routing.
 
@@ -157,7 +157,7 @@ Let me know if you want a cheat sheet, diagram, or real-world examples for any o
 # curl
 
 
-### 1. Protocol Interaction
+### 1 Protocol Interaction
 
 
 Use curl to communicate with a wide range of protocols.
@@ -193,7 +193,7 @@ RTMP (streaming)
 GOPHER
 
 
-### 2. Request Types and Methods
+### 2 Request Types and Methods
 
 
 Control the HTTP request method.
@@ -214,7 +214,7 @@ DELETE, PATCH, OPTIONS, etc. (-X)
 HEAD request (-I or --head)
 
 
-✅ 3. Data Handling
+3. Data Handling
 
 
 Send or receive data in specific ways.
@@ -235,7 +235,7 @@ Resume downloads (-C -)
 Output to stdout, file, or pipe
 
 
-✅ 4. Header & Cookie Management
+4. Header & Cookie Management
 
 
 Customize headers and session data.
@@ -256,7 +256,7 @@ Read headers only (-I)
 Modify User-Agent (-A)
 
 
-✅ 5. Authentication & Security
+5. Authentication & Security
 
 
 Secure your requests.
@@ -277,7 +277,7 @@ CA bundle or SSL control (--cacert, --insecure, etc.)
 SSH keys for SFTP
 
 
-✅ 6. Redirects and Connection Behavior
+6. Redirects and Connection Behavior
 
 
 Control how curl connects and follows requests.
@@ -301,7 +301,7 @@ Limit rate (--limit-rate)
 IPv4/IPv6 preference (-4, -6)
 
 
-✅ 7. Debugging and Output Control
+7. Debugging and Output Control
 
 
 Help inspect and debug requests.
@@ -322,7 +322,7 @@ Dump entire request/response (--trace, --trace-ascii)
 Measure timings (-w)
 
 
-✅ 8. Proxy & Network Options
+8. Proxy & Network Options
 
 
 Manage network routing.

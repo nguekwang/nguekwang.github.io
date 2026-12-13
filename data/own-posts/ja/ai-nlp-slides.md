@@ -31,7 +31,7 @@ NLP
 ①-a-(i) feature func.　②-a-(i) n-gram LM
 
 　　(ii) word-context matrix, FastText　　(ii) neural LM
-　　(iii) (ii) → SVD　　　o 自然さ判定
+　　(iii) (ii) -> SVD　　　o 自然さ判定
 　　(iv) word2vec　　　　o テキスト生成
 　　　1. CBoW　　　　　　o 事前学習済み
 　　　2. Skip-Gram
@@ -125,7 +125,7 @@ a. Full Fine-tuning:
 計算コストが高いが、高い適応性を実現
 
 b. Parameter-Efficient Fine-tuning (PEFT):
-LoRA (Low-Rank Adaptation) ⇒ 内山様講演
+LoRA (Low-Rank Adaptation) => 内山様講演
 Adapter Layers
 Prefix Tuning
 これらの手法は、一部のパラメータのみを更新し、効率的な学習を実現

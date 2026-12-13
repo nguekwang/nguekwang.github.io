@@ -62,7 +62,7 @@ layout: '@layout/Layout.astro'
     [JS vs Python](https://www.notion.so/JS-vs-Python-113496eb7c9080cebf20d72d94e26777?pvs=21)
     
     <aside>
-    👉
+    
     
     変数として関数のスコープ内で使える。しかし、スキップできない上に数が多くなると順番間違いによるバグに繋がる。
     
@@ -109,7 +109,7 @@ layout: '@layout/Layout.astro'
         
     
     <aside>
-    👉
+    
     
     `return`文が実行されると、関数の処理がその時点で終了する。if文の中で処理を強制的に終わらせたりする際にもL使われる。
     
@@ -130,7 +130,7 @@ layout: '@layout/Layout.astro'
 ## Name of functions
 
 <aside>
-💡
+
 
 Functions without name cannot be called, which means they cannot be (1)**used repeatedly** nor (2)**as recursive function.**
 
@@ -189,7 +189,7 @@ function(input){
 ### Function Declaration(Named function)
 
 <aside>
-👉
+
 
 重複しても、機能が書き換えられるだけでエラーにならない。ただ、`package.json` で `“type”: “module”;`としておけばエラーを吐かせるようにできる。
 
@@ -209,7 +209,7 @@ function myFunction(myInput){
 右辺はAnonymous functionsである。ただ、変数や定数のように定義することで呼び出せるようになる。
 
 <aside>
-👉
+
 
 重複するとエラーになる。`const`で同じ関数を定義することになるから。
 
@@ -228,7 +228,7 @@ const myFunction = function(myInput){
     
     変数や定数と同じようにメソッドを定義する。文字列から入力/処理を定義できる。
     
-    → Though we can define methods **dynamically**, it’s not recomendable from the POV of security.
+    -> Though we can define methods **dynamically**, it’s not recomendable from the POV of security.
     
     `eval()`ではそもそも文字列をJSコードとして実行できる。これも単なる文字列からJSコードを実行できてしまうので絶対使わない。
     

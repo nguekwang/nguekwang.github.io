@@ -19,7 +19,7 @@ This design was intentional: statelessness makes the protocol simple, scalable, 
 
 **The core problem:**
 
-> A user logs in → navigates to the next page → the server has no memory of the login.
+> A user logs in -> navigates to the next page -> the server has no memory of the login.
 
 ---
 

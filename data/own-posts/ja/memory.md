@@ -77,7 +77,7 @@ SRAM uses a circuit called a "flip-flop circuit" to store bit information.
 
 the structure is complex
 
-→高集積化しずらい/ビット単価が高い。
+->高集積化しずらい/ビット単価が高い。
 
 でも、dramより高速アクセス可能
 
@@ -123,7 +123,7 @@ mask ROM mask-ro=M
 
 [マスクROM](https://ja.m.wikipedia.org/wiki/%E3%83%9E%E3%82%B9%E3%82%AFROM)
 
-↑「用途」に
+(以上)「用途」に
 
 - PROM
 
@@ -160,7 +160,7 @@ TLC(triple-level-cell)
 
 
 <aside>
-📖 highly integratable→USB_memory, SSD, memory for cellphone
+ highly integratable->USB_memory, SSD, memory for cellphone
 
 </aside>
 
@@ -177,7 +177,7 @@ degree_of_integration: low
 
 
 <aside>
-📖 high_reliability→firmware
+ high_reliability->firmware
 
 </aside>
 
@@ -369,7 +369,7 @@ Installing chache_memory is speed-up method of main_memory
 - アクセスされたdataが近い将来に再びアクセスされる可能性が高い場合
 - 連続領域にあるdataをaccessするlocality_of_referenceがある場合
 
-### **reading** and **writing** cache memory
+### reading and writing cache memory
 
 
 **`reading`**
@@ -399,13 +399,13 @@ Installing chache_memory is speed-up method of main_memory
 書き込み命令が実行される
 
 
-→registerに実行結果を格納。
+->registerに実行結果を格納。
 
 
-→まず、cache_memoryのdataを書き換える。
+->まず、cache_memoryのdataを書き換える。
 
 
-→だが、いずれmain_memoryに描き戻されなければならない。
+->だが、いずれmain_memoryに描き戻されなければならない。
 
 
 いつ戻るか、でwrite_throughとwrite_backで分かれる。
@@ -455,11 +455,12 @@ Installing chache_memory is speed-up method of main_memory
     memory_bank0: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, …
 
 
-    ↓ bank0にアクセスしたそれに続くbankもできるだけ並行に連続的にアクセスする。
+    (以下) bank0にアクセスしたそれに続くbankもできるだけ並行に連続的にアクセスする。
 
 
-    | memory_bank0 | 0, 4, 8, 12, 16, 20, 24, 28, …  |
+| | |
     | ------------ | ------------------------------- |
+    | memory_bank0 | 0, 4, 8, 12, 16, 20, 24, 28, …  |
     | memory_bank1 | 1, 5, 9, 13, 17, 21, 25, 29, …  |
     | memory_bank2 | 2, 6, 10, 14, 18, 22, 26, 30, … |
     | memory_bank3 | 3, 7, 11, 15, 19, 23, 27, 31, … |
@@ -488,7 +489,7 @@ Installing chache_memory is speed-up method of main_memory
     CPUからメモリにアドレスバスを送る（データの番地）。
 
 
-    ↓
+    (以下)
 
 
     メモリからCPUにデータバスを送る（実際のデータoperandを呼び出す）。
@@ -503,7 +504,7 @@ CPUが必要な命令・データ（オペランド）を取り出しやすい�
 **主記憶装置(半導体メモリ)**
 
 
-一定の領域ごとに目盛りで区切られている。その領域の中に命令・データが保存される。領域ごとにadressがasignされている。adressはnumberであるため、それをdesignateすることで命令やデータの読み書きができる。データの読み書き→アドレスの指定
+一定の領域ごとに目盛りで区切られている。その領域の中に命令・データが保存される。領域ごとにadressがasignされている。adressはnumberであるため、それをdesignateすることで命令やデータの読み書きができる。データの読み書き->アドレスの指定
 
 
 ---

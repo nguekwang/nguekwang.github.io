@@ -6,7 +6,7 @@ A comprehensive reference of SQL data types, organized by category. Covers both 
 
 ---
 
-## 🔢 Numeric Types
+##  Numeric Types
 
 ### Integer Types
 
@@ -36,11 +36,11 @@ A comprehensive reference of SQL data types, organized by category. Covers both 
 | `REAL`                        | 4 bytes      | Equivalent to FLOAT in most databases |
 | `DOUBLE` / `DOUBLE PRECISION` | 8 bytes      | Higher precision float; approximate   |
 
-> ⚠️ **Avoid floating-point types for monetary values.** Use `DECIMAL` instead.
+> **Avoid floating-point types for monetary values.** Use `DECIMAL` instead.
 
 ---
 
-## 🔤 Character & String Types
+##  Character & String Types
 
 | Type          | Description             | Notes                                    |
 | ------------- | ----------------------- | ---------------------------------------- |
@@ -58,7 +58,7 @@ A comprehensive reference of SQL data types, organized by category. Covers both 
 
 ---
 
-## 📅 Date & Time Types
+##  Date & Time Types
 
 | Type                       | Stores                         | Notes                                  |
 | -------------------------- | ------------------------------ | -------------------------------------- |
@@ -76,7 +76,7 @@ A comprehensive reference of SQL data types, organized by category. Covers both 
 
 ---
 
-## 💾 Binary Types
+##  Binary Types
 
 | Type           | Description            | Notes                                  |
 | -------------- | ---------------------- | -------------------------------------- |
@@ -92,7 +92,7 @@ A comprehensive reference of SQL data types, organized by category. Covers both 
 
 ---
 
-## ✅ Boolean Types
+## Boolean Types
 
 | Type               | Values              | Notes                                       |
 | ------------------ | ------------------- | ------------------------------------------- |
@@ -102,7 +102,7 @@ A comprehensive reference of SQL data types, organized by category. Covers both 
 
 ---
 
-## 🗂️ Semi-Structured & Complex Types
+##  Semi-Structured & Complex Types
 
 _These types became prominent in the 2010s with the rise of NoSQL and big data._
 
@@ -119,7 +119,7 @@ _These types became prominent in the 2010s with the rise of NoSQL and big data._
 
 ---
 
-## 🌐 Special & Modern Types
+##  Special & Modern Types
 
 ### Identity & Auto-increment
 
@@ -174,22 +174,22 @@ _Used to store embedding vectors for similarity search in AI/ML pipelines._
 
 ---
 
-## 🗺️ Type Compatibility Matrix
+##  Type Compatibility Matrix
 
 | Category | MySQL    | PostgreSQL | SQL Server  | Oracle  | BigQuery | Snowflake |
 | -------- | -------- | ---------- | ----------- | ------- | -------- | --------- |
-| Integer  | ✅        | ✅          | ✅           | ✅       | ✅        | ✅         |
-| DECIMAL  | ✅        | ✅          | ✅           | ✅       | ✅        | ✅         |
-| VARCHAR  | ✅        | ✅          | ✅           | ✅       | ✅        | ✅         |
-| BOOLEAN  | ✅        | ✅          | ❌ (use BIT) | ❌       | ✅        | ✅         |
-| JSON     | ✅ 5.7+   | ✅          | ✅ 2016+     | ✅ 12c+ | ✅        | ✅         |
-| ARRAY    | ❌        | ✅          | ❌           | ❌       | ✅        | ✅         |
-| UUID     | ❌ native | ✅          | ✅           | ❌       | ❌        | ✅         |
-| VECTOR   | ✅ 9+     | ✅ pgvector | ✅ 2025      | ✅ 23ai | ❌        | ✅         |
+| Integer  | OK        | OK          | OK           | OK       | OK        | OK         |
+| DECIMAL  | OK        | OK          | OK           | OK       | OK        | OK         |
+| VARCHAR  | OK        | OK          | OK           | OK       | OK        | OK         |
+| BOOLEAN  | OK        | OK          | NG (use BIT) | NG       | OK        | OK         |
+| JSON     | OK 5.7+   | OK          | OK 2016+     | OK 12c+ | OK        | OK         |
+| ARRAY    | NG        | OK          | NG           | NG       | OK        | OK         |
+| UUID     | NG native | OK          | OK           | NG       | NG        | OK         |
+| VECTOR   | OK 9+     | OK pgvector | OK 2025      | OK 23ai | NG        | OK         |
 
 ---
 
-## 📝 Key Principles for Type Selection
+##  Key Principles for Type Selection
 
 1. **Precision over convenience** — Use `DECIMAL` for money, never `FLOAT`
 2. **Unicode by default** — Prefer `NVARCHAR` / `VARCHAR` with UTF-8 collation for text
@@ -200,7 +200,7 @@ _Used to store embedding vectors for similarity search in AI/ML pipelines._
 
 ---
 
-## 📌 Portability Notes
+##  Portability Notes
 
 - Vendor-specific types are widely used in practice but are not uniformly portable across SQL implementations.
 - Some types originated as vendor extensions and were later standardized in part (e.g., `JSON`, `UUID`), while others remain vendor-specific.
@@ -254,7 +254,7 @@ A small update that clarified integrity constraints and fixed ambiguities. No ma
 ---
 
 
-## 1992 — SQL-92 (SQL2) ★ Major Milestone
+## 1992 — SQL-92 (SQL2) Major Milestone
 
 
 The most impactful revision. Modern SQL type systems are largely rooted here.
@@ -396,7 +396,7 @@ The rise of AI and machine learning has driven a new wave of data type innovatio
 | --------- | ----------------------- | ---------------------------------------- |
 | 1970s     | Codd's relational model | Conceptual integers, chars               |
 | 1986      | SQL-86 (ANSI)           | CHAR, INTEGER, FLOAT, DECIMAL            |
-| 1992      | SQL-92 ★                | VARCHAR, DATE, TIME, TIMESTAMP, INTERVAL |
+| 1992      | SQL-92                | VARCHAR, DATE, TIME, TIMESTAMP, INTERVAL |
 | 1999      | SQL-99                  | BOOLEAN, BLOB, CLOB, ARRAY, ROW          |
 | 2003      | SQL:2003                | XML, IDENTITY                            |
 | 2011      | SQL:2011                | Temporal / bi-temporal types             |

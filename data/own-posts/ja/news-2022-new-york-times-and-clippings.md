@@ -18,7 +18,7 @@ title: 新聞記事 2022 (The New York Times と切り抜き、画像の書き�
 
 DARIÉN GAP, PANAMA
 
-#### A girl loses her mother in the jungle on a perilous journey to reach the U.S.
+#### A girl loses her mother in the jungle on a perilous journey to reach the U.S
 
 BY JULIE TURKEWITZ
 

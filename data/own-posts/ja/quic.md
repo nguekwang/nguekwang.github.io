@@ -36,7 +36,7 @@ UDP(port_numberでapplication識別、checksumでデータ破損チェック)+QU
     
 
 <aside>
-📖 【UDPを使う理由】
+ 【UDPを使う理由】
 実際のインターネット上で実験しながら拡張が必要。
 NATやファイアウォールが使われているので、
 

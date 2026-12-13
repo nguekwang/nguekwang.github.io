@@ -4,12 +4,12 @@ title: 'systemctl: machine, job, environment and manager state commands'
 
 [systemctl-unit-file-commands.md](../systemctl-unit-file-commands/) の続き。
 
-## 3. Machine Commands
+## 3 Machine Commands
      list-machines [PATTERN...]
          List the host and all running local containers with their state. If one or more PAT‐
          TERNs are specified, only containers matching one of them are shown.
 
-## 4. Job Commands
+## 4 Job Commands
      list-jobs [PATTERN...]
          List jobs that are in progress. If one or more PATTERNs are specified, only jobs for
          units matching one of them are shown.
@@ -23,7 +23,7 @@ title: 'systemctl: machine, job, environment and manager state commands'
          no job ID is specified, cancel all pending jobs.
 
 
-## 5. Environment Commands
+## 5 Environment Commands
      systemd supports an environment block that is passed to processes  the  manager  spawns.
      The names of the variables can contain ASCII letters, digits, and the underscore charac‐
      ter.  Variable  names  cannot  be  empty or start with a digit. In variable values, most
@@ -87,7 +87,7 @@ title: 'systemctl: machine, job, environment and manager state commands'
          locally and are only meant for processes which are descendants of  the  shell.  Such
          variables in the global environment block are confusing to other processes.
 
-## 6. Manager State Commands
+## 6 Manager State Commands
      daemon-reload
          Reload  the  systemd manager configuration. This will rerun all generators (see sys‐
          temd.generator(7)), reload all unit files, and recreate the entire dependency  tree.

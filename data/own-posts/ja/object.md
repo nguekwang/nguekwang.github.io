@@ -117,7 +117,7 @@ Object: A container for key-value pairs.
     
     
 
-### **Method(Subset of Object)**
+### Method(Subset of Object)
 
 - **Initialize(Define)**
     
@@ -224,7 +224,7 @@ let myVariable = new Date
 
 ### Present time
 
-### 1970/1/1 0P.M.
+### 1970/1/1 0P.M
 
 ### YYYY-MM-DDTHH:mm:ss.sssTZD
 

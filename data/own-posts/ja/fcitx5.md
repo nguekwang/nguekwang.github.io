@@ -651,7 +651,7 @@ fcitx5-remote -s pinyin   # switch to pinyin
 fcitx5-remote -e          # tell the daemon to exit
 ```
 
-### 1. Core daemon commands
+### 1 Core daemon commands
 
 | Command | Purpose |
 |---|---|
@@ -661,7 +661,7 @@ fcitx5-remote -e          # tell the daemon to exit
 | `fcitx5 --enable <addon>` | Start with specific addon enabled |
 | `fcitx5 --disable <addon>` | Start with specific addon disabled |
 
-### 2. Remote control commands (`fcitx5-remote`)
+### 2 Remote control commands (`fcitx5-remote`)
 
 State queries:
 - `fcitx5-remote` — print current input method state (1=inactive, 2=active)
@@ -683,21 +683,21 @@ Lifecycle control:
 - `fcitx5-remote -a` — reload configuration
 - `fcitx5-remote -r` — reload addon configuration
 
-### 3. Configuration tools
+### 3 Configuration tools
 
 | Command | Purpose |
 |---|---|
 | `fcitx5-configtool` | Launch the graphical configuration GUI |
 | `fcitx5-diagnose` | Run diagnostics and print environment/configuration status |
 
-### 4. Diagnostic & debugging commands
+### 4 Diagnostic & debugging commands
 
 | Command | Purpose |
 |---|---|
 | `fcitx5-diagnose` | Comprehensive system diagnostic (checks environment variables, installed addons, etc.) |
 | `fcitx5 --verbose=<level>` | Run with specified verbosity for debugging |
 
-### 5. Dictionary/data management
+### 5 Dictionary/data management
 
 | Command | Purpose |
 |---|---|
@@ -715,7 +715,7 @@ To see all available options for any command, use `--help`, e.g. `fcitx5 --help`
 
 fcitx5 に「対応言語の固定リスト」は存在しない。fcitx5 本体は入力メソッドフレームワークであり、実際に打てる言語はインストールしたエンジンで決まる。分類軸を「言語をどの機構で実現するか」に取ると、3 つに分かれる。
 
-### 1. キーボードエンジン（変換を伴わない言語）
+### 1 キーボードエンジン（変換を伴わない言語）
 
 `keyboard` エンジンが xkeyboard-config の全レイアウトを入力メソッドとして公開する。打鍵が字にそのまま対応する言語、つまりラテン文字 / キリル文字 / ギリシャ文字 / アラビア文字 / ヘブライ文字などを書く言語はこれで足りる。fcitx5 本体だけで動き、追加パッケージは要らない。
 
@@ -727,7 +727,7 @@ localectl list-x11-keymap-layouts
 
 補助として、spell アドオンが綴り補完を、compose key と dead key が発音記号付きの字を担う。
 
-### 2. 言語専用エンジン（変換を伴う言語）
+### 2 言語専用エンジン（変換を伴う言語）
 
 1 言語に特化した変換エンジン。CJKV とインド系の一部がここに入る。
 
@@ -748,7 +748,7 @@ localectl list-x11-keymap-layouts
 | タイ語 | `fcitx5-libthai` | libthai |
 | シンハラ語 | `fcitx5-sayura` | Sayura |
 
-### 3. 汎用エンジン（データ駆動で任意の言語）
+### 3 汎用エンジン（データ駆動で任意の言語）
 
 エンジン自体は言語非依存で、外部データが言語を決める。世界の大半の言語はここで拾う。
 

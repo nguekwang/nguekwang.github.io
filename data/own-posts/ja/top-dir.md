@@ -228,7 +228,7 @@ libraryの略。binとsbinの下位階層のバイナリファイルがここに
 # filesystem hierarchy standard
 
 
-## freedesktop.org(fd.o), **X Desktop Group (XDG)**
+## freedesktop.org(fd.o), X Desktop Group (XDG)
 
 
 interoperability and shared base technology
@@ -324,7 +324,7 @@ A  for bitmap displaysa
 
 that specifies the communication between a display server and its clients
 
-## freedesktop.org(fd.o), **X Desktop Group (XDG)**
+## freedesktop.org(fd.o), X Desktop Group (XDG)
 interoperability and shared base technology 
 https://www.freedesktop.org/
 https://share.google/4MMnNQLn5RG3x3JDW
@@ -453,7 +453,7 @@ Some executable files which aren’t stored in `/bin` are used
 
 ## `/lib64` "Libraries for 64 bit architecture"
     
-## `/root` Home directory of `root` user.
+## `/root` Home directory of `root` user
     
     ```bash
     whoami
@@ -757,7 +757,7 @@ Proposed by Lennart Poettering (~2010). The `/bin`/`/sbin`/`/lib` split from `/u
 ```
 
 
-Adoption timeline: Fedora (2012) → Arch → Debian/Ubuntu.
+Adoption timeline: Fedora (2012) -> Arch -> Debian/Ubuntu.
 
 ---
 
@@ -770,12 +770,12 @@ https://refspecs.linuxfoundation.org/FHS_3.0/fhs/index.html
 | 1970s–80s | BSD extends `/usr`; `/home`, `/usr/local` appear | Expand the secondary hierarchy; move user homes out of `/usr` | `/bin` `/dev` `/etc` **`/home`**<br>`/lib` `/tmp` `/usr` |
 | 1991 | Linux created; no standard layout | Each distro self-organized; no cross-distro compatibility | *(no standard — varied by distro)* |
 | 1993 | FSSTND: first Linux standard; `/var`, `/sbin`, `/proc` added | Unify Linux layouts across distributions to enable portable scripts | `/bin` **`/boot`** `/dev` `/etc`<br>`/home` `/lib` **`/proc`** **`/root`**<br>**`/sbin`** `/tmp` `/usr` **`/var`** |
-| 1994 | FHS 1.0: extended to all Unix-likes | Extend the standard beyond Linux to all Unix-like systems | ← same as 1993 |
+| 1994 | FHS 1.0: extended to all Unix-likes | Extend the standard beyond Linux to all Unix-like systems | <- same as 1993 |
 | 1997 | FHS 2.0: `/opt`, `/srv` added | Add dedicated slots for optional third-party packages and service data | `/bin` `/boot` `/dev` `/etc`<br>`/home` `/lib` **`/mnt`** **`/opt`**<br>`/proc` `/root` `/sbin` **`/srv`**<br>`/tmp` `/usr` `/var` |
 | 2003 | Linux 2.6: `/sys` (sysfs) added | Expose kernel objects as a navigable virtual filesystem | + **`/sys`** |
 | 2011 | `/run` replaces `/var/run` for early-boot data | Provide a tmpfs-backed directory available before `/var` is mounted | + **`/run`** |
 | 2012+ | `/usr` merge adopted by major distros | Eliminate the historical `/bin` vs `/usr/bin` split — a hardware artifact with no modern rationale | `/bin→usr/bin` `/boot` `/dev`<br>`/etc` `/home` `/lib→usr/lib`<br>`/lib64→usr/lib64` `/mnt` `/opt`<br>`/proc` `/root` `/run`<br>`/sbin→usr/sbin` `/srv` `/sys`<br>`/tmp` `/usr` `/var` |
-| 2015 | FHS 3.0 (current standard) | Minor clarifications; formally document `/run` | ← same as 2012+ |
+| 2015 | FHS 3.0 (current standard) | Minor clarifications; formally document `/run` | <- same as 2012+ |
 
 ## XDG と FHS の違い
 
@@ -785,15 +785,15 @@ https://refspecs.linuxfoundation.org/FHS_3.0/fhs/index.html
   - `~/.config/...` ($XDG_CONFIG_HOME)
   - `~/.local/...` ($XDG_DATA_HOME, $XDG_STATE_HOME)
 - **FHS**: システム全体（root）のディレクトリレイアウト
-  - `/usr/bin` → `/bin`
-  - `/usr/sbin` → `/sbin`
-  - `/usr/lib` → `/lib`
+  - `/usr/bin` -> `/bin`
+  - `/usr/sbin` -> `/sbin`
+  - `/usr/lib` -> `/lib`
   - （`/usr` merge）
 
 ### 何故生まれたか？
 
-- アプリの設定ファイルをどこに置くか、という問題 → XDG
-- ディスク（システム全体）をどう使うか、という問題 → FHS
+- アプリの設定ファイルをどこに置くか、という問題 -> XDG
+- ディスク（システム全体）をどう使うか、という問題 -> FHS
 
 ### 考えたい問い
 

@@ -32,7 +32,7 @@ backtracking is the most time-waste tasks
 ### Functional Requirements
 # Functional Requirements
 
-## 1. Overview
+## 1 Overview
 - **System Name:**
 - **Version:**
 - **Last Updated:**
@@ -40,7 +40,7 @@ backtracking is the most time-waste tasks
 
 ---
 
-## 2. Actors
+## 2 Actors
 | Actor | Description |
 |-------|-------------|
 | Admin User | |
@@ -49,7 +49,7 @@ backtracking is the most time-waste tasks
 
 ---
 
-## 3. Functional Requirements
+## 3 Functional Requirements
 
 ### 3.1 [Feature Name]
 
@@ -89,14 +89,14 @@ backtracking is the most time-waste tasks
 
 ---
 
-## 4. Dependencies & Constraints
+## 4 Dependencies & Constraints
 - **Related IFs (Interface Definitions):**
 - **External Systems:**
 - **Known Constraints:**
 
 ---
 
-## 5. Open Questions / TBD
+## 5 Open Questions / TBD
 | # | Question | Owner | Due Date |
 |---|----------|-------|----------|
 | 1 | | | |

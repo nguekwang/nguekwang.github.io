@@ -4,7 +4,7 @@ title: WezTerm
 
 WezTerm is a GPU-accelerated, cross-platform terminal emulator and multiplexer written in Rust, configured entirely in Lua. Unlike static-config terminals (Alacritty, foot), WezTerm exposes a full Lua API with event hooks, runtime object manipulation, and a plugin system — making it closer to a programmable terminal platform than a simple emulator. Unlike static config formats (YAML/TOML), Lua enables fully programmatic, dynamic configuration portable across machines.
 
-## 1. meta / config
+## 1 meta / config
 
 ### Installation
 
@@ -52,7 +52,7 @@ WezTerm is a GPU-accelerated, cross-platform terminal emulator and multiplexer w
 - Dynamic theming — switch scheme based on OS dark/light mode at runtime (`wezterm.gui.get_appearance()`)
 - Per-window config overrides — different theme per window
 
-## 2. Terminal Emulation (Core)
+## 2 Terminal Emulation (Core)
 
 ### Rendering
 
@@ -78,7 +78,7 @@ WezTerm is a GPU-accelerated, cross-platform terminal emulator and multiplexer w
 - xterm-style mouse selection, bracketed paste support, `Shift-Insert` paste
 - Primary selection + clipboard independently configurable
 
-## 3. manipulation (CRUD)
+## 3 manipulation (CRUD)
 
 ### Create
 
@@ -106,14 +106,14 @@ WezTerm is a GPU-accelerated, cross-platform terminal emulator and multiplexer w
 
 - `CloseCurrentPane { confirm = false }`, `CloseCurrentTab { confirm = false }`, `QuitApplication`, `DetachDomain` (disconnect remote mux), `wezterm cli kill-pane --pane-id <id>`
 
-## 4. Window & Pane Hierarchy
+## 4 Window & Pane Hierarchy
 
 - **Workspaces** — named session groups (like tmux sessions)
 - **Windows** — multiple OS windows (`Super-N`)
 - **Tabs** — per-window (`Super-T`, navigate: `Super-Shift-[/]`, jump: `Super-[1-9]`)
 - **Panes** — splits within a tab (horizontal/vertical); resize, zoom (toggle fullscreen within tab), rotate, move to new tab/window, focus-follows-mouse (optional)
 
-## 5. Auxiliary Operations
+## 5 Auxiliary Operations
 
 Capabilities that don't map cleanly to resource CRUD — cross-cutting concerns at the input, navigation, and integration layers.
 
@@ -148,15 +148,15 @@ Capabilities that don't map cleanly to resource CRUD — cross-cutting concerns 
 - Configurable scrollback buffer size (`scrollback_lines`); navigate with mouse wheel, `Shift-PageUp/Down`
 - Search Mode: `Ctrl-Shift-F`, regex or plain text
 - Copy Mode: Vim-like navigation, visual/line/block selection, navigate by word/semantic zone/prompt boundary
-- Quick Select Mode: `Ctrl-Shift-Space`, pattern-matches on-screen content (URLs, hashes, paths, custom regex) → yank to clipboard without the mouse — directly addresses **yanking stdout**
+- Quick Select Mode: `Ctrl-Shift-Space`, pattern-matches on-screen content (URLs, hashes, paths, custom regex) -> yank to clipboard without the mouse — directly addresses **yanking stdout**
 
-## 6. Remote Connectivity
+## 6 Remote Connectivity
 
 - **SSH**: built-in SSH client with native tab support (`wezterm ssh`); reads `~/.ssh/config`, enumerates hosts via `wezterm.enumerate_ssh_hosts()`; SSH multiplexer domain attaches remote mux over SSH
 - **Multiplexer (MUX) domains**: local (Unix domain socket), remote SSH tunnel, remote TLS over TCP/IP (`tls_clients`/`tls_servers`); attach/detach domains programmatically
 - **Other connections**: WSL domains (Windows Subsystem for Linux); serial ports for embedded/Arduino work (`wezterm serial`)
 
-## 7. Lua API & Scripting
+## 7 Lua API & Scripting
 
 ### Event System
 
@@ -204,12 +204,12 @@ WezTerm fires named events that Lua callbacks subscribe to via `wezterm.on(event
 - Install via `wezterm.plugin.require('https://github.com/...')`
 - Auto-update with `wezterm.plugin.update_all()`
 
-## 8. Appearance & Theming
+## 8 Appearance & Theming
 
 - **Tab Bar**: position top/bottom; fancy or retro style; fully custom Lua-rendered content (icons, colors, process name, CWD); left/right live-updating status areas
 - **Window**: decorations (title bar, border, integrated buttons), padding, cursor style/blink rate, scrollbar
 
-## 9. CLI Interface (`wezterm cli`)
+## 9 CLI Interface (`wezterm cli`)
 
 External scripting/control of a running WezTerm instance from any shell or script.
 
@@ -217,16 +217,16 @@ External scripting/control of a running WezTerm instance from any shell or scrip
 - **Tab & window control**: `activate-tab`, `spawn` (open new tab/pane with a command), `set-tab-title`, `set-window-title`, `rename-workspace`
 - **Data access**: `get-text --pane-id <id>` (dump visible pane content, pipeable — useful for yanking stdout), `send-text --pane-id <id>` (inject text), `list` (enumerate windows/tabs/panes with IDs), `list-clients` (connected mux clients)
 
-## 10. Neovim Integration
+## 10 Neovim Integration
 
-- **Protocol support**: Kitty keyboard protocol → Neovim 0.10+ key disambiguation; Kitty graphics protocol → `image.nvim` inline rendering; true color → exact colorscheme rendering; undercurl support → LSP diagnostic styling
+- **Protocol support**: Kitty keyboard protocol -> Neovim 0.10+ key disambiguation; Kitty graphics protocol -> `image.nvim` inline rendering; true color -> exact colorscheme rendering; undercurl support -> LSP diagnostic styling
 - **Pane navigation**: `smart-splits.nvim` (seamless `Ctrl-h/j/k/l` across Neovim splits and WezTerm panes); `wezterm-config.nvim` (interact with WezTerm config from inside Neovim)
 - **Stdout yanking workflow**:
   - Option A — Quick Select (`Ctrl-Shift-Space`): pattern-match any on-screen token to clipboard, no Neovim required
   - Option B — Copy Mode: Vim-motion navigation into scrollback, visual selection, yank to system clipboard
   - Option C — `wezterm cli get-text --pane-id <id>`: dump any pane's content to stdout, fully scriptable
 
-## 11. Plugin Ecosystem (Community)
+## 11 Plugin Ecosystem (Community)
 
 Community plugins are Lua modules installed via `wezterm.plugin.require(url)`.
 
@@ -234,7 +234,7 @@ Community plugins are Lua modules installed via `wezterm.plugin.require(url)`.
 - **Workspace switching**: `smart_workspace_switcher.wezterm` (fuzzy + zoxide), `mikkasendke/sessionizer.wezterm` (open Git repos as workspaces, like tmux-sessionizer), `workspace-picker.wezterm`, `wsinit.wezterm` (structured workspace init)
 - **UI enhancements**: `tabline.wez` (retro tab bar, lualine.nvim-style config), `bar.wezterm`, `wezterm-cmdpicker` (command palette fuzzy picker)
 - **Keybinding & pane utilities**: `modal.wezterm` (Vim-like modal keybindings), `wez-pain-control` (tmux-pain-control-style), `pivot_panes.wezterm` (toggle pane orientation), `stack.wez` (stacked pane mode), `quick_domains.wezterm` (fast SSH domain search/attach)
-- **AI integration**: `ai-helper.wezterm` (natural language → CLI command via LM Studio/Gemini), `wezterm-quota-limit` (Claude API usage in status bar), `wezterm-agent-deck` (monitors AI coding agents, status in tabs)
+- **AI integration**: `ai-helper.wezterm` (natural language -> CLI command via LM Studio/Gemini), `wezterm-quota-limit` (Claude API usage in status bar), `wezterm-agent-deck` (monitors AI coding agents, status in tabs)
 
 ## Platform Notes (Arch Linux)
 

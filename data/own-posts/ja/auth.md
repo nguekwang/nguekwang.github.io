@@ -16,7 +16,7 @@ title: openid
 ---
 
 
-# 1. What Are Tokens?
+# 1 What Are Tokens?
 
 
 In modern authentication systems, **tokens** are short-lived credentials that prove a user or client has been authorized to access a resource. Rather than sending a username and password with every request, clients receive tokens after a successful login and use those tokens to authenticate subsequent API calls.
@@ -25,7 +25,7 @@ In modern authentication systems, **tokens** are short-lived credentials that pr
 ---
 
 
-# 2. Access Token vs Refresh Token
+# 2 Access Token vs Refresh Token
 
 
 | Property          | Access Token                             | Refresh Token                        |
@@ -42,7 +42,7 @@ In modern authentication systems, **tokens** are short-lived credentials that pr
 ---
 
 
-# 3. How Tokens Are Issued (OAuth 2.0 Flow)
+# 3 How Tokens Are Issued (OAuth 2.0 Flow)
 
 
 ## Step 1 — Initial Login (Authorization Code Flow)
@@ -112,7 +112,7 @@ When the refresh token itself expires, the user must log in again from the begin
 ---
 
 
-# 4. Can the Auth Server and API Server Share the Same Machine?
+# 4 Can the Auth Server and API Server Share the Same Machine?
 
 
 **Yes — and it is common in smaller systems.** The key distinction is between _logical separation_ and _physical separation_.
@@ -143,7 +143,7 @@ When the refresh token itself expires, the user must log in again from the begin
 ---
 
 
-# 5. What Is a Port Number — and What Concept Does It Correspond To?
+# 5 What Is a Port Number — and What Concept Does It Correspond To?
 
 
 A **port number** is a numeric identifier (0–65535) assigned at the transport layer (OSI Layer 4) to distinguish between different processes or services running on the same machine.
@@ -186,10 +186,10 @@ Both services run on the same physical machine (same IP), but they are logically
 ---
 
 
-# 6. Key Takeaways
+# 6 Key Takeaways
 
 - **Access tokens** are short-lived credentials used for every API request. **Refresh tokens** are long-lived and exist solely to renew access tokens without requiring re-login.
-- Tokens are issued via a standard OAuth 2.0 flow: login → receive both tokens → use access token → refresh when expired → re-login when refresh token expires.
+- Tokens are issued via a standard OAuth 2.0 flow: login -> receive both tokens -> use access token -> refresh when expired -> re-login when refresh token expires.
 - The auth server and API server **can share the same machine**, but should be logically separated (different ports/processes). Physical separation is recommended for security and fault isolation at enterprise scale.
 - A **port number** corresponds to the concept of a _service endpoint_ or _process binding_ — it answers "which service on this machine?", just as an IP address answers "which machine?".
 
@@ -199,7 +199,7 @@ Both services run on the same physical machine (same IP), but they are logically
 GPGの基本的な使い方をご説明します。
 
 
-## 1. GPG鍵の作成
+## 1 GPG鍵の作成
 
 
 ```bash
@@ -223,7 +223,7 @@ gpg --list-keys
 ```
 
 
-## 2. ファイルを暗号化（鍵をかける）
+## 2 ファイルを暗号化（鍵をかける）
 
 
 ```bash
@@ -247,7 +247,7 @@ gpg --symmetric secret.txt
 ```
 
 
-## 3. 暗号化を解除（復号化）
+## 3 暗号化を解除（復号化）
 
 
 ```bash
@@ -286,7 +286,7 @@ gpg document.txt.gpg  # 自動的に document.txt が作成されます
 GPGの基本的な使い方をご説明します。
 
 
-## 1. GPG鍵の作成
+## 1 GPG鍵の作成
 
 
 ```bash
@@ -310,7 +310,7 @@ gpg --list-keys
 ```
 
 
-## 2. ファイルを暗号化（鍵をかける）
+## 2 ファイルを暗号化（鍵をかける）
 
 
 ```bash
@@ -334,7 +334,7 @@ gpg --symmetric secret.txt
 ```
 
 
-## 3. 暗号化を解除（復号化）
+## 3 暗号化を解除（復号化）
 
 
 ```bash
@@ -375,7 +375,7 @@ https://auth.pilcrowonpaper.com/
 GPGの基本的な使い方をご説明します。
 
 
-## 1. GPG鍵の作成
+## 1 GPG鍵の作成
 
 
 ```bash
@@ -399,7 +399,7 @@ gpg --list-keys
 ```
 
 
-## 2. ファイルを暗号化（鍵をかける）
+## 2 ファイルを暗号化（鍵をかける）
 
 
 ```bash
@@ -423,7 +423,7 @@ gpg --symmetric secret.txt
 ```
 
 
-## 3. 暗号化を解除（復号化）
+## 3 暗号化を解除（復号化）
 
 
 ```bash
@@ -464,7 +464,7 @@ gpg document.txt.gpg  # 自動的に document.txt が作成されます
 GPGの基本的な使い方をご説明します。
 
 
-## 1. GPG鍵の作成
+## 1 GPG鍵の作成
 
 
 ```bash
@@ -488,7 +488,7 @@ gpg --list-keys
 ```
 
 
-## 2. ファイルを暗号化（鍵をかける）
+## 2 ファイルを暗号化（鍵をかける）
 
 
 ```bash
@@ -512,7 +512,7 @@ gpg --symmetric secret.txt
 ```
 
 
-## 3. 暗号化を解除（復号化）
+## 3 暗号化を解除（復号化）
 
 
 ```bash
@@ -573,7 +573,7 @@ gpg document.txt.gpg  # 自動的に document.txt が作成されます
 何か具体的な用途があれば、より詳しくご説明できます！
 GPGの基本的な使い方をご説明します。
 
-## 1. GPG鍵の作成
+## 1 GPG鍵の作成
 
 ```bash
 gpg --full-generate-key
@@ -591,7 +591,7 @@ gpg --full-generate-key
 gpg --list-keys
 ```
 
-## 2. ファイルを暗号化（鍵をかける）
+## 2 ファイルを暗号化（鍵をかける）
 
 ```bash
 # 特定の受信者用に暗号化
@@ -638,7 +638,7 @@ gpg document.txt.gpg  # 自動的に document.txt が作成されます
 
 何か具体的な用途があれば、より詳しくご説明できます！
 
-## 3. 暗号化を解除（復号化）
+## 3 暗号化を解除（復号化）
 
 ```bash
 gpg --decrypt 暗号化ファイル名 > 出力ファイル名
@@ -664,7 +664,7 @@ gpg document.txt.gpg  # 自動的に document.txt が作成されます
 
 何か具体的な用途があれば、より詳しくご説明できます！
 
-## 2. ファイルを暗号化（鍵をかける）
+## 2 ファイルを暗号化（鍵をかける）
 
 
 ```bash
@@ -688,4 +688,4 @@ gpg --symmetric secret.txt
 ```
 
 
-## 3. 暗号化を解除（復号化）
+## 3 暗号化を解除（復号化）

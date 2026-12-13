@@ -15,11 +15,11 @@ manipulate table
 
 # classification of database
 
-## 1. Relational DB
+## 1 Relational DB
 
-## 2. Hierarchical DB
+## 2 Hierarchical DB
 
-## 3. Network DB
+## 3 Network DB
 
 ## Query languages
 ### Hierarchical Databases

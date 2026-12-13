@@ -122,7 +122,7 @@ git branch
 ## Option
 git -f ...
 git ...
-### 2. 
+### 2
 
 ```shell
 git log
@@ -218,12 +218,12 @@ git show <commit-id>
 ### Setup & workflow reference outline
 1. 設定: `git config` / `git clone` / `git remote`
 2. ブランチ操作: 確認 `git branch` / 分離 `git checkout` / 合流 `git merge`
-3. 開発: 確認 (`git status` / `git log` / `git diff`) → 追加 (`git add` / `git commit`) → 削除/復元 (`git reset` / `git revert`)
+3. 開発: 確認 (`git status` / `git log` / `git diff`) -> 追加 (`git add` / `git commit`) -> 削除/復元 (`git reset` / `git revert`)
 4. リモートとの通信: `git push` / `git fetch` / `git pull`
 5. ファイル管理: `git rm` / `git clean` / `git mv`
 6. レポジトリの最適化/検査: `git gc`
 
-ブランチとは。分ける(ブランチを切る) → 開発を進める → 戻す(マージする)。
+ブランチとは。分ける(ブランチを切る) -> 開発を進める -> 戻す(マージする)。
 
 マージの方法:
 - 二股があって両方で別々の箇所を変更した場合: 3-ways merge / Rebase (1. ブランチに本流の変更を取り込む 2. ブランチの変更を本流に取り込む)
@@ -285,6 +285,6 @@ git push <リモート名> <ブランチ名>
 git push origin master
 ```
 
-access to a file (CUI Git): `clone リポジトリのURL` → `cd リポジトリ名` → `code .` (VS Code で開く)。
+access to a file (CUI Git): `clone リポジトリのURL` -> `cd リポジトリ名` -> `code .` (VS Code で開く)。
 
 GithubDesktop / git config / How to reconcile merge conflicts は個別のNotionページとして参照されていたが、本ファイルの既存セクションでおおむね扱われている内容と重複。

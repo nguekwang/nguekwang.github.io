@@ -32,7 +32,7 @@ This page summarizes the key concepts from Section 1.3 of the book on CCCM (Cros
 ---
 
 
-## 1. Why CCCM Now?
+## 1 Why CCCM Now?
 
 
 CCCM is gaining attention because achieving One-to-One communication across cross-channels has become a critical challenge in marketing strategy for many companies.
@@ -46,7 +46,7 @@ To understand CCCM, two key elements must first be clarified:
 ---
 
 
-## 2. One-to-One Is Not Personalization
+## 2 One-to-One Is Not Personalization
 
 
 (この節の一部の段落は [martech-landscape.md](../../../en/blog/martech-landscape/) と重複するため削除した。重複分は martech-landscape.md を参照。)
@@ -62,7 +62,7 @@ Key distinctions:
 ---
 
 
-## 3. Customer Share vs. Market Share
+## 3 Customer Share vs. Market Share
 
 
 One-to-One Marketing prioritizes **customer share** over market share.
@@ -75,7 +75,7 @@ One-to-One Marketing prioritizes **customer share** over market share.
 ---
 
 
-## 4. The Evolution (and Distortion) of One-to-One
+## 4 The Evolution (and Distortion) of One-to-One
 
 
 In the ~20 years since _ONE to ONE Marketing_ was published:
@@ -93,7 +93,7 @@ As a result, One-to-One communication shifted from **LTV maximization** toward *
 ---
 
 
-## 5. The Renewed Relevance of One-to-One (→ CCCM)
+## 5 The Renewed Relevance of One-to-One (-> CCCM)
 
 
 With the internet and social media maturity:
@@ -143,7 +143,7 @@ One-to-One communication can be categorized into two fundamentally different typ
 | -------------------- | -------------------------------------------------------- | ---------------------------------------------------------------------------------- |
 | **Trigger**          | Company's intent / promotion plan                        | Customer's action or situation change                                              |
 | **Data used**        | Historical data (past behavior)                          | Real-time behavioral data                                                          |
-| **Design approach**  | Segmentation → Targeting → Content optimization          | Customer journey-based scenario                                                    |
+| **Design approach**  | Segmentation -> Targeting -> Content optimization          | Customer journey-based scenario                                                    |
 | **Relevancy**        | Medium (higher than mass, lower than customer-initiated) | High (perceived as "just for me")                                                  |
 | **Operational cost** | High                                                     | Relatively lower once automated                                                    |
 | **Typical examples** | RFM-based loyalty programs, cluster-targeted DMs         | Cart abandonment emails, transactional mails, push notifications based on location|
@@ -152,7 +152,7 @@ One-to-One communication can be categorized into two fundamentally different typ
 ---
 
 
-## 1. Two Types of One-to-One
+## 1 Two Types of One-to-One
 
 
 ### Company-Initiated
@@ -171,7 +171,7 @@ The company starts with a message it wants to deliver, then uses accumulated **h
 **Examples:**
 
 - Rank-up congratulation messages via loyalty programs
-- Cluster-based DMs (e.g., loyal customers who love luxury brands but haven't purchased coats yet → invite to a Burberry coat members-only sale)
+- Cluster-based DMs (e.g., loyal customers who love luxury brands but haven't purchased coats yet -> invite to a Burberry coat members-only sale)
 - Personalized email magazine content based on purchase history
 
 **Limitations:**
@@ -198,8 +198,8 @@ Communication is **triggered by the customer's own action or situational change*
 - Order confirmation / shipping notification emails (transactional mails)
 - Follow-up emails 1 day / 3 days / 5 days after a product inquiry
 - Push notification with a coupon when a customer is near a store (location-based)
-- Cart abandonment follow-up email → CVR is tens of times higher than personalized email magazines
-- Travel booking site: flight fare alert → hotel recommendation → local event info → weather forecast before departure
+- Cart abandonment follow-up email -> CVR is tens of times higher than personalized email magazines
+- Travel booking site: flight fare alert -> hotel recommendation -> local event info -> weather forecast before departure
 
 **Why it works — Relevancy:**
 
@@ -217,7 +217,7 @@ Customer-initiated One-to-One scores high on relevancy because the reason the me
 ---
 
 
-## 2. The Shift: From Company-Initiated to Customer-Initiated
+## 2 The Shift: From Company-Initiated to Customer-Initiated
 
 
 Historically, company-initiated One-to-One was the mainstream, as customer data was limited to purchase history and real-time data collection was not yet feasible. Customer-initiated communication was treated as little more than transactional messaging (e.g., order confirmations).
@@ -225,18 +225,18 @@ Historically, company-initiated One-to-One was the mainstream, as customer data 
 
 The shift occurred when the infrastructure to **collect and process massive amounts of customer data in real time** became available:
 
-- Online access logs → real-time behavioral data on the web
-- E-commerce and in-store purchase data → reflected instantly in customer databases
-- Smartphone GPS and beacons → location data in real time
+- Online access logs -> real-time behavioral data on the web
+- E-commerce and in-store purchase data -> reflected instantly in customer databases
+- Smartphone GPS and beacons -> location data in real time
 
 With this data, CCCM now enables communication with **each individual at the optimal moment**, based on their current situation.
 
-> ⚠️ Data collection requires customer consent and transparent disclosure. As the volume and variety of data grows, companies must handle personal and personal data with great care. Earning permission requires offering clear benefits to the customer — which is only possible through a genuine customer service mindset.
+> Data collection requires customer consent and transparent disclosure. As the volume and variety of data grows, companies must handle personal and personal data with great care. Earning permission requires offering clear benefits to the customer — which is only possible through a genuine customer service mindset.
 
 ---
 
 
-## 3. "Timing One-to-One" — The New Standard
+## 3 "Timing One-to-One" — The New Standard
 
 
 Customer attention is increasingly fragmented. Even the most refined message will not land if the customer's attention is elsewhere. The goal of real-time data is to **catch the moment when the customer's attention is directed toward you** and deliver the right message at that instant.
@@ -246,13 +246,13 @@ Customer attention is increasingly fragmented. Even the most refined message wil
 **Evidence — A/B test by a U.S. travel booking site:**
 
 - Sent flight search abandonment reminder emails
-- Original timing: next day after search → already impressive CVR
-- Updated timing: 4 hours after search → CVR was ~1.5x higher than next-day send
+- Original timing: next day after search -> already impressive CVR
+- Updated timing: 4 hours after search -> CVR was ~1.5x higher than next-day send
 
 ---
 
 
-## 4. Real-Time Data Evolves Customer-Initiated One-to-One
+## 4 Real-Time Data Evolves Customer-Initiated One-to-One
 
 
 Responding to "right now, this moment" changes is fundamentally closer to **customer service** than promotion. Real-time data-powered One-to-One communication moves closer to the original One-to-One concept of building long-term relationships.
@@ -269,7 +269,7 @@ For customers who are hesitating ("Should I buy this?", "Will it be OK?"), servi
 ---
 
 
-## 5. From Promotion to Customer Experience
+## 5 From Promotion to Customer Experience
 
 
 Future real-time data will expand beyond location to **sensing data** — GPS, accelerometers, temperature sensors, cameras, wearables, IoT devices (cars, home appliances).
@@ -442,7 +442,7 @@ Despite abundant data, most organizations face three structural problems:
 ### The Analytics Cycle
 
 
-Effective DMP operation requires a continuous cycle: **Collect → Unify → Analyze → Activate → Measure → Refine**. Organizations that break this cycle at any step fail to realize DMP value.
+Effective DMP operation requires a continuous cycle: **Collect -> Unify -> Analyze -> Activate -> Measure -> Refine**. Organizations that break this cycle at any step fail to realize DMP value.
 
 
 ### Organizational & Talent Requirements
@@ -463,7 +463,7 @@ Effective DMP operation requires a continuous cycle: **Collect → Unify → Ana
 
 | Use Case                         | Description                                                                                                                                 |
 | -------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------- |
-| Retargeting with intent modeling | Moving beyond page-visit signals to model user intent stages (awareness → consideration → purchase intent), improving conversion efficiency |
+| Retargeting with intent modeling | Moving beyond page-visit signals to model user intent stages (awareness -> consideration -> purchase intent), improving conversion efficiency |
 | Lookalike audience expansion     | Extending reach by modeling high-value customer profiles against third-party data pools                                                     |
 | Cross-brand data partnerships    | Enabling inter-brand customer data exchange through consented, privacy-safe data clean rooms (e.g., AWS Clean Rooms, Google PAIR)           |
 | Suppression & frequency capping  | Excluding converted users or capping impressions across channels to reduce waste                                                            |
@@ -495,7 +495,7 @@ This note organizes the key concepts of online advertising in a concept-first st
 ---
 
 
-## 1. Types of Online Advertising
+## 1 Types of Online Advertising
 
 
 ### Definitions
@@ -525,7 +525,7 @@ This note organizes the key concepts of online advertising in a concept-first st
 | Email     | Direct approach to target; high information volume; short steps to CV           | Limited to existing customers; cannot expand awareness to new users       |
 
 
-### ⚠️ Key Pitfalls
+### Key Pitfalls
 
 - The intermediary company in affiliate advertising is called an **Affiliate ASP** (not "Affiliater ASP" — this is incorrect).
 - The defining characteristic of native ads is that **they do not explicitly disclose their ad nature**.
@@ -533,7 +533,7 @@ This note organizes the key concepts of online advertising in a concept-first st
 ---
 
 
-## 2. Ad Delivery Mechanisms
+## 2 Ad Delivery Mechanisms
 
 
 ### Ecosystem Players
@@ -565,7 +565,7 @@ This note organizes the key concepts of online advertising in a concept-first st
 (この節の一部の段落は [martech-landscape.md](../../../en/blog/martech-landscape/) と重複するため削除した。重複分は martech-landscape.md を参照。)
 
 
-### ⚠️ Key Pitfalls
+### Key Pitfalls
 
 - Relationship between Ad Network and Ad Exchange: **Ad Exchange bundles Ad Networks**, not the other way around.
 - DSP = tool for **advertisers**; SSP = tool for **media**. Do not confuse these.
@@ -573,7 +573,7 @@ This note organizes the key concepts of online advertising in a concept-first st
 ---
 
 
-## 3. Ad Ecosystem Players
+## 3 Ad Ecosystem Players
 
 
 ### Key Companies by Role
@@ -598,7 +598,7 @@ Ad agencies operate advertising on behalf of advertisers. The standard fee for o
 ---
 
 
-## 4. Ad Effectiveness Measurement
+## 4 Ad Effectiveness Measurement
 
 
 ### Four Advertising Objectives and KPIs
@@ -625,11 +625,11 @@ Ad agencies operate advertising on behalf of advertisers. The standard fee for o
 | Item             | Detail                                                                                       |
 | ---------------- | -------------------------------------------------------------------------------------------- |
 | What is ROAS?    | An analysis method that measures how much revenue is generated relative to advertising cost. |
-| Formula          | Revenue from ads ÷ Ad cost × 100%                                                            |
+| Formula          | Revenue from ads ÷ Ad cost x 100%                                                            |
 | Full name of LTV | Life Time Value                                                                              |
 
 
-### ⚠️ Key Pitfalls
+### Key Pitfalls
 
 - Objective ③ is **"Acquire Conversions"**, not "Acquire Customers." Do not confuse these.
 - CT vs. CTR: CT = number of clicks; CTR = click-through rate (ratio). Do not mix them up.
@@ -637,7 +637,7 @@ Ad agencies operate advertising on behalf of advertisers. The standard fee for o
 ---
 
 
-## 5. Attribution Analysis
+## 5 Attribution Analysis
 
 
 ### Concept
@@ -662,7 +662,7 @@ Ad agencies operate advertising on behalf of advertisers. The standard fee for o
 ---
 
 
-## 6. SEM and SEO
+## 6 SEM and SEO
 
 
 ### Definitions and Structure

@@ -114,8 +114,8 @@ When multiple transactions run simultaneously, **locks** prevent data conflicts.
 
 |  | S-Lock requested | X-Lock requested |
 | --- | --- | --- |
-| **S-Lock held** | ✅ Compatible | ❌ Blocked |
-| **X-Lock held** | ❌ Blocked | ❌ Blocked |
+| **S-Lock held** | OK Compatible | NG Blocked |
+| **X-Lock held** | NG Blocked | NG Blocked |
 
 > Rule of thumb: *Readers can share; writers need exclusive access.*
 
@@ -143,8 +143,8 @@ In a distributed system, you cannot issue a simple `COMMIT` because each node is
 
 **Phase 2 — Commit or Abort (Decision)**
 
-- If **all** Participants vote YES → Coordinator sends `COMMIT` to all.
-- If **any** Participant votes NO → Coordinator sends `ABORT` (rollback) to all.
+- If **all** Participants vote YES -> Coordinator sends `COMMIT` to all.
+- If **any** Participant votes NO -> Coordinator sends `ABORT` (rollback) to all.
 
 ## Message Flow
 

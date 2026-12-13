@@ -142,7 +142,7 @@ LEFT JOIN B ON A.id = B.id;
 | LEFT JOIN | All left rows + matched right rows (NULLs for unmatched) | Yes |
 | RIGHT JOIN | All right rows + matched left rows (NULLs for unmatched) | Yes |
 | FULL OUTER JOIN | All rows from both tables (NULLs for unmatched on either side) | Yes |
-| CROSS JOIN | Cartesian product — every row × every row | No |
+| CROSS JOIN | Cartesian product — every row x every row | No |
 | SELF JOIN | Table joined to itself (requires aliases). Implemented via any JOIN type — commonly `LEFT JOIN` (includes unmatched rows) or `INNER JOIN` (matched rows only). | Yes |
 
 A `JOIN` combines rows from two or more tables based on a related column between them. It is the primary way to query data spread across multiple tables in a relational database.
@@ -218,8 +218,8 @@ RANK() OVER (ORDER BY salary_int DESC)
 
 | Function | ORDER BY required? |
 |---|:---:|
-| `RANK`, `DENSE_RANK`, `ROW_NUMBER` | ✓ |
-| `LAG`, `LEAD` | ✓ |
+| `RANK`, `DENSE_RANK`, `ROW_NUMBER` | OK |
+| `LAG`, `LEAD` | OK |
 | `FIRST_VALUE`, `LAST_VALUE` | optional (meaningless without it) |
 | `SUM`, `COUNT`, `AVG` as window functions | optional |
 
@@ -253,14 +253,14 @@ AVG(price_int) OVER (ORDER BY date_date ROWS BETWEEN 1 PRECEDING AND 1 FOLLOWING
 
 | | Scalar | Aggregate | Window |
 |---|---|---|---|
-| Looks at | 1 row | N rows → 1 group | N rows (a window) |
+| Looks at | 1 row | N rows -> 1 group | N rows (a window) |
 | Collapses rows? | No | Yes | No |
 | Returns | 1 value per input row | 1 value per group | 1 value per input row |
 | Requires | — | `GROUP BY` or `SELECT` alone | `OVER (...)` |
-| `WHERE` | ✓ | ✗ | ✗ |
-| `HAVING` | ✓ | ✓ | ✗ |
-| `SELECT` | ✓ | ✓ | ✓ |
-| `ORDER BY` | ✓ | ✓ | ✓ |
+| `WHERE` | OK | NG | NG |
+| `HAVING` | OK | OK | NG |
+| `SELECT` | OK | OK | OK |
+| `ORDER BY` | OK | OK | OK |
 
 ### Common window functions
 

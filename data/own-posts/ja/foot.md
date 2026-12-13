@@ -2,11 +2,11 @@
 title: terminal
 ---
 
-📋 FOOT.ini 設定ガイド（MECE・階層構造）
+ FOOT.ini 設定ガイド（MECE・階層構造）
 
 ---
 
-1️⃣ 基本動作設定 [main]
+1⃣ 基本動作設定 [main]
 
 1.1 シェル・実行環境
 
@@ -146,7 +146,7 @@ title: terminal
 
 ---
 
-2️⃣ 環境変数設定 [environment]
+2⃣ 環境変数設定 [environment]
 
 - 形式: 名前=値
 - 例: MY_VAR=value
@@ -155,7 +155,7 @@ title: terminal
 
 ---
 
-3️⃣ セキュリティ設定 [security]
+3⃣ セキュリティ設定 [security]
 
 - osc52 (列挙): OSC-52クリップボードアクセス
   - 値: disabled, copy-enabled, paste-enabled, enabled (デフォルト)
@@ -163,7 +163,7 @@ title: terminal
 
 ---
 
-4️⃣ ベル設定 [bell]
+4⃣ ベル設定 [bell]
 
 - system (真偽値): システムベル
   - 値: yes (デフォルト), no
@@ -186,7 +186,7 @@ title: terminal
 
 ---
 
-5️⃣ デスクトップ通知設定 [desktop-notifications]
+5⃣ デスクトップ通知設定 [desktop-notifications]
 
 - command (文字列): 通知コマンド
   - テンプレート変数:
@@ -209,7 +209,7 @@ title: terminal
 
 ---
 
-6️⃣ スクロールバック設定 [scrollback]
+6⃣ スクロールバック設定 [scrollback]
 
 - lines (整数): スクロールバック行数
   - デフォルト: 1000
@@ -227,7 +227,7 @@ title: terminal
 
 ---
 
-7️⃣ URL設定 [url]
+7⃣ URL設定 [url]
 
 - launch (文字列): URL起動コマンド
   - テンプレート変数: ${url}
@@ -246,7 +246,7 @@ title: terminal
 
 ---
 
-8️⃣ カスタム正規表現設定 [regex:<name>]
+8⃣ カスタム正規表現設定 [regex:<name>]
 
 - regex (正規表現): マッチパターン
   - 形式: POSIX拡張正規表現
@@ -265,7 +265,7 @@ launch=path-to-script ${match}
 
 ---
 
-9️⃣ カーソル設定 [cursor]
+9⃣ カーソル設定 [cursor]
 
 - style (列挙): カーソルスタイル
   - 値: block (デフォルト), beam, underline, hollow
@@ -290,7 +290,7 @@ launch=path-to-script ${match}
 
 ---
 
-🔟 マウス設定 [mouse]
+ マウス設定 [mouse]
 
 - hide-when-typing (真偽値): タイピング時カーソル非表示
   - 値: yes, no (デフォルト)
@@ -301,7 +301,7 @@ launch=path-to-script ${match}
 
 ---
 
-1️⃣1️⃣ タッチ設定 [touch]
+1⃣1⃣ タッチ設定 [touch]
 
 - long-press-delay (整数): 長押し判定時間（ミリ秒）
   - デフォルト: 400
@@ -309,7 +309,7 @@ launch=path-to-script ${match}
 
 ---
 
-1️⃣2️⃣ 色設定 [colors] / [colors2]
+1⃣2⃣ 色設定 [colors] / [colors2]
 
 12.1 基本色
 
@@ -386,7 +386,7 @@ launch=path-to-script ${match}
 
 ---
 
-1️⃣3️⃣ CSD（装飾）設定 [csd]
+1⃣3⃣ CSD（装飾）設定 [csd]
 
 13.1 基本設定
 
@@ -439,7 +439,7 @@ launch=path-to-script ${match}
 
 ---
 
-1️⃣4️⃣ キーバインド設定 [key-bindings]
+1⃣4⃣ キーバインド設定 [key-bindings]
 
 形式:
 
@@ -543,7 +543,7 @@ pipe-visible=[sh -c "xurls | fuzzel"] Control+Print
 
 ---
 
-1️⃣5️⃣ 検索モードキーバインド [search-bindings]
+1⃣5⃣ 検索モードキーバインド [search-bindings]
 
 - cancel
 - commit
@@ -597,7 +597,7 @@ Unicode:
 
 ---
 
-1️⃣6️⃣ URLモードキーバインド [url-bindings]
+1⃣6⃣ URLモードキーバインド [url-bindings]
 
 - cancel
 - toggle-url-visible
@@ -605,7 +605,7 @@ Unicode:
 
 ---
 
-1️⃣7️⃣ テキストバインド [text-bindings]
+1⃣7⃣ テキストバインド [text-bindings]
 
 形式:
 
@@ -623,7 +623,7 @@ Unicode:
 
 ---
 
-1️⃣8️⃣ マウスバインド [mouse-bindings]
+1⃣8⃣ マウスバインド [mouse-bindings]
 
 形式:
 
@@ -671,7 +671,7 @@ action=mod+BTN_<name>[-COUNT]
 
 ---
 
-1️⃣9️⃣ Tweak設定 [tweak] ⚙️ 上級者向け
+1⃣9⃣ Tweak設定 [tweak] 上級者向け
 
 19.1 レンダリング
 
@@ -728,7 +728,7 @@ action=mod+BTN_<name>[-COUNT]
 
 ---
 
-📚 色指定形式まとめ
+ 色指定形式まとめ
 
 | セクション          | 形式       | アルファ    | 例        |
 | -------------- | -------- | ------- | -------- |
@@ -736,5 +736,5 @@ action=mod+BTN_<name>[-COUNT]
 | [colors].alpha | 小数       | 0.0~1.0 | 0.8      |
 | [csd]          | AARRGGBB | あり（8桁）  | ffffffff |
 
-この構造により、footの全設定項目が漏れなく・重複なく（MECE）、かつ階層的に整理されている。
+この構造により、footの全設定項目が漏れなく・重複なく（MECE）、かつ階層的に整理されている
   -

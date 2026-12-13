@@ -2,7 +2,7 @@
 title: Syntax
 ---
 
-## 書き方は3通りある。
+## 書き方は3通りある
 1. Style rules
 2. At rules
 3. Custom properties

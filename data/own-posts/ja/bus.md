@@ -25,14 +25,14 @@ title: Internal Bus
 
 # interface
 
-## 1. 内部(システムバスのインタフェース)
+## 1 内部(システムバスのインタフェース)
 
 - システムバス
 拡張バス用に使われているインターフェースの企画
 高速な外部バス
 マザーボード（部品がいっぱい刺さった基盤）の上に拡張カードをさせる。
-| **PCI Peripheral Component Interconnect** | 動作クロック33MHz→133Mb/s
-動作クロック66MHz→533Mb/s |
+| **PCI Peripheral Component Interconnect** | 動作クロック33MHz->133Mb/s
+動作クロック66MHz->533Mb/s |
 | --- | --- |
 | AGP(Accelerated Graphic Port) |  |
 汎用的な拡張インタフェース。PCの標準的な拡張バス規格。
@@ -105,15 +105,15 @@ USB Plug and play
 データを転送する方式によってパラレルバスとシリアルバスに分かれる。
 元々、同時に複数のデータを送るパラレルが高速とされていた。しかし、高速化を突き進めるにつれ信号間のタイミングを取ることが難しく、結局シリアルバスによる高速化が主流となった。
 
-## 1. 内部インタフェース
+## 1 内部インタフェース
 
 - システムバス
 
 拡張バス用に使われているインターフェースの企画
 高速な外部バス
 マザーボード（部品がいっぱい刺さった基盤）の上に拡張カードをさせる。
-| **PCI Peripheral Component Interconnect** | 動作クロック33MHz→133Mb/s
-動作クロック66MHz→533Mb/s |
+| **PCI Peripheral Component Interconnect** | 動作クロック33MHz->133Mb/s
+動作クロック66MHz->533Mb/s |
 | --- | --- |
 | AGP(Accelerated Graphic Port) |  |
 汎用的な拡張インタフェース。PCの標準的な拡張バス規格。

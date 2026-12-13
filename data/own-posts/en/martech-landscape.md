@@ -6,7 +6,7 @@ title: B2B MarTech Landscape
 
 B2B marketing technology for customer communication resolves into three stacked layers, plus one cross-cutting constraint:
 
-1. **Data layer** — collects and organizes audience/customer data (DMP → CDP → Composable CDP)
+1. **Data layer** — collects and organizes audience/customer data (DMP -> CDP -> Composable CDP)
 2. **Decisioning layer** — turns that data into a communication scenario (One-to-One marketing, CCCM)
 3. **Activation layer** — delivers the message through a channel (online advertising, email, push)
 4. **Cross-cutting constraint** — privacy regulation, which has shaped what each layer above is allowed to collect and do since the late 19th century
@@ -15,7 +15,7 @@ Every layer serves one objective function: **Relevancy** — making the message 
 
 ---
 
-## 1. The Objective Function: Relevancy
+## 1 The Objective Function: Relevancy
 
 ### Definition
 
@@ -51,14 +51,14 @@ Relevancy is not only about **content matching** — it is equally about **timin
 
 **Example — Cart abandonment email:**
 
-- A purchase-push email ("5% off!") → low relevancy for a hesitating customer
-- A service-oriented email ("Any questions? We'll hold your item.") → high relevancy, addresses actual concerns
+- A purchase-push email ("5% off!") -> low relevancy for a hesitating customer
+- A service-oriented email ("Any questions? We'll hold your item.") -> high relevancy, addresses actual concerns
 
 The latter wins on CVR precisely because it matches what the customer actually needs at that moment.
 
 ---
 
-## 2. Data Layer: DMP → CDP → Composable CDP
+## 2 Data Layer: DMP -> CDP -> Composable CDP
 
 The data layer is where audience and customer data is collected, unified, and made activatable. It has evolved through three stages, driven mainly by two forces: the cookieless transition (forcing a shift from third-party to first-party, identity-resolved data) and the maturity of cloud data warehouses (making an all-in-one vendor unnecessary).
 
@@ -117,7 +117,7 @@ Despite abundant data, most organizations face three structural problems:
 - **Silo fragmentation** — marketing, sales, and product data reside in separate systems
 - **Latency** — batch processing delays undermine real-time activation
 
-Effective DMP operation requires a continuous cycle: **Collect → Unify → Analyze → Activate → Measure → Refine**. Organizations that break this cycle at any step fail to realize DMP value. This also requires the right talent: data engineers (pipelines), marketing analysts (segment strategy, A/B testing), and MarTech architects (platform integration, governance) — DMP adoption often serves as a catalyst for broader data-culture transformation.
+Effective DMP operation requires a continuous cycle: **Collect -> Unify -> Analyze -> Activate -> Measure -> Refine**. Organizations that break this cycle at any step fail to realize DMP value. This also requires the right talent: data engineers (pipelines), marketing analysts (segment strategy, A/B testing), and MarTech architects (platform integration, governance) — DMP adoption often serves as a catalyst for broader data-culture transformation.
 
 ### 2.2 CDP — Customer Data Platform
 
@@ -164,7 +164,7 @@ A **Composable CDP** rejects that bundling. Instead of copying data into a vendo
 
 ---
 
-## 3. Decisioning Layer: One-to-One & CCCM
+## 3 Decisioning Layer: One-to-One & CCCM
 
 The decisioning layer turns unified customer data into a communication scenario — deciding *who* gets *what message*, and *when*.
 
@@ -191,7 +191,7 @@ The latter is more realistic and enables stable, efficient business — this is 
 
 In the ~20 years since _ONE to ONE Marketing_ was published, customer data expanded dramatically, analytics/optimization technology became cheap, and the internet and mobile devices reduced the cost of One-to-One execution. As a result, One-to-One communication drifted from **LTV maximization** toward **short-term ROI maximization** (CPA, CVR).
 
-> ⚠️ Risk: Pursuing only CPA/CVR metrics — no matter how precise the matching — can lead to coercive, _Minority Report_-like One-to-One communication, which is far from the original concept and destroys customer relationships.
+> Risk: Pursuing only CPA/CVR metrics — no matter how precise the matching — can lead to coercive, _Minority Report_-like One-to-One communication, which is far from the original concept and destroys customer relationships.
 
 With internet and social-media maturity, the center of marketing shifted from companies to consumers, and corporate marketing messages are trusted less than reviews and reputation. This is why **Customer Centric** thinking re-emerged, and why CCCM (Cross-Channel Communication Management) is now positioned as the practical framework to realize the original One-to-One concept in today's cross-channel environment.
 
@@ -210,7 +210,7 @@ One-to-One communication splits into two fundamentally different types, based on
 | --- | --- | --- |
 | **Trigger** | Company's intent / promotion plan | Customer's action or situation change |
 | **Data used** | Historical data (past behavior) | Real-time behavioral data |
-| **Design approach** | Segmentation → Targeting → Content optimization | Customer journey-based scenario |
+| **Design approach** | Segmentation -> Targeting -> Content optimization | Customer journey-based scenario |
 | **Relevancy** | Medium | High (perceived as "just for me") |
 | **Operational cost** | High | Relatively lower once automated |
 | **Typical examples** | RFM-based loyalty programs, cluster-targeted DMs | Cart abandonment emails, transactional mails, location-based push |
@@ -223,7 +223,7 @@ One-to-One communication splits into two fundamentally different types, based on
 
 Historically, company-initiated One-to-One was the mainstream, since customer data was limited to purchase history and real-time collection was not feasible. The shift happened once infrastructure to collect and process massive customer data in real time became available: online access logs, e-commerce/in-store purchase data reflected instantly, and smartphone GPS/beacons for location. With this data, CCCM enables communication with **each individual at the optimal moment**, based on their current situation.
 
-> ⚠️ Data collection requires customer consent and transparent disclosure. As the volume and variety of data grows, companies must handle personal data with great care. Earning permission requires offering clear benefits to the customer — which is only possible through a genuine customer-service mindset. (See §5 for the regulatory backdrop.)
+> Data collection requires customer consent and transparent disclosure. As the volume and variety of data grows, companies must handle personal data with great care. Earning permission requires offering clear benefits to the customer — which is only possible through a genuine customer-service mindset. (See §5 for the regulatory backdrop.)
 
 #### "Timing One-to-One" — The New Standard
 
@@ -239,8 +239,8 @@ Responding to "right now, this moment" changes is fundamentally closer to **cust
 
 **Cart abandonment email — what actually works:**
 
-- ❌ "Don't forget your cart! 5% off now" (purchase-push)
-- ✅ "Any questions? Call us anytime." + "We'll hold your item for 1 week." (service-oriented)
+- "Don't forget your cart! 5% off now" (purchase-push)
+- "Any questions? Call us anytime." + "We'll hold your item for 1 week." (service-oriented)
 
 For a hesitating customer, service information (returns policy, stock availability, contact details) is far more relevant than a discount push — and that is what drives the higher CVR.
 
@@ -262,7 +262,7 @@ CCCM started from company-initiated communication using historical data, but is 
 
 ---
 
-## 4. Activation Layer: Online Advertising
+## 4 Activation Layer: Online Advertising
 
 The activation layer delivers the decided message through a channel. Online advertising is the largest and most structurally complex activation channel.
 
@@ -287,7 +287,7 @@ The activation layer delivers the decided message through a channel. Online adve
 | Affiliate | Performance-based model minimizes wasted ad spend | Risk of brand-image damage on low-credibility sites |
 | Email | Direct approach; high information volume; short steps to CV | Limited to existing customers; no reach to new users |
 
-> ⚠️ The intermediary in affiliate advertising is called an **Affiliate ASP**. The defining trait of native ads is that they do **not** explicitly disclose their ad nature.
+> The intermediary in affiliate advertising is called an **Affiliate ASP**. The defining trait of native ads is that they do **not** explicitly disclose their ad nature.
 
 ### 4.2 Ad Delivery Mechanisms
 
@@ -316,7 +316,7 @@ Bidding is the process by which advertisers decide how much to pay per **impress
 | SSP | fluct | SSP fluct |
 | SSP | United | adstir |
 
-> ⚠️ **Ad Exchange bundles Ad Networks**, not the other way around. **DSP** = tool for advertisers; **SSP** = tool for media. Do not confuse these.
+> **Ad Exchange bundles Ad Networks**, not the other way around. **DSP** = tool for advertisers; **SSP** = tool for media. Do not confuse these.
 
 ### 4.3 Ad Ecosystem Players
 
@@ -347,9 +347,9 @@ Ad agencies operate advertising on behalf of advertisers; the standard fee for o
 | ④ Nurture Customers | F2/F3 Conversion Rate | Ratio of first-time buyers who bought a 2nd/3rd time |
 | ④ Nurture Customers | LTV | Total amount a customer invests over their lifetime |
 
-**ROAS** = Revenue from ads ÷ Ad cost × 100% — measures revenue generated relative to advertising cost.
+**ROAS** = Revenue from ads ÷ Ad cost x 100% — measures revenue generated relative to advertising cost.
 
-> ⚠️ Objective ③ is **"Acquire Conversions,"** not "Acquire Customers." CT (click count) ≠ CTR (click-through rate).
+> Objective ③ is **"Acquire Conversions,"** not "Acquire Customers." CT (click count) ≠ CTR (click-through rate).
 
 ### 4.5 Attribution Analysis
 
@@ -373,7 +373,7 @@ SEO service providers: **Speee / PLAN-B / Willgate**.
 
 ---
 
-## 5. Cross-Cutting Constraint: Privacy Regulation
+## 5 Cross-Cutting Constraint: Privacy Regulation
 
 Every layer above — what can be collected (data layer), what can be inferred and targeted (decisioning layer), and how it can be activated (activation layer) — operates inside a privacy-regulatory envelope that has tightened steadily for over a century.
 
@@ -401,5 +401,5 @@ This regulatory trajectory is the direct cause of two shifts already noted above
 1. **Relevancy (§1)** is the objective function every layer below serves — a sophisticated stack that fails to be relevant is still just noise to the customer.
 2. **The data layer (§2)** has moved from pseudonymous DMPs, toward identity-resolved CDPs, toward **Composable CDPs** that keep data in the company's own warehouse instead of a vendor silo — driven by the cookieless transition and warehouse maturity.
 3. **The decisioning layer (§3)** is shifting from company-initiated, historical-data-driven One-to-One toward customer-initiated, real-time One-to-One, and from short-term promotion toward long-term customer experience.
-4. **The activation layer (§4)**, especially programmatic display advertising, remains structurally complex (Ad Network/Exchange/DSP/SSP/RTB) but is measured through a consistent objective→metric ladder (awareness → traffic → conversion → retention).
+4. **The activation layer (§4)**, especially programmatic display advertising, remains structurally complex (Ad Network/Exchange/DSP/SSP/RTB) but is measured through a consistent objective->metric ladder (awareness -> traffic -> conversion -> retention).
 5. **Privacy regulation (§5)** is not external to this stack — it is the constraint that has shaped, and continues to reshape, what each layer above is allowed to do.

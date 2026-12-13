@@ -28,39 +28,39 @@ graph TB
 # Architecture Type
 
 
-### 1. **Harvard Architecture**
+### 1 Harvard Architecture
 
 - **Description:** Unlike the Von Neumann architecture, which uses a single memory space for both instructions and data, the Harvard architecture separates these into two distinct memory spaces. This allows simultaneous access to both instruction and data memories, potentially leading to increased speed and efficiency.
 - **Applications:** Often used in embedded systems, microcontrollers, and digital signal processing (DSP) systems, where speed and simplicity are critical.
 
-### 2. **Modified Harvard Architecture**
+### 2 Modified Harvard Architecture
 
 - **Description:** A hybrid of the Von Neumann and Harvard architectures, the modified Harvard architecture uses separate caches for instructions and data but shares the main memory. This approach balances the benefits of both architectures, maintaining speed improvements while simplifying memory management.
 - **Applications:** Widely used in modern CPUs, like those in personal computers and smartphones, as it allows for performance improvements without completely separating instruction and data memory.
 
-### 3. **Dataflow Architecture**
+### 3 Dataflow Architecture
 
 - **Description:** Instead of executing instructions sequentially as in the Von Neumann model, a dataflow architecture executes instructions as soon as their input data is available. This is achieved by using a data-driven approach, where the execution order is determined by data dependencies.
 - **Applications:** Primarily used in research environments, specialized parallel processing, and some experimental or high-performance computing scenarios.
 
-### 4. **Quantum Computing Architecture**
+### 4 Quantum Computing Architecture
 
 - **Description:** This architecture leverages the principles of quantum mechanics, using quantum bits (qubits) that can exist in multiple states simultaneously (superposition) and are entangled with one another. This allows quantum computers to perform certain computations much faster than classical computers.
 - **Applications:** Quantum computing is in the experimental stage but holds promise for cryptography, optimization problems, and complex simulations.
 
-### 5. **Cellular Automata Architecture**
+### 5 Cellular Automata Architecture
 - **Description:** Cellular automata use a grid of cells that change states according to a set of rules based on the states of neighboring cells. This architecture is highly parallel and can be used for specific types of computation, like simulations of physical systems.
 - **Applications:** Research fields like physics simulations, pattern recognition, and certain types of parallel processing.
 
-### 6. **Neural Network Architecture (Neuromorphic Computing)**
+### 6 Neural Network Architecture (Neuromorphic Computing)
 - **Description:** This architecture is inspired by the human brain's structure and function. It uses artificial neurons and synapses to process information in a way that mimics neural networks. Neuromorphic computing architectures are designed for tasks such as image recognition and machine learning.
 - **Applications:** Used in AI and machine learning applications, especially for tasks that require pattern recognition, decision-making, or processing large amounts of unstructured data.
 
-### 7. **Systolic Array Architecture**
+### 7 Systolic Array Architecture
 - **Description:** A systolic array is a network of processors that rhythmically compute and pass data through the system. It is designed for specific parallel computations, such as matrix multiplications and other operations common in signal processing and scientific computing.
 - **Applications:** Commonly used in specialized hardware for digital signal processing (DSP), linear algebra, and machine learning acceleration.
 
-### 8. **Reconfigurable Computing Architecture**
+### 8 Reconfigurable Computing Architecture
 - **Description:** In this architecture, the hardware configuration can be changed dynamically to match specific computational needs. Field-Programmable Gate Arrays (FPGAs) are a common example of reconfigurable computing.
 - **Applications:** Used in applications where flexibility and the ability to rapidly change the computing model are crucial, such as in experimental setups, prototyping, and certain high-performance computing scenarios.
 
@@ -524,14 +524,14 @@ Conceptual Design and Planning
 - **Memory Management**: Develop mechanisms for allocating and managing memory, including virtual memory, paging, and segmentation
 - **Device Drivers**: Write drivers to control hardware devices like keyboards, mice, hard drives, and network cards. These drivers allow the OS to interact with hardware using a consistent interface.
 - *File System**: Implement a file system that provides a way to store, retrieve, and manage files on storage devices.
-### 3. **System Services and User Interface**   - **System Calls**: Provide a set of system calls that allow user programs to request services from the kernel, such as file operations, process control, and networking.   - **Shell/Command Line Interface (CLI)**: Develop a command-line interface or shell that allows users to interact with the OS via text commands.   - **Graphical User Interface (GUI)**: (Optional) Develop a graphical user interface that allows users to interact with the OS through visual elements like windows, icons, and menus.
-### 4. **Application Layer**   - **Standard Libraries**: Implement or integrate standard libraries that provide common functions and utilities needed by user applications, such as input/output, string manipulation, and math functions.   - **Utility Programs**: Develop or port essential utility programs, like text editors, file managers, and network utilities.
-### 5. **Testing and Debugging**   - **Unit Testing**: Test individual components of the OS (like the kernel, file system, and drivers) to ensure they function correctly.   - **Integration Testing**: Test how different components interact with each other to ensure the system is stable and functions as a whole.   - **System Testing**: Test the OS on target hardware to identify any issues that arise from the interaction with real-world devices and usage scenarios.   - **Debugging**: Use debugging tools to trace and fix bugs in the OS. This might involve hardware-level debugging for issues that occur in low-level code like the bootloader or kernel.
-### 6. **Optimization**   - **Performance Optimization**: Improve the performance of the OS by optimizing algorithms, reducing latency, and fine-tuning hardware interaction.   - **Memory Optimization**: Optimize memory usage to ensure the OS runs efficiently on the target hardware, especially if the hardware has limited resources.
-### 7. **Documentation**   - **User Documentation**: Provide manuals, guides, and help systems to assist users in understanding and using the OS.   - **Developer Documentation**: Document the code, APIs, and design decisions to assist future developers in maintaining and extending the OS.
-### 8. **Release and Maintenance**   - **Beta Testing**: Release the OS to a small group of users for beta testing, gather feedback, and fix any remaining issues.   - **Public Release**: Release the OS to the general public or target audience.   - **Maintenance and Updates**: Provide ongoing support, bug fixes, security patches, and updates to improve and evolve the OS.
-### 9. **Open Source Contribution (Optional)**   - If the OS is open-source, contributions from the community can help in improving and extending the OS. This involves setting up version control, code review processes, and community guidelines.
-### Tools and Resources Used in OS Development:   - **Version Control Systems**: Git, Mercurial   - **Compilers**: GCC (GNU Compiler Collection), Clang   - **Debugging Tools**: GDB (GNU Debugger), LLDB   - **Build Systems**: Make, CMake   - **Emulators/Virtual Machines**: QEMU, VirtualBox, VMware for testing   - **Integrated Development Environments (IDEs)**: Eclipse, Visual Studio Code, or even text editors like Vim or Emacs.
+### 3 System Services and User Interface   - System Calls: Provide a set of system calls that allow user programs to request services from the kernel, such as file operations, process control, and networking.   - Shell/Command Line Interface (CLI): Develop a command-line interface or shell that allows users to interact with the OS via text commands.   - Graphical User Interface (GUI): (Optional) Develop a graphical user interface that allows users to interact with the OS through visual elements like windows, icons, and menus
+### 4 Application Layer   - Standard Libraries: Implement or integrate standard libraries that provide common functions and utilities needed by user applications, such as input/output, string manipulation, and math functions.   - Utility Programs: Develop or port essential utility programs, like text editors, file managers, and network utilities
+### 5 Testing and Debugging   - Unit Testing: Test individual components of the OS (like the kernel, file system, and drivers) to ensure they function correctly.   - Integration Testing: Test how different components interact with each other to ensure the system is stable and functions as a whole.   - System Testing: Test the OS on target hardware to identify any issues that arise from the interaction with real-world devices and usage scenarios.   - Debugging: Use debugging tools to trace and fix bugs in the OS. This might involve hardware-level debugging for issues that occur in low-level code like the bootloader or kernel
+### 6 Optimization   - Performance Optimization: Improve the performance of the OS by optimizing algorithms, reducing latency, and fine-tuning hardware interaction.   - Memory Optimization: Optimize memory usage to ensure the OS runs efficiently on the target hardware, especially if the hardware has limited resources
+### 7 Documentation   - User Documentation: Provide manuals, guides, and help systems to assist users in understanding and using the OS.   - Developer Documentation: Document the code, APIs, and design decisions to assist future developers in maintaining and extending the OS
+### 8 Release and Maintenance   - Beta Testing: Release the OS to a small group of users for beta testing, gather feedback, and fix any remaining issues.   - Public Release: Release the OS to the general public or target audience.   - Maintenance and Updates: Provide ongoing support, bug fixes, security patches, and updates to improve and evolve the OS
+### 9 Open Source Contribution (Optional)   - If the OS is open-source, contributions from the community can help in improving and extending the OS. This involves setting up version control, code review processes, and community guidelines
+### Tools and Resources Used in OS Development:   - Version Control Systems: Git, Mercurial   - Compilers: GCC (GNU Compiler Collection), Clang   - Debugging Tools: GDB (GNU Debugger), LLDB   - Build Systems: Make, CMake   - Emulators/Virtual Machines: QEMU, VirtualBox, VMware for testing   - Integrated Development Environments (IDEs): Eclipse, Visual Studio Code, or even text editors like Vim or Emacs
 Developing an operating system is a challenging task that requires deep knowledge of computer architecture, programming, and system design. It can take years of development, depending on the complexity and the size of the development team.
 コンピュータは様々なハードウェアが連携して動く。メモリは編集中のデータを保持、ハードディスクには作成したファイルが保存されている。
 コンピュータをコンピュータとして使えるようにするソフトウェア。

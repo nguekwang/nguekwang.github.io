@@ -59,7 +59,7 @@ Process Display Settings
 ```
 
 
-## 3. Visual Display Settings
+## 3 Visual Display Settings
 
 
 ```shell

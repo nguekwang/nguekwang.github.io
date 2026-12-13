@@ -355,7 +355,7 @@ title: nations-regions-and-countries
 
 # U S
 
-# U.S.
+# U.S
 
 `![Map_of_USA_with_state_and_territory_names_2.png](../images/northern-us-states-map.png)`
 
@@ -476,7 +476,7 @@ title: nations-regions-and-countries
 
 # Republic of Kazakhstan
 
-# **Golden Horde**
+# Golden Horde
 
 **ジョチ・ウルス**
 
@@ -494,7 +494,7 @@ title: nations-regions-and-countries
 
 ロシア革命後の１９２０年にキルギス（当時、ロシアでは誤って現在のカザフをキルギスと呼んでいた）自治共和国となるが、１９２４年に南のトルキスタンの一部を加えてカザフ自治共和国となり
 
-# **カザフ・ソヴィエト社会主義共和国**
+# カザフ・ソヴィエト社会主義共和国
 
 1936
 
@@ -503,7 +503,7 @@ title: nations-regions-and-countries
 首都は２９年から**アルマアタ**（現在のアルマトイ）とされた。
 
 <aside>
-💡 ロシア帝国時代からロシア人の移住が続き、ソ連邦内ではウクライナに次ぐ広大な土地を有し、集団農場による穀物増産が推進された。
+ ロシア帝国時代からロシア人の移住が続き、ソ連邦内ではウクライナに次ぐ広大な土地を有し、集団農場による穀物増産が推進された。
 
 </aside>
 
@@ -528,7 +528,7 @@ title: nations-regions-and-countries
 
 バスマチ運動
 
-# **Uzbek Soviet Socialist Republic**
+# Uzbek Soviet Socialist Republic
 
 イスラーム法に代わるソヴィエト法
 
@@ -546,7 +546,7 @@ title: nations-regions-and-countries
 
 # Republic of Uzbekistan
 
-ソ連解体→CISに加入。
+ソ連解体->CISに加入。
 
 **カリモフ**が初代大統領となる。
 
@@ -626,7 +626,7 @@ title: nations-regions-and-countries
 
 トルコ系民族のまとめ
 
-登場した民族と国家をあげると、丁零→高車→鉄勒→突厥→ウイグル→キルギス→カラハン朝→ガズニ（ガズナ）朝→セルジューク朝→ホラズム→トルコ＝イスラーム文化→オスマン帝国→現代のトルコ共和国となろう。これ以外にも中央アジアにはいくつかのトルコ系国家がある。
+登場した民族と国家をあげると、丁零->高車->鉄勒->突厥->ウイグル->キルギス->カラハン朝->ガズニ（ガズナ）朝->セルジューク朝->ホラズム->トルコ＝イスラーム文化->オスマン帝国->現代のトルコ共和国となろう。これ以外にも中央アジアにはいくつかのトルコ系国家がある。
 　また、現在の中央アジア５ヵ国のカザフスタン、キルギスタン、ウズベキスタン、トルクメニスタンの各共和国、アゼルバイジャンなどカフカス地方の国はトルコ系民族であり、ロシア連邦内のタタールとバシキールの自治共和国もトルコ系住民でイスラーム教徒が多い。トルコ系民族は以上のような長い歴史と広い活動範囲を持ち、ユーラシア大陸の東から西へ大移動を展開した民族として重要である。
 
 Episode　トルコの建国は５５２年
@@ -728,7 +728,7 @@ layout: '@layout/Layout.astro'
 
 詳細は [nations-africa-iran-japan-russia.md](../nations-africa-iran-japan-russia/) の「Aluhallintovirasto」を参照。次の 1 行はこちらの写しにだけあった。
 
-✅イベリア半島の歴史 ローマ化以前 ローマ時代 ゲルマン時代 イスラム支配とレコンキスタの時代 近代スペインの確立
+OKイベリア半島の歴史 ローマ化以前 ローマ時代 ゲルマン時代 イスラム支配とレコンキスタの時代 近代スペインの確立
 
 # Italia 
 
@@ -740,13 +740,13 @@ layout: '@layout/Layout.astro'
 
 〇2023４～６　景気減速
 
-・失業率は低下⇔インフレ
+・失業率は低下<=>インフレ
 
 (フィリップス曲線）
 
 [https://lh7-us.googleusercontent.com/2XuaoCKNW9X0Ew5jPfC7sx_QKPkMAboGJRREM19SuuAjZL2stM46tx_am1277LcsvJOUiA2SyeRCAFVfI5iCtiOWA_Pjoe9yzpzYMq_j75C3WdWNIQMgGlPDO8odY-n2WIJmkSmpS2LnwlK60cpm1pI](https://lh7-us.googleusercontent.com/2XuaoCKNW9X0Ew5jPfC7sx_QKPkMAboGJRREM19SuuAjZL2stM46tx_am1277LcsvJOUiA2SyeRCAFVfI5iCtiOWA_Pjoe9yzpzYMq_j75C3WdWNIQMgGlPDO8odY-n2WIJmkSmpS2LnwlK60cpm1pI)
 
-・インフレ→実質可処分所得減少
+・インフレ->実質可処分所得減少
 
 ・純輸出の低下(コロナ禍）
 
@@ -754,7 +754,7 @@ layout: '@layout/Layout.astro'
 
 ・０成長
 
-・純輸出の＋⇔内需のマイナス
+・純輸出の＋<=>内需のマイナス
 
 ・CPI(コア・ベース）はウクライナの戦争を受けて高騰
 
@@ -766,7 +766,7 @@ layout: '@layout/Layout.astro'
 
 〇長期金利
 
-・金融市場では財政悪化が懸念、利回りが高騰→落ち着いた
+・金融市場では財政悪化が懸念、利回りが高騰->落ち着いた
 
 (2024予算案）
 

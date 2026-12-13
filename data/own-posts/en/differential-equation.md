@@ -21,7 +21,7 @@ Differential Equations
 
 ---
 
-# 1. Classification of Equations (What)
+# 1 Classification of Equations (What)
 
 ## 1.1 Ordinary Differential Equations (ODEs)
 
@@ -99,7 +99,7 @@ u(x,y,t)
 
 ---
 
-# 2. Solution Methods (How)
+# 2 Solution Methods (How)
 
 ## 2.1 Elementary Methods
 
@@ -165,7 +165,7 @@ u(x,y,t)
 
 ---
 
-# 3. Theory (Why)
+# 3 Theory (Why)
 
 ## 3.1 Existence of Solutions
 
@@ -204,7 +204,7 @@ u(x,y,t)
 
 ---
 
-# 4. Applications
+# 4 Applications
 
 ## Control Engineering
 
@@ -299,7 +299,7 @@ Differential Equations
 
 This organization covers nearly all of the material typically taught in undergraduate mathematics, engineering, and physics programs. By structuring the subject along the four dimensions of
 
-> **Classification of Equations → Solution Methods → Theory → Applications**
+> **Classification of Equations -> Solution Methods -> Theory -> Applications**
 
 it provides a taxonomy that is close to being **MECE (Mutually Exclusive, Collectively Exhaustive)**.
 

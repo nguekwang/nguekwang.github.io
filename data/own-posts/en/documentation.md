@@ -70,7 +70,7 @@ title: MDN JavaScript
 
 `docs/Learn/JavaScript/Client-side_web_APIs`
 
-# **JavaScript**
+# JavaScript
 
 **JavaScript** (**JS**) is
 

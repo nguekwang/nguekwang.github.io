@@ -34,7 +34,7 @@ Ordinally…
 | Block Scope | Variables and functions declared with `let` or `const` within a block (such as an `if` statement or `while` loop) are accessible only within that block and any nested blocks. |
 | Module Scope | Variables and functions declared at the top level of a module (using ES modules) are accessible only within that module. |
 
-# Purpose of **scope**
+# Purpose of scope
 
 To prevent global-pollution
 

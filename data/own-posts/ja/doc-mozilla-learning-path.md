@@ -131,7 +131,7 @@ Head over to our [Learning Area JavaScript topic](https://developer.mozilla.org/
 5. プログラムを実行する際に、オブジェクトのプロパティやメソッドの中身を調べることができる。
     
     <aside>
-    💡 オブジェクトとは、メソッド（関数）とプロパティ（データ）のくみ合わせのことである。
+     オブジェクトとは、メソッド（関数）とプロパティ（データ）のくみ合わせのことである。
     
     </aside>
     
@@ -184,7 +184,7 @@ Head over to our [Learning Area JavaScript topic](https://developer.mozilla.org/
 ## レファレンス
 ###  [Standard objects](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects)
 Get to know standard built-in objects [`Array`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array), [`Boolean`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Boolean), [`Date`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Date), [`Error`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Error), [`Function`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Function), [`JSON`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/JSON), [`Math`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Math), [`Number`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number), [`Object`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object), [`RegExp`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/RegExp), [`String`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String), [`Map`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Map), [`Set`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Set), [`WeakMap`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/WeakMap), [`WeakSet`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/WeakSet), and others.
-### 2. [Expressions and operators](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators)
+### 2 [Expressions and operators](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators)
     1. Learn more about the behavior of JavaScript's operators
         1.  [`instanceof`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/instanceof)
         2. [`typeof`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/typeof)
@@ -194,7 +194,7 @@ Get to know standard built-in objects [`Array`](https://developer.mozilla.org/en
         
         and more.
         
-### 3. [Statements and declarations](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements)
+### 3 [Statements and declarations](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements)
     Learn how
         1.  [`do-while`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/do...while)
         2. [`for-in`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/for...in)
@@ -208,9 +208,9 @@ Get to know standard built-in objects [`Array`](https://developer.mozilla.org/en
         
         and more JavaScript statements and keywords work.
         
-### 4. [Functions](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Functions)
+### 4 [Functions](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Functions)
     1. Learn how to work with JavaScript's functions to develop your applications.
-### 5. [Classes](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Classes)
+### 5 [Classes](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Classes)
     JavaScript classes are the most appropriate way to do object-oriented programming.
 
 

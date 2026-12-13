@@ -13,7 +13,7 @@ DockerHubを開いていないと、Dockerデーモンというソフトが実�
 4. **network**:コンテナ同士を繋ぐもの
 5. **volume**: containerが使う外部のデータやモジュール(データ保管庫)
 
-# **Dockerfile**を書く
+# Dockerfileを書く
 
 
 `docker build -t IMAGE-NAME:TAG -f MYDOCKERFILE PATH/to/Dockerfile`
@@ -169,7 +169,7 @@ networks:
 - IaaS, PaaSが進む
 - DevOps, Immutable Infrastructureの実現
 
-→ハード面を気にせず、開発・運用ができる
+->ハード面を気にせず、開発・運用ができる
 
 
 ### デメリット
@@ -179,7 +179,7 @@ virtual box つかうことがあるかもじゃけ、しっておいて。
 # Virtualization of OS
 
 <aside>
-💡 virtualization of OS: use of SW to build a virtual layer over the HW so that the sys-HW work more effectively
+ virtualization of OS: use of SW to build a virtual layer over the HW so that the sys-HW work more effectively
 
 </aside>
 

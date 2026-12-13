@@ -166,7 +166,7 @@ AI の大規模言語モデル（LLM）と小規模言語モデル（SLM）を�
 | Q4_K_M | ~4.5 GB | 実用の定番バランス |
 | Q2_K | ~3 GB | 極限まで軽量化（品質低下） |
 
-- 目安: 「モデルの B 数 × 0.6〜0.7 GB」程度が Q4 量子化時の必要メモリ。
+- 目安: 「モデルの B 数 x 0.6〜0.7 GB」程度が Q4 量子化時の必要メモリ。
 - スマホ（8GB RAM 級）でも 3B の Q4 なら動く。
 
 ---
@@ -210,9 +210,9 @@ LLM と併用される、テキスト以外のモデルも整理しておく。
 
 | 種別 | 代表 | 用途 |
 | --- | --- | --- |
-| 音声認識 (STT) | Whisper, Distil-Whisper | 音声→テキスト |
-| 音声合成 (TTS) | Kokoro, Piper, XTTS | テキスト→音声 |
-| 画像生成 | Stable Diffusion, FLUX | テキスト→画像 |
+| 音声認識 (STT) | Whisper, Distil-Whisper | 音声->テキスト |
+| 音声合成 (TTS) | Kokoro, Piper, XTTS | テキスト->音声 |
+| 画像生成 | Stable Diffusion, FLUX | テキスト->画像 |
 | 埋め込み (Embedding) | nomic-embed, bge, Qwen3-Embedding | RAG・検索 |
 | 再ランキング | bge-reranker, Qwen3-Reranker | 検索精度向上 |
 | Vision-Language | LLaVA, Qwen-VL, Gemma 3 | 画像＋テキスト理解 |
@@ -385,7 +385,7 @@ Name,Tags
 - Terminology
     
     <aside>
-    💡
+    
     
     There are many ways how `input` and `output` are called
     
@@ -408,7 +408,7 @@ The features of the input data correspond to each dimension of the vector.
     
 
 <aside>
-💡 教師あり学習では、回帰と分類が行われる。
+ 教師あり学習では、回帰と分類が行われる。
 
 </aside>
 
@@ -438,7 +438,7 @@ Inputを、実数が要素のベクトルで表現する。特徴量表現
 
 ### Structured prediction
 
-## Training data(Supervision data): collection of case.
+## Training data(Supervision data): collection of case
 
 $$
 \textrm{MSE}=\frac{1}{n}\sum^{n}_{1}(y_{i}-\hat{y_{i}})^{2}=\frac{1}{n}
@@ -675,8 +675,9 @@ Modest hardware (8–16 GB):
 
 ## 概要
 
-| 1957~1974 | 実はAI研究がとても盛んだった。 |
+| | |
 | --- | --- |
+| 1957~1974 | 実はAI研究がとても盛んだった。 |
 | 1980s | ディープラーニングやエキスパートシステムが開発される。 |
 | 1990~2010 | 安定成長期（？） |
 | 2010~ | 革新 |
@@ -696,7 +697,7 @@ Modest hardware (8–16 GB):
 ### 1984~ AI研究の熱が再び
 
 <aside>
-💡 アルゴリズム系の道具立ての拡大や投資の増加による。
+ アルゴリズム系の道具立ての拡大や投資の増加による。
 
 </aside>
 
@@ -722,7 +723,7 @@ Deep learningはこのブームの時に既に生まれていた。Expert system
 
 `[](https://courses.cs.washington.edu/courses/csep590/06au/projects/history-ai.pdf)`
 
-### ↓まだ読めてないけど後で読みたい
+### (以下)まだ読めてないけど後で読みたい
 
 [History of A.I.: Artificial Intelligence (Infographic)](https://www.livescience.com/47544-history-of-a-i-artificial-intelligence-infographic.html)
 

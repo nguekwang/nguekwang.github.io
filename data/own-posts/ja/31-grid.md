@@ -3,7 +3,7 @@ title: CSSのグリッドとは
 ---
 
 グリッドは２次元の配置を設定するためのツールです。
-### グリッドとは、Webページ上を区切って整理するマス目のような物。
+### グリッドとは、Webページ上を区切って整理するマス目のような物
 以下のスクリーンショットの様に、Webページを区切って、その中に様々なコンテンツを追加していく。
 ![](https://storage.googleapis.com/zenn-user-upload/1a979bafe289-20240507.jpeg =400x)*[W3の公式ドキュメント](https://www.w3schools.com/css/css_grid.asp)より*
 # CSSのグリッドで使われる概念
@@ -20,7 +20,7 @@ title: CSSのグリッドとは
 ![](https://storage.googleapis.com/zenn-user-upload/292c6476e8a4-20240507.jpeg =400x)
 
 # グリッドの骨組みの作り方
-### 1. HTMLを用意する。
+### 1 HTMLを用意する
 コンテナとアイテムに分けます。
 |名称|働き|
 |---|---|
@@ -39,7 +39,7 @@ title: CSSのグリッドとは
 ```
 以上のコードだけだと、下のようになりました。
 `![](https://storage.googleapis.com/zenn-user-upload/7a7d7b14df34-20240518.png)`
-### 2. グリッドを有効にする
+### 2 グリッドを有効にする
 CSSでコンテナのプロパティとして`display: grid;`を追加することで、グリッドが使えるようになる。
 ```css:style.css
 .container {
@@ -49,7 +49,7 @@ CSSでコンテナのプロパティとして`display: grid;`を追加するこ�
 ```
 グリッドを有効にしただけなので、まだ変化はありません。
 `![](https://storage.googleapis.com/zenn-user-upload/7a7d7b14df34-20240518.png)`
-### 3. グリッドの骨組みのサイズを設定する(`-template-`)
+### 3 グリッドの骨組みのサイズを設定する(`-template-`)
 ```css:style.css
 .container {
     <!-- 縦と横で分けて設定する -->
@@ -93,7 +93,7 @@ CSSでコンテナのプロパティとして`display: grid;`を追加するこ�
         "area13 area14 area15";
 }
 ```
-### 4. グリッド同士の間隔の大きさを設定する
+### 4 グリッド同士の間隔の大きさを設定する
 4.1. 横方向の間隔、縦方向の間隔をそれぞれ設定する
 ```css:style.css
 .container {
@@ -107,7 +107,7 @@ CSSでコンテナのプロパティとして`display: grid;`を追加するこ�
     gap: ROW COLUMN;
 }
 ```
-### 5. 明示的にグリッドの値を設定しなかった時の大きさ(`-auto-`)
+### 5 明示的にグリッドの値を設定しなかった時の大きさ(`-auto-`)
 ```css:style.css
 .container {
     grid-auto-rows: HEIGHT;
@@ -116,14 +116,14 @@ CSSでコンテナのプロパティとして`display: grid;`を追加するこ�
 }
 ```
 # 作った骨組みにアイテムを配列する
-### 6. アイテムが骨組みに並ぶ順番を変更する
+### 6 アイテムが骨組みに並ぶ順番を変更する
 自動のアイテム配列設定を変更する。デフォルトでは、左上から右下に配置されるように設定されている。これを変更したい場合は`{row, column, dense}`の中から選ぶ。
 ```css:style.css
 .container {
     grid-auto-flow: {row, column, dense};
 }
 ```
-### 7. 行・列の始点・終点を基準に設定する
+### 7 行・列の始点・終点を基準に設定する
 #### 行の始点・終点を基準
 7.1. 始点と終点を別々に設定する。
 ```css:style.css
@@ -152,7 +152,7 @@ CSSでコンテナのプロパティとして`display: grid;`を追加するこ�
     grid-column: START END;
 }
 ```
-#### 列も行も纏めて設定する。
+#### 列も行も纏めて設定する
 7.5. 
 ```css:style.css
 .item {

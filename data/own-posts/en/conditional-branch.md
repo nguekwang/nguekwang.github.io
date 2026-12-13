@@ -2,7 +2,7 @@
 title: Conditional branch
 ---
 
-# **1. Define processing only for true condition**
+# 1 Define processing only for true condition
 
 Even if the condition is false, it will not result in an exception.
 
@@ -27,7 +27,7 @@ if(){
 }
 ```
 
-# 2. Define processing for both true and false conditions
+# 2 Define processing for both true and false conditions
 
 ```mermaid
 graph LR
@@ -46,7 +46,7 @@ graph LR
 
 notations
 
-## **2.1. Block notation (standard `if-else`)**
+## 2.1 Block notation (standard `if-else`)
 
 ```jsx
 if(){
@@ -68,7 +68,7 @@ if(){
     ```
     
 
-## **2.2. Inline notation (shorthand `if-else`)**
+## 2.2 Inline notation (shorthand `if-else`)
 
 ```jsx
 if()
@@ -90,7 +90,7 @@ else
     ```
     
 
-## **2.3. Ternary operator**
+## 2.3 Ternary operator
 
 
 ```jsx
@@ -121,7 +121,7 @@ let greeting = (perfectLang === "TypeScript") ? console.log("You're correct") : 
     ```
     
 
-# 3. Conditional branching with more than two options
+# 3 Conditional branching with more than two options
 
 ```mermaid
 graph LR
@@ -177,7 +177,7 @@ graph LR
 
 ```
 
-## 3.1. Nested `if-else`
+## 3.1 Nested `if-else`
 
 ```jsx
 if(firstCondition){
@@ -225,9 +225,9 @@ if(firstCondition){
 } 
 ```
 
-## 3.2. `switch`
+## 3.2 `switch`
 
-### 3.2.1. strict `break`
+### 3.2.1 strict `break`
 
 ```mermaid
 graph LR
@@ -274,7 +274,7 @@ switch(myVariable){
 }
 ```
 
-### 3.2.2. no `break` (not recommended/fall-through)
+### 3.2.2 no `break` (not recommended/fall-through)
 
 ```mermaid
 graph LR

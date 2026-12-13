@@ -42,7 +42,7 @@ systemctl [OPTIONS...](副詞) COMMAND(動詞) [UNIT...](名詞)
                boot-efi.mount               loaded active mounted /boot/efi
                systemd-journald.service     loaded active running Journal Service
                systemd-logind.service       loaded active running Login Service
-             ● user@1000.service            loaded failed failed  User Manager for UID 1000
+             user@1000.service            loaded failed failed  User Manager for UID 1000
                ...
                systemd-tmpfiles-clean.timer loaded active waiting Daily Cleanup of Temporary Directories
 
@@ -222,7 +222,7 @@ systemctl [OPTIONS...](副詞) COMMAND(動詞) [UNIT...](名詞)
          Example 1. Example output from systemctl status
 
              $ systemctl status bluetooth
-             ● bluetooth.service - Bluetooth service
+             bluetooth.service - Bluetooth service
                 Loaded: loaded (/usr/lib/systemd/system/bluetooth.service; enabled; preset: enabled)
                 Active: active (running) since Wed 2017-01-04 13:54:04 EST; 1 weeks 0 days ago
                   Docs: man:bluetoothd(8)
@@ -238,10 +238,10 @@ systemctl [OPTIONS...](副詞) COMMAND(動詞) [UNIT...](名詞)
              Jan 12 10:46:45 example.com bluetoothd[8900]: Current Time Service could not be registered
              Jan 12 10:46:45 example.com bluetoothd[8900]: gatt-time-server: Input/output error (5)
 
-         The dot ("●") uses color on supported terminals to summarize the  unit  state  at  a
+         The dot ("") uses color on supported terminals to summarize the  unit  state  at  a
          glance. Along with its color, its shape varies according to its state: "inactive" or
-         "maintenance" is a white circle ("○"), "active" is a green dot ("●"), "deactivating"
-         is  a  white  dot, "failed" or "error" is a red cross ("×"), and "reloading" or "re‐
+         "maintenance" is a white circle ("o"), "active" is a green dot (""), "deactivating"
+         is  a  white  dot, "failed" or "error" is a red cross ("x"), and "reloading" or "re‐
          freshing" is a green clockwise circle arrow ("↻").
 
          The "Loaded:" line in the output will show "loaded" if the unit has been loaded into

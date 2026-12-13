@@ -7,7 +7,7 @@ title: HTTP
 # IP_adress in Cache? or DNS(Domain Name System)
 
 <aside>
-⚖️ **Domain(for human) ↔ IP_adress(for computer)**
+**Domain(for human) <-> IP_adress(for computer)**
 
 </aside>
 

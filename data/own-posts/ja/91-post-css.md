@@ -10,7 +10,7 @@ A tool for transforming CSS with JavaScript plugins, often used alongside other 
 
 ## explanations
 
-### **Sass とは**
+### Sass とは
 
 - Sass は現在の CSS のコーディング環境のデファクトスタンダードである。
 - SASS 記法と SCSS 記法の 2 種類がある。（現在主に利用されているのは SCSS 記法）
@@ -18,7 +18,7 @@ A tool for transforming CSS with JavaScript plugins, often used alongside other 
 - コンパイルライブラリは[node-sass](https://www.npmjs.com/package/node-sass)([libsass](https://github.com/sass/libsass)に依存)が最もシェアが多い。
     - libsass が先日[deprecated](https://sass-lang.com/blog/libsass-is-deprecated)になったため、今後は[sass(旧:dart-sass)](https://www.npmjs.com/package/sass)のシェアが伸びると予測される
 
-### **PostCSS とは**
+### PostCSS とは
 
 - PostCSS 自体は、CSS を加工しやすいようにパースし、結果を CSS として出力する機能のみ提供する。
 - 最新の CSS の polyfill として利用できるものから、ジョークプラグインまで様々なプラグインが公開されている。
@@ -238,31 +238,31 @@ CSS を効率よく書くための機能
 
 - **Sass を使うメリット・デメリット**
     
-    🌞 シェアが多い分、周りに知っている人が多い。
+     シェアが多い分、周りに知っている人が多い。
     
-    🌞 Sass を導入するだけで、一通り便利な機能が利用できるため、環境構築コストが低い。
+     Sass を導入するだけで、一通り便利な機能が利用できるため、環境構築コストが低い。
     
-    ☔ CSS に加えて、Sass の学習コストがかかる。
+    CSS に加えて、Sass の学習コストがかかる。
     
-    ☔ Sass の仕様変更をキャッチアップする必要がある。
+    Sass の仕様変更をキャッチアップする必要がある。
     
 - **PostCSS を使うメリット・デメリット**
     
-    🌞 [add] ネイティブ CSS も機能がどんどん追加されているので、ほとんどプラグイン追加しなくても Sass と同じようなことができる
+     [add] ネイティブ CSS も機能がどんどん追加されているので、ほとんどプラグイン追加しなくても Sass と同じようなことができる
     
-    🌞 必要な機能(プラグイン)を自分で選んで組み合わせられる。
+     必要な機能(プラグイン)を自分で選んで組み合わせられる。
     
-    🌞 最新の CSS の polyfill プラグインを利用するのであれば、CSS の学習コストのみでよい。
+     最新の CSS の polyfill プラグインを利用するのであれば、CSS の学習コストのみでよい。
     
-    ☔ 周りに知っている人が少ない。
+    周りに知っている人が少ない。
     
-    ☔ プラグインを選定する必要があるので、環境構築コストがかかる。
+    プラグインを選定する必要があるので、環境構築コストがかかる。
     
 - **PostCSS を選んだ理由**
     - Sass にはない便利な機能を追加できる。
     - Sass に使わない・使ってほしくない機能がそこそこある。（`@extend`など）
     - 一度プラグインを選定してしまえば、以降はあまり環境構築コストはかからない。([postcss-preset-env](https://preset-env.cssdb.org/)を使うと楽。)
-    - Sass と PostCSS を組み合わせて利用するのが辛い。（npm scripts でデータの受け渡しが遅い 🐌etc...）
-    - 自分でパイプラインを考えるのが好き 🤔
+    - Sass と PostCSS を組み合わせて利用するのが辛い。（npm scripts でデータの受け渡しが遅い etc...）
+    - 自分でパイプラインを考えるのが好き 
     
-    慣れると PostCSS は便利だが、Sass のシェアが多いことに変わりはないので、まずは、Sass を使ってみたうえで不満があれば、PostCSS を併用するなり、PostCSS に移行するのがよいと思う。（弊社内では引き続き PostCSS の普及を進める予定 🚀）
+    慣れると PostCSS は便利だが、Sass のシェアが多いことに変わりはないので、まずは、Sass を使ってみたうえで不満があれば、PostCSS を併用するなり、PostCSS に移行するのがよいと思う。（弊社内では引き続き PostCSS の普及を進める予定 ）

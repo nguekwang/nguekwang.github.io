@@ -26,7 +26,7 @@ X11は歴史が長い分設定方法が複雑で、Waylandは歴史が短いで�
 - Compositing is built-in; no need for an external compositor like Compiz.
 - No network transparency by default (but possible with tools like Waypipe).Stronger isolation (clients can’t spy on each other by design)
 
-## ⚙️ Performance & Latency 
+## Performance & Latency 
 - X11:
   - Higher latency due to legacy architecture and indirect rendering.
   - More overhead, especially with modern GPUs and high-refresh-rate displays.
@@ -34,7 +34,7 @@ X11は歴史が長い分設定方法が複雑で、Waylandは歴史が短いで�
   - Lower latency and better performance.
   - Direct communication between clients and the compositor (e.g., Mutter, KWin, Weston).
 
-## 🎨 Compositing
+##  Compositing
 - X11:
   - Optional and external (e.g., via Compton, Compiz).                                                              
   - Can be inconsistent or buggy.                                                                                   
@@ -42,14 +42,14 @@ X11は歴史が長い分設定方法が複雑で、Waylandは歴史が短いで�
   - Mandatory and integrated.                                                                                       
   - Smoother and more consistent visual effects.                                                                    
 
-## 🛠️ 5. Tool & Driver Support                                                                                      
+##  5. Tool & Driver Support                                                                                      
 - X11:                                                                                                              
   - Broad compatibility — works with older and current applications.                                                
   - Still required for some apps (especially legacy ones).                                                          
 - Wayland:                                                                                                          
   - Growing support, but not 100%.                                                                                  
   - May need XWayland (a compatibility layer) to run X11 apps.                                                      
-## 🔧 6. Configuration
+##  6. Configuration
 - X11:
 - Highly configurable via xorg.conf, xrandr, etc.
 - Complex but flexible.
@@ -76,7 +76,7 @@ Built-in & mandatory
 ```
 
 ## 詳細
-### GUIアプリの中でUIツールキットをインポートして使う。
+### GUIアプリの中でUIツールキットをインポートして使う
 - GUIアプリ
 - UIツールキット(GTK, QT)
 

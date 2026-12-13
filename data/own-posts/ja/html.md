@@ -21,11 +21,11 @@ title: CLAUDE
 
 Asign class to every tag which is shown on the production env because they are all styled with css or sass.
 
-`<head></head>`↔`<body></body>`
+`<head></head>`<->`<body></body>`
 
-検索エンジン・ブラウザに向けた情報↔ユーザに向けた情報
+検索エンジン・ブラウザに向けた情報<->ユーザに向けた情報
 
-かくす部分↔見せる部分
+かくす部分<->見せる部分
 
 - how to define attribute
     
@@ -80,7 +80,7 @@ Javascriptファイルを読み込む
         
     
     <aside>
-    ⚖️ `<div>`、`<span>`、`<img>`など、さまざまな要素を入れることができます。`<label>`に囲まれた部分がクリック可能領域になります。
+    `<div>`、`<span>`、`<img>`など、さまざまな要素を入れることができます。`<label>`に囲まれた部分がクリック可能領域になります。
     
     </aside>
     
@@ -90,7 +90,7 @@ Javascriptファイルを読み込む
             送信するファイルを選択する。
             
             - type属性が指定されていない場合は、テキストとして扱われる。
-            - `type="file"`→`accept="..."`
+            - `type="file"`->`accept="..."`
                 - `accept="audio/*"`
                     
                     audio file
@@ -181,7 +181,7 @@ Javascriptファイルを読み込む
     a division or a section in an HTML document.
     
     <aside>
-    💡 By default, browsers always place a line break before and after the `<div>` element.
+     By default, browsers always place a line break before and after the `<div>` element.
     
     </aside>
 

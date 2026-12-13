@@ -65,9 +65,9 @@ s = 'aaa' + 'bbb' + 'ccc'
 
 変数を埋め込みたいところに{変数}
 
-埋め込み→f”もじれつ”
+埋め込み->f”もじれつ”
 
-**primitive↔key-value set**
+**primitive<->key-value set**
 
 
 
@@ -77,14 +77,14 @@ Dynamic typing or Static typing
 
 **Dynamic**
 
-js, 🐍, 
+js, , 
 
 **Static**
 
-c(c++), ts, ☕:c#
+c(c++), ts, :c#
 
 
-## **data_type and data_structure**
+## data_type and data_structure
 
 - newly define
 - delete
@@ -92,7 +92,7 @@ c(c++), ts, ☕:c#
 - pick up
 
 <aside>
-📖 【鉄則】情報工学において、数の数え方は0,1,2,3,4,…
+ 【鉄則】情報工学において、数の数え方は0,1,2,3,4,…
 
 </aside>
 
@@ -197,9 +197,9 @@ print(dict2)
 
 Javaにおいて、
 
-int型は整数を入れられるだけ→プリミティブ型である。
+int型は整数を入れられるだけ->プリミティブ型である。
 
-integer型は整数を入れられる以外にも色々できる→プリミティブ型ではない。
+integer型は整数を入れられる以外にも色々できる->プリミティブ型ではない。
 
 - **list_of_data-type**
     - 数値型
@@ -250,7 +250,7 @@ integer型は整数を入れられる以外にも色々できる→プリミテ�
     
     new Object{key: value}
     
-    objectは設計図。newでインスタンスを作って使う→クラスみたい。
+    objectは設計図。newでインスタンスを作って使う->クラスみたい。
     
     - function
         
@@ -322,9 +322,9 @@ Why do we need to type data?
 String.
 ```
 
-### 🐍
+### 
 
-### ☕
+### 
 
 ### c
 
@@ -380,7 +380,7 @@ var AAA = {
 };
 ```
 
-### 🐍(dict)
+### (dict)
 
 $$
 list \supset dict
@@ -478,7 +478,7 @@ array elements cannot be accessed using arbitrary strings as indexes, but must b
 
 typed arrays
 
-### ☕
+### 
 
 ```java
 List<string> list = new ArrayList<string>(){

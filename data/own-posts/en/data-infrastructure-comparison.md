@@ -169,8 +169,9 @@ A **Lakehouse** design that merges Data Lake and Data Warehouse.
 ## Service Hierarchy
 
 
-| # | Unit                    | Description                                                                 | Example             | ① | Account                   | Contract unit with Databricks. Top-level for billing and user management. | —                          |
+| | | | | | | | |
 | - | ----------------------- | --------------------------------------------------------------------------- | ------------------- | - | ------------------------- | ------------------------------------------------------------------------- | -------------------------- |
+| # | Unit                    | Description                                                                 | Example             | ① | Account                   | Contract unit with Databricks. Top-level for billing and user management. | —                          |
 | ② | Workspace               | The working environment. Often divided by team or department.               | —                   | ③ | Catalog (Unity Catalog)   | Top-level logical boundary for data. Central to governance.               | prod_catalog / dev_catalog |
 | ④ | Schema (Database)       | Grouping within a Catalog.                                                  | raw / silver / gold | ⑤ | Table / View / Volume     | Delta Lake tables, virtual tables, and unstructured file management.      | —                          |
 | ⑥ | Cluster / SQL Warehouse | Spark execution environment / SQL-dedicated compute. Used based on purpose. | —                   | ⑦ | Notebook / Job / Workflow | Working environment and scheduled execution mechanism.                    | —                          |

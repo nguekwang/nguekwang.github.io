@@ -116,9 +116,9 @@ General Naming Conventions for Markdown files
 
 1. Lowercase with Hyphens (Recommended for Web & Git Repos)
 
-✅ getting-started.md
+getting-started.md
 
-✅ project-overview.md
+project-overview.md
 
 Reason: Hyphens improve readability and compatibility with URLs.
 
@@ -126,9 +126,9 @@ Reason: Hyphens improve readability and compatibility with URLs.
 
 2. Snake Case (Common in Some Codebases)
 
-✅ getting_started.md
+getting_started.md
 
-✅ project_overview.md
+project_overview.md
 
 Reason: Easy to read and works well with underscores in programming environments.
 
@@ -136,9 +136,9 @@ Reason: Easy to read and works well with underscores in programming environments
 
 3. PascalCase or CamelCase (Less Common, Used in Some Projects)
 
-✅ GettingStarted.md
+GettingStarted.md
 
-✅ ProjectOverview.md
+ProjectOverview.md
 
 Reason: More readable but less commonly used in Markdown files.
 

@@ -41,7 +41,7 @@ Math%20da08a65024bb4d569d979fe5c13ffcd8/Screenshot_2024-08-19_at_6.07.46.png
 
 Binary operation
 
-## **Complement**
+## Complement
 <aside>
 <img src="https://www.notion.so/icons/calculator_lightgray.svg" alt="https://www.notion.so/icons/calculator_lightgray.svg" width="40px" /> Represents negative numbers
 
@@ -65,7 +65,7 @@ Binary operation
 
 </aside>
 
-### **Floating-point number**
+### Floating-point number
 
 - Exponential notation in decimal
 
@@ -144,7 +144,7 @@ Binary operation
     正規化したMの部分が入る。
 
 
-### **Fixed-point number**
+### Fixed-point number
 
 
 A representation method that implicitly assumes the position of the decimal point in the bit sequence.
@@ -296,9 +296,9 @@ When considering simple operations, in shift arithmetic, only numbers correspond
 
     - **Example:** Multiplication by 7
     - 7 can be represented as (4 + 2 + 1), which corresponds to (2² + 2¹ + 2⁰).
-    - Therefore, ?×7=(?×22)+(?×21)+(?×20).
+    - Therefore, ?x7=(?x22)+(?x21)+(?x20).
 
-    ?×7=(?×22)+(?×21)+(?×20)? \times 7 = ( ? \times 2² ) + ( ? \times 2¹ ) + ( ? \times 2⁰ )
+    ?x7=(?x22)+(?x21)+(?x20)? \times 7 = ( ? \times 2² ) + ( ? \times 2¹ ) + ( ? \times 2⁰ )
 
     - Each part involves a left bit shift corresponding to the power of 2, followed by the original value.
 - **Division**
@@ -466,10 +466,10 @@ $$
 
     | **Prefix**   | **Meaning** | **Explanation**                | **Etymology**                                                    |
     | ------------ | ----------- | ------------------------------ | ---------------------------------------------------------------- |
-    | **Kilo (k)** | 10³         | Basic unit × 1,000             | From Greek "χίλιοι" (khílioi) /ˈkʰi.li.oi̯/, meaning "thousand." |
-    | **Mega (M)** | 10⁶         | Basic unit × 1,000,000         | From Greek "μέγας" (mégas) /ˈme.ɣas/, meaning "great."           |
-    | **Giga (G)** | 10⁹         | Basic unit × 1,000,000,000     | From Greek "γίγας" (gígas) /ˈɣi.ɣas/, meaning "giant."           |
-    | **Tera (T)** | 10¹²        | Basic unit × 1,000,000,000,000 | From Greek "τέρας" (téras) /ˈte.ras/, meaning "monster."         |
+    | **Kilo (k)** | 10³         | Basic unit x 1,000             | From Greek "χίλιοι" (khílioi) /ˈkʰi.li.oi̯/, meaning "thousand." |
+    | **Mega (M)** | 10⁶         | Basic unit x 1,000,000         | From Greek "μέγας" (mégas) /ˈme.ɣas/, meaning "great."           |
+    | **Giga (G)** | 10⁹         | Basic unit x 1,000,000,000     | From Greek "γίγας" (gígas) /ˈɣi.ɣas/, meaning "giant."           |
+    | **Tera (T)** | 10¹²        | Basic unit x 1,000,000,000,000 | From Greek "τέρας" (téras) /ˈte.ras/, meaning "monster."         |
 
 
     Units for Expressing Small Values (e.g., Processing Speed)
@@ -477,10 +477,10 @@ $$
 
     | **Prefix**    | **Meaning** | **Explanation**                  | **Etymology**                                            |
     | ------------- | ----------- | -------------------------------- | -------------------------------------------------------- |
-    | **Milli (m)** | 10⁻³        | Basic unit × 1/1,000             | From Latin "mille," meaning "thousand."                  |
-    | **Micro (μ)** | 10⁻⁶        | Basic unit × 1/1,000,000         | From Greek "μικρός" (mikrós) /miˈkros/, meaning "small." |
-    | **Nano (n)**  | 10⁻⁹        | Basic unit × 1/1,000,000,000     | From Greek "νάνος" (nános) /ˈna.nos/, meaning "dwarf."   |
-    | **Pico (p)**  | 10⁻¹²       | Basic unit × 1/1,000,000,000,000 | From Spanish "pico," meaning "small quantity" or "bit."  |
+    | **Milli (m)** | 10⁻³        | Basic unit x 1/1,000             | From Latin "mille," meaning "thousand."                  |
+    | **Micro (μ)** | 10⁻⁶        | Basic unit x 1/1,000,000         | From Greek "μικρός" (mikrós) /miˈkros/, meaning "small." |
+    | **Nano (n)**  | 10⁻⁹        | Basic unit x 1/1,000,000,000     | From Greek "νάνος" (nános) /ˈna.nos/, meaning "dwarf."   |
+    | **Pico (p)**  | 10⁻¹²       | Basic unit x 1/1,000,000,000,000 | From Spanish "pico," meaning "small quantity" or "bit."  |
 
 
 ## Information amount and Entropy
@@ -626,7 +626,7 @@ Meta character
 
 
 $$
-\text{Data size = Number of dots × Number of colors}
+\text{Data size = Number of dots x Number of colors}
 $$
 
 

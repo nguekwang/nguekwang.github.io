@@ -15,7 +15,7 @@ The client-side storage APIs keep data in the browser between requests and acros
 The rest of this page covers Session Storage and Local Storage, the two Web Storage APIs.
 
 In actual web development, **Session Storage** and **Local Storage** are used to store data on the client side (i.e., in the user's web browser) using the Web Storage API. Both storage types provide a way to save key-value pairs in a web application, but they have different purposes, lifecycles, and use cases. Here's how each is typically used:
-### 1. **Session Storage**
+### 1 Session Storage
 **Session Storage** is used to store data for the duration of a single session, which is the period the web page is open in the browser. The data is cleared once the page or tab is closed. Here are common uses for session storage:
 #### Common Use Cases for Session Storage:
 - **Temporary Data Storage**: Store temporary data that only needs to persist while the user is on the page or navigating between pages in the same session. For example, if a user fills out a multi-step form, session storage can save their input between steps.  - **Maintaining State Across Page Reloads**: Help maintain state across page reloads during a session. For example, storing the state of a toggle or dropdown menu so that it remains in the same state if the user reloads the page.
@@ -23,7 +23,7 @@ In actual web development, **Session Storage** and **Local Storage** are used to
 - **Session-Specific User Data**: Store user-specific data that is sensitive or needs to be temporary. For instance, keeping a session token for authentication or session ID that expires when the browser tab is closed.
 #### Key Characteristics of Session Storage:
 - **Lifecycle**: Data is available for the duration of the page session, including page reloads and restores, but it is cleared when the tab or browser is closed.- **Scope**: Data is scoped to the page tab and is not shared across different tabs or windows, even if they belong to the same domain.- **Size Limit**: Generally, session storage is limited to around 5-10 MB, depending on the browser.
-### 2. **Local Storage**
+### 2 Local Storage
 **Local Storage** is used to store data persistently in the browser, even after the browser is closed and reopened. It is intended for storing less sensitive data that needs to be available across sessions.
 #### Common Use Cases for Local Storage:
 - **Storing User Preferences**: Save user preferences that persist across sessions, such as theme settings (dark or light mode), language preferences, or user-specific settings for a web application.

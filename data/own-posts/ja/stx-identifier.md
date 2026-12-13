@@ -120,29 +120,29 @@ let newVariable = myVariable;
     - More strict convention
         - Do not use reserved words.
             
-            ✖ `break`
+            NG `break`
             
-            ○ `breakSomething`
+            o `breakSomething`
             
         - The first character should generally start with a lowercase alphabet letter.
             
-            ✖ `_world`
+            NG `_world`
             
-            ○ `world`
+            o `world`
             
             ※ `_` and `$` are generally used for variables with special meanings.
             
         - Do not use identifiers that are distinguished only by uppercase and lowercase letters in the same character sequence.
             
-            ✖ `Metal` and `metal`
+            NG `Metal` and `metal`
             
-            ○ `gold` and `silver`
+            o `gold` and `silver`
             
         - The variable name should suggest the role of the data.
             
-            ✖ `s`, `m`
+            NG `s`, `m`
             
-            ○ `sports`, `music`, etc.
+            o `sports`, `music`, etc.
             
     - Uppercase and Lowercase
         
