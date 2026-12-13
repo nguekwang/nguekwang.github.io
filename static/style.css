@@ -14,6 +14,11 @@
   --bg: #ffffff;
   /* The one font stack (look-one-font). */
   --font: 'Helvetica Neue', Arial, 'Hiragino Sans', 'Noto Sans JP', 'Noto Sans CJK JP', sans-serif;
+  /* The three font sizes, and the only ones (the owner's rule; .claude/rules/static.md): large
+     headings, small headings and paragraph text. 16px keeps iOS Safari from zooming into a field. */
+  --font-size-heading: 32px;
+  --font-size-subheading: 20px;
+  --font-size-paragraph: 16px;
 }
 /* Dark colours. They apply when the system is dark and the visitor has not picked light
    with the theme toggle, or when the visitor picked dark (data-theme is set by theme.js).
@@ -52,7 +57,7 @@ body {
   color: var(--text);
   font-family: var(--font);
   line-height: 1.65;
-  font-size: 16px;
+  font-size: var(--font-size-paragraph);
   /* Break a long word or URL (e.g. a source link) instead of letting it widen the page on a phone. */
   overflow-wrap: break-word;
 }
@@ -64,14 +69,14 @@ main {
 nav {
   display: flex;
   justify-content: flex-end;
-  font-size: 14px;
+  font-size: var(--font-size-paragraph);
   margin-bottom: 28px;
 }
 nav a {
   color: var(--sub);
 }
 h1 {
-  font-size: 30px;
+  font-size: var(--font-size-heading);
   line-height: 1.25;
   margin: 0;
   letter-spacing: 0.02em;
@@ -81,7 +86,7 @@ h1 {
   margin: 6px 0 0;
 }
 h2 {
-  font-size: 13px;
+  font-size: var(--font-size-subheading);
   text-transform: uppercase;
   letter-spacing: 0.12em;
   color: var(--accent);
@@ -101,7 +106,7 @@ li {
 }
 .meta {
   color: var(--sub);
-  font-size: 14px;
+  font-size: var(--font-size-paragraph);
 }
 dl.contact {
   display: grid;
@@ -111,7 +116,7 @@ dl.contact {
 }
 dl.contact dt {
   color: var(--sub);
-  font-size: 14px;
+  font-size: var(--font-size-paragraph);
 }
 dl.contact dd {
   margin: 0;
@@ -123,7 +128,7 @@ a {
 footer {
   margin-top: 48px;
   color: var(--sub);
-  font-size: 13px;
+  font-size: var(--font-size-paragraph);
 }
 
 nav {
@@ -180,7 +185,7 @@ nav {
 .langmenu > summary {
   list-style: none;
   cursor: pointer;
-  font-size: 14px;
+  font-size: var(--font-size-paragraph);
   color: var(--text);
   border: 1px solid var(--line);
   border-radius: 999px;
@@ -218,7 +223,7 @@ nav {
   padding: 7px 10px;
   border-radius: 6px;
   text-decoration: none;
-  font-size: 14px;
+  font-size: var(--font-size-paragraph);
   color: var(--text);
 }
 @media (hover: hover) {
@@ -235,7 +240,7 @@ nav {
   border-top: 1px solid var(--line);
   margin-top: 6px;
   padding: 9px 10px 5px;
-  font-size: 13px;
+  font-size: var(--font-size-paragraph);
   color: var(--sub);
   text-decoration: none;
 }
@@ -261,7 +266,7 @@ nav {
   padding-right: 1.2em;
 }
 .mt {
-  font-size: 13px;
+  font-size: var(--font-size-paragraph);
   color: var(--sub);
   border: 1px solid var(--line);
   border-radius: 6px;
@@ -290,7 +295,7 @@ nav {
   color: var(--bg);
   text-decoration: none;
   text-align: center;
-  font-size: 15px;
+  font-size: var(--font-size-paragraph);
   font-weight: 600;
   line-height: 1.2;
 }
@@ -338,7 +343,7 @@ nav {
   padding: 4px 12px;
   border: 1px solid var(--line);
   border-radius: 999px;
-  font-size: 14px;
+  font-size: var(--font-size-paragraph);
 }
 /* Keyword groups: a small gray label above each group's pills. */
 dl.kw-groups {
@@ -346,7 +351,7 @@ dl.kw-groups {
 }
 dl.kw-groups dt {
   color: var(--sub);
-  font-size: 14px;
+  font-size: var(--font-size-paragraph);
   margin: 0 0 6px;
 }
 dl.kw-groups dd {
@@ -369,18 +374,18 @@ dl.kw-groups ul {
 /* Small gray link under the background list to the institution-names page. */
 .note-link {
   margin: 8px 0 0;
-  font-size: 13px;
+  font-size: var(--font-size-paragraph);
 }
 .note-link a,
 .back a {
   color: var(--sub);
 }
 .back {
-  font-size: 14px;
+  font-size: var(--font-size-paragraph);
   margin: 0 0 16px;
 }
 .page-h {
-  font-size: 24px;
+  font-size: var(--font-size-heading);
   margin: 0 0 16px;
 }
 .names {
@@ -421,7 +426,7 @@ dl.langs {
 }
 dl.langs dt {
   color: var(--sub);
-  font-size: 14px;
+  font-size: var(--font-size-paragraph);
   padding-top: 1px;
 }
 dl.langs dd {
@@ -453,7 +458,7 @@ dl.langs li {
 /* Blog posts (data/posts/, templates/post.html.j2). A wide table scrolls sideways inside its
    own box (.table-wrap, written by markdown() in tools/build.py), never the whole page. */
 .post h2 {
-  font-size: 19px;
+  font-size: var(--font-size-subheading);
   text-transform: none;
   letter-spacing: normal;
   color: var(--text);
@@ -464,7 +469,7 @@ dl.langs li {
 }
 .post table {
   border-collapse: collapse;
-  font-size: 14px;
+  font-size: var(--font-size-paragraph);
 }
 .post th,
 .post td {
