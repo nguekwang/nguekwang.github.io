@@ -272,7 +272,7 @@ yay -S ventoy-bin
 
 ## types of oses
 
-OS の種類(Android, DOS, iOS, Mac OS, Linux ディストリビューション)は [os-typology.md](../os-typology/) を参照。
+OS の種類(Android, DOS, iOS, Mac OS, Linux ディストリビューション)は [os-typology.md](../../../ja/blog/os-typology/) を参照。
 
 ## Linux command documentation e4f4e2df3d0e4c54ab1ceaa06540dbfc
 

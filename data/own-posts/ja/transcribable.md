@@ -45,7 +45,7 @@ This directory holds Markdown transcriptions of the image files in `notes/images
 - [math-functions-calculus-algebra.md](../math-functions-calculus-algebra/): 数学: 関数・微分積分・集合・群・置換 (画像の書き起こし)
 - [math-latex-notation.md](../math-latex-notation/): 数式の LaTeX 記法 (画像の書き起こし)
 - [music-history-notes.md](../music-history-notes/): 音楽史の手書きノート (画像の書き起こし)
-- [news-2022-new-york-times-and-clippings.md](../../../en/blog/news-2022-new-york-times-and-clippings/): 新聞記事 2022 (The New York Times と切り抜き、画像の書き起こし)
+- [news-2022-new-york-times-and-clippings.md](../news-2022-new-york-times-and-clippings/): 新聞記事 2022 (The New York Times と切り抜き、画像の書き起こし)
 - [physics-chemistry.md](../physics-chemistry/): 物理と化学 (画像の書き起こし)
 - [productivity-tools-keyboard-mac.md](../productivity-tools-keyboard-mac/): キーボード操作と作業効率化ツール (画像の書き起こし)
 - [programming-javascript-python.md](../programming-javascript-python/): プログラミング: JavaScript・Python・開発ツール (画像の書き起こし)

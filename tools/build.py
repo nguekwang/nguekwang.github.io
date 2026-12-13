@@ -83,7 +83,7 @@ GITHUB_REPO = re.compile(r"[A-Za-z0-9-]+/[A-Za-z0-9._-]+")
 # Blog: the list of posts at /<lang>/<BLOG_SLUG>/, each post at /<lang>/<BLOG_SLUG>/<slug>/.
 BLOG_SLUG = "blog"
 POSTS = os.path.join(DATA, "posts")
-# Posts that exist in one language only (the owner's notes, kept as written): the owner's choice of 2026-12-13.
+# Posts that exist in one language only (the owner's notes, kept as written): the owner's choice.
 OWN_POSTS = os.path.join(DATA, "own-posts")
 POST_SLUG = re.compile(r"[a-z0-9]+(?:-[a-z0-9]+)*")
 POST_FIELDS = {"title"}

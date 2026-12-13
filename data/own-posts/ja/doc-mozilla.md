@@ -133,7 +133,7 @@ the [ECMAScript Internationalization API specification](https://tc39.es/ecma402/
 
 # 何から学べばいいか、公式からのおすすめ
 
-公式(MDN)が勧める学習の順序、レファレンス、JavaScript technologies overview(Internationalization API, DOM APIs, JavaScript implementations, Shells, Tools & resources)は [doc-mozilla-learning-path.md](../../../en/blog/doc-mozilla-learning-path/) に分割した。
+公式(MDN)が勧める学習の順序、レファレンス、JavaScript technologies overview(Internationalization API, DOM APIs, JavaScript implementations, Shells, Tools & resources)は [doc-mozilla-learning-path.md](../doc-mozilla-learning-path/) に分割した。
 
 # 何を持って「詳細な全体像」と呼んでいるのか
 ## 出典

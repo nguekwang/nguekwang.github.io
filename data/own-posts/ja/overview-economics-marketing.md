@@ -2,7 +2,7 @@
 title: overview-economics-marketing
 ---
 
-> `overview.md` の分割: Economics (Marketing: CCCM と One-to-One、Relevancy、DMP、オンライン広告、AI 検索への商品表示)。索引は [overview.md](../../../ja/blog/anth-overview/)。
+> `overview.md` の分割: Economics (Marketing: CCCM と One-to-One、Relevancy、DMP、オンライン広告、AI 検索への商品表示)。索引は [overview.md](../anth-overview/)。
 
 # Economics
 
@@ -49,7 +49,7 @@ To understand CCCM, two key elements must first be clarified:
 ## 2. One-to-One Is Not Personalization
 
 
-(この節の一部の段落は [martech-landscape.md](../martech-landscape/) と重複するため削除した。重複分は martech-landscape.md を参照。)
+(この節の一部の段落は [martech-landscape.md](../../../en/blog/martech-landscape/) と重複するため削除した。重複分は martech-landscape.md を参照。)
 
 
 Key distinctions:
@@ -68,7 +68,7 @@ Key distinctions:
 One-to-One Marketing prioritizes **customer share** over market share.
 
 
-(この節の一部の段落は [martech-landscape.md](../martech-landscape/) と重複するため削除した。重複分は martech-landscape.md を参照。)
+(この節の一部の段落は [martech-landscape.md](../../../en/blog/martech-landscape/) と重複するため削除した。重複分は martech-landscape.md を参照。)
 
 
 
@@ -87,7 +87,7 @@ In the ~20 years since _ONE to ONE Marketing_ was published:
 As a result, One-to-One communication shifted from **LTV maximization** toward **short-term ROI maximization** (CPA, CVR).
 
 
-(この節の一部の段落は [martech-landscape.md](../martech-landscape/) と重複するため削除した。重複分は martech-landscape.md を参照。)
+(この節の一部の段落は [martech-landscape.md](../../../en/blog/martech-landscape/) と重複するため削除した。重複分は martech-landscape.md を参照。)
 
 
 ---
@@ -260,7 +260,7 @@ Responding to "right now, this moment" changes is fundamentally closer to **cust
 
 **Cart abandonment email — what actually works:**
 
-(この節の一部の段落は [martech-landscape.md](../martech-landscape/) と重複するため削除した。重複分は martech-landscape.md を参照。)
+(この節の一部の段落は [martech-landscape.md](../../../en/blog/martech-landscape/) と重複するため削除した。重複分は martech-landscape.md を参照。)
 
 For customers who are hesitating ("Should I buy this?", "Will it be OK?"), service information (returns policy, stock availability, contact details) is far more relevant than a discount push. This is what drives higher CVR.
 
@@ -321,7 +321,7 @@ Company-initiated (historical data)
 ## Definition
 
 
-(この節の一部の段落は [martech-landscape.md](../martech-landscape/) と重複するため削除した。重複分は martech-landscape.md を参照。)
+(この節の一部の段落は [martech-landscape.md](../../../en/blog/martech-landscape/) と重複するため削除した。重複分は martech-landscape.md を参照。)
 
 
 ---
@@ -330,7 +330,7 @@ Company-initiated (historical data)
 ## Why Relevancy Matters
 
 
-(この節の一部の段落は [martech-landscape.md](../martech-landscape/) と重複するため削除した。重複分は martech-landscape.md を参照。)
+(この節の一部の段落は [martech-landscape.md](../../../en/blog/martech-landscape/) と重複するため削除した。重複分は martech-landscape.md を参照。)
 
 The intersection of **what the company wants to communicate (A)** and **what the customer finds relevant (B)** — i.e., **A ∩ B** — is what all marketing technology, including ad tech, is designed to identify and maximize.
 
@@ -341,7 +341,7 @@ The intersection of **what the company wants to communicate (A)** and **what the
 ## Relevancy by Communication Type
 
 
-(この節の一部の段落は [martech-landscape.md](../martech-landscape/) と重複するため削除した。重複分は martech-landscape.md を参照。)
+(この節の一部の段落は [martech-landscape.md](../../../en/blog/martech-landscape/) と重複するため削除した。重複分は martech-landscape.md を参照。)
 
 
 
@@ -359,7 +359,7 @@ This is the foundation of the **"Timing One-to-One"** concept: even if the conte
 
 **Example — Cart abandonment email:**
 
-(この節の一部の段落は [martech-landscape.md](../martech-landscape/) と重複するため削除した。重複分は martech-landscape.md を参照。)
+(この節の一部の段落は [martech-landscape.md](../../../en/blog/martech-landscape/) と重複するため削除した。重複分は martech-landscape.md を参照。)
 
 
 ## DMP — Data Management Platform
@@ -384,7 +384,7 @@ A DMP is a technology platform that integrates first-party (owned), second-party
 
 ### Core Functions
 
-(この節の一部の段落は [martech-landscape.md](../martech-landscape/) と重複するため削除した。重複分は martech-landscape.md を参照。)
+(この節の一部の段落は [martech-landscape.md](../../../en/blog/martech-landscape/) と重複するため削除した。重複分は martech-landscape.md を参照。)
 
 ### DMP in the MarTech Landscape
 
@@ -401,7 +401,7 @@ The DMP occupies a distinct layer between raw data sources and execution channel
 ### Global DMP Providers
 
 
-(この節の一部の段落は [martech-landscape.md](../martech-landscape/) と重複するため削除した。重複分は martech-landscape.md を参照。)
+(この節の一部の段落は [martech-landscape.md](../../../en/blog/martech-landscape/) と重複するため削除した。重複分は martech-landscape.md を参照。)
 
 
 ### Stakeholder Perspectives
@@ -417,7 +417,7 @@ DMP value differs by role in the advertising ecosystem:
 
 ### Advertiser Data Activation Steps
 
-(この節の一部の段落は [martech-landscape.md](../martech-landscape/) と重複するため削除した。重複分は martech-landscape.md を参照。)
+(この節の一部の段落は [martech-landscape.md](../../../en/blog/martech-landscape/) と重複するため削除した。重複分は martech-landscape.md を参照。)
 
 ### Private DMP vs. Private DSP
 
@@ -437,7 +437,7 @@ The two are complementary: Private DMP produces the intelligence; Private DSP ex
 
 Despite abundant data, most organizations face three structural problems:
 
-(この節の一部の段落は [martech-landscape.md](../martech-landscape/) と重複するため削除した。重複分は martech-landscape.md を参照。)
+(この節の一部の段落は [martech-landscape.md](../../../en/blog/martech-landscape/) と重複するため削除した。重複分は martech-landscape.md を参照。)
 
 ### The Analytics Cycle
 
@@ -562,7 +562,7 @@ This note organizes the key concepts of online advertising in a concept-first st
 ### Companies and Services by Player Type
 
 
-(この節の一部の段落は [martech-landscape.md](../martech-landscape/) と重複するため削除した。重複分は martech-landscape.md を参照。)
+(この節の一部の段落は [martech-landscape.md](../../../en/blog/martech-landscape/) と重複するため削除した。重複分は martech-landscape.md を参照。)
 
 
 ### ⚠️ Key Pitfalls

@@ -720,7 +720,7 @@ Deep learningはこのブームの時に既に生まれていた。Expert system
 
 [The History of Artificial Intelligence - Science in the News](https://sitn.hms.harvard.edu/flash/2017/history-artificial-intelligence/)
 
-[](https://courses.cs.washington.edu/courses/csep590/06au/projects/history-ai.pdf)
+`[](https://courses.cs.washington.edu/courses/csep590/06au/projects/history-ai.pdf)`
 
 ### ↓まだ読めてないけど後で読みたい
 
