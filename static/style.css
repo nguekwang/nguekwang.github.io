@@ -455,8 +455,9 @@ dl.langs li {
   }
 }
 
-/* Blog posts (data/posts/, templates/post.html.j2). A wide table scrolls sideways inside its
-   own box (.table-wrap, written by markdown() in tools/build.py), never the whole page. */
+/* Blog posts (data/posts/, data/own-posts/, templates/post.html.j2). A wide table or code block
+   scrolls sideways inside its own box (.table-wrap, written by markdown() in tools/build.py, and
+   pre), never the whole page. Code keeps its own line breaks, so it scrolls instead of wrapping. */
 .post h2 {
   font-size: var(--font-size-subheading);
   text-transform: none;
@@ -466,6 +467,9 @@ dl.langs li {
 .table-wrap {
   overflow-x: auto;
   margin: 16px 0;
+}
+.post pre {
+  overflow-x: auto;
 }
 .post table {
   border-collapse: collapse;

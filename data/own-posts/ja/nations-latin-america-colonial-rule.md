@@ -437,7 +437,7 @@ Villa (northern peasants) + Zapata (southern peasants). |
 - The Long Arm of John D. Rockefeller’s Standard Oil – Kimdeyir
 スタンフォード大学のテリー・リン・カールによる「豊かさの逆説」とは
     
-    Sixteenth-century Spain ruined itself by spending an inflow of mineral wealth, North American silver, to buy greatness. The cautionary tale, often retold, has now been reenacted on a much larger scale by the oil exporting nations, mostly members of the Organization of the Petroleum Exporting Countries (OPEC). This book first sums up the Spanish history, then examines the political process in Venezuela over a period of 70 years to explain how the flood of petrodollars left the economy hardly more rich and far less able to face its problems. This, the heart of the study, is fascinating and convincing in its detail. The state lost the ability to tax its citizens; it became ‘‘a huge milk cow, that benefited those who were able to suckle at her teats’’ (p. 91). Yet ‘‘the revenue of the state is the state,’’ as Burke said (p. 222).　　　　　　　　M.A.Adelman のレビューより
+    Sixteenth-century Spain ruined itself by spending an inflow of mineral wealth, North American silver, to buy greatness. The cautionary tale, often retold, has now been reenacted on a much larger scale by the oil exporting nations, mostly members of the Organization of the Petroleum Exporting Countries (OPEC). This book first sums up the Spanish history, then examines the political process in Venezuela over a period of 70 years to explain how the flood of petrodollars left the economy hardly more rich and far less able to face its problems. This, the heart of the study, is fascinating and convincing in its detail. The state lost the ability to tax its citizens; it became ‘‘a huge milk cow, that benefited those who were able to suckle at her teats’’ (p. 91). Yet ‘‘the revenue of the state is the state,’’ as Burke said (p. 222).　M.A.Adelman のレビューより
     　Terry Lynn Karl, The Paradox of Plenty: Oil Booms and Petro‐States (uchicago.edu)
     
 - エネルギー問題のジレンマ（p38 左段の背後にある声）
@@ -520,7 +520,7 @@ Murió Eduardo Galeano ウルグアイを代表する作家の死: インター�
             近代のラティフンディオ
             　１５世紀にいたるまでスペイン南部でも進行。
             　新大陸のアシエンダ・システムから近代にいたるまで残された。
-            　　　　　　　　　　　=>旧植民地にしか残っていない「負の歴史遺産」
+            　=>旧植民地にしか残っていない「負の歴史遺産」
             農奴的立場の人間が「打倒したい」と考えても当然では？
             
     
