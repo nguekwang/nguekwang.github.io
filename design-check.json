@@ -1,0 +1,23 @@
+{
+  "_comment": "The personal site's settings for the owner's design check (research-aide tools/design_check.py, rules in research-aide tools/design-rules.json and .claude/rules/design-check.md), run by .github/workflows/design.yml.",
+  "hosts": ["nguekwang.github.io"],
+  "palette": { "primary": "#1f3a5f" },
+  "title_suffix": null,
+  "profile_ref": null,
+  "font_source": { "file": "style.css", "property": "--font" },
+  "site_checks": {
+    "text-no-source-names": { "why": "The site shows no data from sources." },
+    "text-every-language": "tools/build.py --check fails when a language lacks a text",
+    "text-header-suffix": {
+      "why": "The personal site is not a tool and has no suffix (research-aide titles.md)."
+    },
+    "look-logo": { "why": "The site has no logo." },
+    "parts-only-components": {
+      "why": "Pages are built from the shared templates in templates/ and static/style.css; no check yet that a page adds no class or style of its own."
+    },
+    "parts-one-value": "tools/check_single_source.py",
+    "browser-engines": ".github/workflows/browsers.yml (tools/browser_check.py)",
+    "safe-no-inline": "tools/security_check.py",
+    "safe-policies": "tools/security_check.py"
+  }
+}
