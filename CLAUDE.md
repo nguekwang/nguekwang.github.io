@@ -30,6 +30,7 @@ Loaded when Claude works on matching files:
 - `.claude/rules/projects.md`: `data/**` (projects and their pages of links for AI assistants)
 - `.claude/rules/digits.md`: `data/**` (digits per language and their sources)
 - `.claude/rules/writing-style.md`: `data/**` (wording, project names, institution names, machine translation)
+- `.claude/rules/post-templates.md`: `data/posts/**`, `data/own-posts/**` (introductory and general posts and their templates)
 - `.claude/rules/templates.md`: `templates/**`
 - `.claude/rules/static.md`: `static/**`
 - `.claude/rules/css-and-browsers.md`: `static/**`, `templates/**` (CSS that works in Chromium, Firefox and WebKit/Safari)
