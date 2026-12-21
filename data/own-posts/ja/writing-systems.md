@@ -1,5 +1,6 @@
 ---
 title: Writing systems
+genre: languages
 ---
 
 ## arabic/index

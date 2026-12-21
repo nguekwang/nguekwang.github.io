@@ -1,5 +1,6 @@
 ---
 title: history
+genre: programming
 ---
 
 - Netscape Navigator (JavaScript)

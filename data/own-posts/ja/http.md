@@ -1,5 +1,6 @@
 ---
 title: HTTP
+genre: web
 ---
 
 # Parse the url

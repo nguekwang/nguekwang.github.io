@@ -1,5 +1,6 @@
 ---
 title: SQL - DML
+genre: data
 ---
 
 ## Notation

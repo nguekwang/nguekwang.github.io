@@ -1,5 +1,6 @@
 ---
 title: DOM
+genre: web
 ---
 
 The Document Object Model is the object representation of a parsed HTML document held in memory. HTML is markup and cannot be manipulated on its own; the browser parses it into a tree of nodes, and a script edits that tree through the DOM. A change to the tree is reflected on the page.

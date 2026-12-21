@@ -1,5 +1,6 @@
 ---
 title: nations-latin-america-colonial-rule
+genre: history
 ---
 
 > `nations.md` の分割: ラテンアメリカ: 復習用 3、植民地支配の内実、経済地域と都市化。索引は [nations.md](../nations/)。

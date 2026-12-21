@@ -1,5 +1,6 @@
 ---
 title: os-typology
+genre: computers
 ---
 
 ```mermaid

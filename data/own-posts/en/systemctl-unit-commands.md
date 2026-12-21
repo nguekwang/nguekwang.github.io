@@ -1,5 +1,6 @@
 ---
 title: 'systemctl: unit commands'
+genre: linux
 ---
 
 systemctl の COMMAND 一覧の 1. Unit Commands(Introspection and Modification)。全体は [systemd.md](../../../ja/blog/systemd/) を参照。

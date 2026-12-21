@@ -1,5 +1,6 @@
 ---
 title: Transactions
+genre: data
 ---
 
 A **transaction** is a logical unit of work that groups one or more database operations. Everything in this directory answers the same question at five widening scopes: what a transaction guarantees, how it ends, how it survives a crash, how it coexists with other transactions, and how it spans machines.

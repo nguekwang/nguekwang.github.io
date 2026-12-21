@@ -1,5 +1,6 @@
 ---
 title: Uralic, Turkic and Basque
+genre: languages
 ---
 
 ## basque

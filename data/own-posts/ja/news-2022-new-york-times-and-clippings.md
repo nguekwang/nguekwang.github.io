@@ -1,5 +1,6 @@
 ---
 title: 新聞記事 2022 (The New York Times と切り抜き、画像の書き起こし)
+genre: society
 ---
 
 ## `11-24-19d23c44-5324-4af9-9bd5-72ad37d09251.md`

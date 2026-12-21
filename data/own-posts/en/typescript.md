@@ -1,5 +1,6 @@
 ---
 title: typescript
+genre: programming
 ---
 
 [JavaScript With Syntax For Types.](https://www.typescriptlang.org/)

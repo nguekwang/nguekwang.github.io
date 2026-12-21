@@ -1,5 +1,6 @@
 ---
 title: 画像
+genre: web
 ---
 
 ```html:index.html

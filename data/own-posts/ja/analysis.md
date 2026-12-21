@@ -1,5 +1,6 @@
 ---
 title: What is Analysis
+genre: math
 ---
 
 - Functions

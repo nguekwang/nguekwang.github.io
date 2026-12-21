@@ -1,5 +1,6 @@
 ---
 title: Overview of named function
+genre: programming
 ---
 
 ```yaml

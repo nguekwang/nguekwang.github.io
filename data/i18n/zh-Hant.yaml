@@ -149,6 +149,19 @@ names_back: "返回個人首頁"
 # Names as written on this language's pages. Status per language: data/institutions.yaml.
 blog_h: 部落格
 blog_back: 返回部落格
+blog_genres:
+  languages: 語言
+  web: 網路
+  programming: 程式語言
+  dev-tools: 開發工具
+  linux: Linux 與終端機
+  computers: 電腦與網路
+  data: 資料庫與資料
+  ai: AI
+  math: 數學與自然科學
+  history: 歷史與地理
+  society: 社會與經濟
+  culture: 文學與文化
 institutions:
   motomachi-hs: "廣島市立基町高等學校"
   osaka-u: "大阪大學"

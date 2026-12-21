@@ -1,5 +1,6 @@
 ---
 title: Languages of Africa
+genre: languages
 ---
 
 ## Afroasiatic

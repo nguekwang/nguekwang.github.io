@@ -1,5 +1,6 @@
 ---
 title: ボディを編集する流れ
+genre: web
 ---
 
 ```yaml

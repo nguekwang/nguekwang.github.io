@@ -1,5 +1,6 @@
 ---
 title: Basic Arithmetic, Digital Mathematics
+genre: math
 ---
 
 ## The base

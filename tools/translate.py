@@ -449,6 +449,8 @@ def escape_invisible(text):
 
 def write_language(code, en, own_keys, results):
     """Put the new translations into data/i18n/<code>.yaml, keeping every other line as it is."""
+    from ruamel.yaml.comments import CommentedMap
+
     path = os.path.join(DATA, "i18n", code + ".yaml")
     y = round_trip()
     with open(path, encoding="utf-8") as f:
@@ -457,7 +459,8 @@ def write_language(code, en, own_keys, results):
         node = doc
         for depth, k in enumerate(p[:-1]):
             if k not in node:
-                node.insert(list(get(en, p[:depth]).keys()).index(k), k, {})
+                # A round-trip map, not a plain dict, so the keys below can be inserted in order.
+                node.insert(list(get(en, p[:depth]).keys()).index(k), k, CommentedMap())
             node = node[k]
         last = p[-1]
         if last in node:

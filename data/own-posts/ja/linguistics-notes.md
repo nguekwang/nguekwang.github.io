@@ -1,5 +1,6 @@
 ---
 title: Linguistics notes
+genre: languages
 ---
 
 ## languages

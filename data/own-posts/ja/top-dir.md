@@ -1,5 +1,6 @@
 ---
 title: Linux Top-Level Directories
+genre: linux
 ---
 
 ## `/usr` "Unix Sytem Resources"

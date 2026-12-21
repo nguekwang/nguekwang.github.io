@@ -1,5 +1,6 @@
 ---
 title: Table Relationships
+genre: data
 ---
 
 In a relational database, tables rarely exist in isolation. A **relationship** defines how rows in one table correspond to rows in another. Relationships are enforced through **foreign keys** — a column in one table that references the primary key of another.

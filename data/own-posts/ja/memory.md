@@ -1,5 +1,6 @@
 ---
 title: Memory
+genre: computers
 ---
 
 ## overview

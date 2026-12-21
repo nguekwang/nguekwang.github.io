@@ -1,5 +1,6 @@
 ---
 title: curl
+genre: linux
 ---
 
 ### 1 Protocol Interaction

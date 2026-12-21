@@ -1,5 +1,6 @@
 ---
 title: 'systemctl: unit file commands'
+genre: linux
 ---
 
 [systemctl-unit-commands.md](../systemctl-unit-commands/) の続き。

@@ -1,5 +1,6 @@
 ---
 title: Storage
+genre: web
 ---
 
 The client-side storage APIs keep data in the browser between requests and across sessions. The axis is capacity and lifetime.

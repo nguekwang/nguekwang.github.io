@@ -1,5 +1,6 @@
 ---
 title: string の補足
+genre: programming
 ---
 
 [string](../string/) の書きかけの部分を補う記事である。元の記事は書いたときのまま残している。

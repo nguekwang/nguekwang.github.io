@@ -1,5 +1,6 @@
 ---
 title: GNU Make
+genre: dev-tools
 ---
 
 ## Overview

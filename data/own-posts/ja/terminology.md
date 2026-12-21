@@ -1,5 +1,6 @@
 ---
 title: Tech Terminology
+genre: computers
 ---
 
 This page is a growing glossary of general-purpose tech and CS concepts — broadly applicable ideas that are worth knowing regardless of specific tools or domains.

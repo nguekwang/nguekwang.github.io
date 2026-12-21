@@ -1,5 +1,6 @@
 ---
 title: AI Ecosystem Watch
+genre: ai
 ---
 
 A recurring, cumulative note on where new AI models, agentic CLI harnesses, MCP servers/connectors, and extensions get published — scoped to this environment (Arch Linux/Hyprland, Neovim+lazy.nvim, Zsh, foot, fcitx5, espanso) rather than a general AI-news digest. Updated by `/scan-ecosystem`. Entries append; nothing is deleted or silently overwritten. Source tiers: **official** (vendor's own channel), **community** (individual/OSS maintainer), **aggregator** (indexes many sources), **speculative** (unverified/rumor).

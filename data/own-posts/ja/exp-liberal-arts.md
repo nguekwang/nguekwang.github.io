@@ -1,5 +1,6 @@
 ---
 title: '[EXP]Liberal Arts の画像の書き起こし (索引)'
+genre: culture
 ---
 
 `anth/overview.md` の [EXP]Liberal Arts ページ (現在は `anth/overview-liberal-arts*.md`) に貼られていた画像の書き起こし。2026-11-30 に約 77 KB の 1 ファイルを 3 つに分けた。

@@ -1,5 +1,6 @@
 ---
 title: overview-liberal-arts-modern-literature
+genre: culture
 ---
 
 > `overview.md` の分割: [EXP]Liberal Arts: 文学史 / スペイン文学史 / 現代文学。索引は [overview.md](../anth-overview/)。

@@ -1,5 +1,6 @@
 ---
 title: Git - the stupid content tracker -
+genre: dev-tools
 ---
 
 DESCRIPTION

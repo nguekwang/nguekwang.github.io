@@ -1,5 +1,6 @@
 ---
 title: '世界の思想: 精神医学における「異常者」の生成 スライド1-4'
+genre: culture
 ---
 
 > Source: `notes/images/psychiatry-24-b3077-d-fb17-43-be-aee3-50-b4-dee50-bba.jpeg`

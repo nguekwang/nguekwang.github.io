@@ -149,6 +149,19 @@ names_back: "Profile dön"
 # Names as written on this language's pages. Status per language: data/institutions.yaml.
 blog_h: Blog
 blog_back: Bloga dön
+blog_genres:
+  languages: Diller
+  web: Web
+  programming: Programlama dilleri
+  dev-tools: Geliştirme araçları
+  linux: Linux ve terminal
+  computers: Bilgisayarlar ve ağlar
+  data: Veri tabanları ve veri
+  ai: Yapay zekâ
+  math: Matematik ve doğa bilimleri
+  history: Tarih ve coğrafya
+  society: Toplum ve ekonomi
+  culture: Edebiyat ve kültür
 institutions:
   motomachi-hs: "Hiroşima Belediyesi Motomachi Lisesi"
   osaka-u: "Osaka Üniversitesi"

@@ -1,5 +1,6 @@
 ---
 title: Internal Bus
+genre: computers
 ---
 
 > CPUの内部のノードどうしを接続する

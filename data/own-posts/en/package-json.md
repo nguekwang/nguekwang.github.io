@@ -1,5 +1,6 @@
 ---
 title: package.json
+genre: dev-tools
 ---
 
 I also want to know about initial value
