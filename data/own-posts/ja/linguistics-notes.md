@@ -1811,11 +1811,11 @@ j
 
 IPAとは、実はこの上のことを**たった一つの表にまとめているのです。**
 
-[](https://lh7-rt.googleusercontent.com/docsz/AD_4nXfMxpTu1IIpe2qksPaNDVajg0EzSxwQBdW02pZoVHD9LX6TXeLPUIVkHPoVzc2pfs-gjNDdISyaL-0IqOnxhrz0e6jOAtrBveUXKSfOkIU_FFsmaU-TXgqmVNcu6QWALVNK2z8d?key=gJxuhwSwKk__VUDR-FBglsGL)
+[https://lh7-rt.googleusercontent.com/docsz/AD_4nXfMxpTu1IIpe2qksPaNDVajg0EzSxwQBdW02pZoVHD9LX6TXeLPUIVkHPoVzc2pfs-gjNDdISyaL-0IqOnxhrz0e6jOAtrBveUXKSfOkIU_FFsmaU-TXgqmVNcu6QWALVNK2z8d?key=gJxuhwSwKk__VUDR-FBglsGL](https://lh7-rt.googleusercontent.com/docsz/AD_4nXfMxpTu1IIpe2qksPaNDVajg0EzSxwQBdW02pZoVHD9LX6TXeLPUIVkHPoVzc2pfs-gjNDdISyaL-0IqOnxhrz0e6jOAtrBveUXKSfOkIU_FFsmaU-TXgqmVNcu6QWALVNK2z8d?key=gJxuhwSwKk__VUDR-FBglsGL)
 
 ### 子音
 
-[](https://lh7-rt.googleusercontent.com/docsz/AD_4nXduaX-O4MphANBsy8363bYW_69grD6pOWEjo65rCculrkUobp50JeXyMATHZy3hZvoYQxDknE1zVos9THszz8Q3qUep8P5WU0oyoYqYrDiGSV4_SS4ileOQQEUuMoeOi3juNyN_?key=gJxuhwSwKk__VUDR-FBglsGL)
+[https://lh7-rt.googleusercontent.com/docsz/AD_4nXduaX-O4MphANBsy8363bYW_69grD6pOWEjo65rCculrkUobp50JeXyMATHZy3hZvoYQxDknE1zVos9THszz8Q3qUep8P5WU0oyoYqYrDiGSV4_SS4ileOQQEUuMoeOi3juNyN_?key=gJxuhwSwKk__VUDR-FBglsGL](https://lh7-rt.googleusercontent.com/docsz/AD_4nXduaX-O4MphANBsy8363bYW_69grD6pOWEjo65rCculrkUobp50JeXyMATHZy3hZvoYQxDknE1zVos9THszz8Q3qUep8P5WU0oyoYqYrDiGSV4_SS4ileOQQEUuMoeOi3juNyN_?key=gJxuhwSwKk__VUDR-FBglsGL)
 
 ### 
 
@@ -2479,7 +2479,7 @@ p.9「2.3 子音と母音の区別」という箇所がある。
 
 統語論が意味と音を繋げると言っている。しかし、もっと広義に、恣意的な記号と意味を繋げる学問としてはどうか。（2022/12/07Hong Kong Baptism Universityの論文でそのように書かれていた。）意味とはなんだ。早くsematicやりたい。
 
-[](https://digital.lib.hkbu.edu.hk/linguisticglossary/PDF-HO/SPE-type%20rule.pdf)
+[https://digital.lib.hkbu.edu.hk/linguisticglossary/PDF-HO/SPE-type%20rule.pdf](https://digital.lib.hkbu.edu.hk/linguisticglossary/PDF-HO/SPE-type%20rule.pdf)
 
 具体を具体のまま研究する
 歴史言語学・記述言語学・認知言語学・言語類型論（ただし、言語類型論は生成文法のアンチテーゼと言うより、生成文法のパラメータの最大値・最小値、あるいは極大値・極小値を知るための手法、と捉えることができる）
