@@ -39,7 +39,12 @@ genre: web
 ビューポートViewportとは、ブラウザで画面に表示される大きさの事です。
 ユーザが使うデバイスによってビューポートのピクセル数が設定されています。
 適切に設定されていないと、デバイスによっては見づらくなってしまいます。
-`![](https://storage.googleapis.com/zenn-user-upload/cb83ac92a8ed-20240504.png)`*[W3の記事](https://www.w3schools.com/css/css_rwd_viewport.asp)より*
+| viewport の meta タグ | スマートフォンでの見え方 |
+| --- | --- |
+| なし | パソコン用の幅で表示され、文字が小さく読みにくい |
+| あり | 画面の幅に合わせて表示され、文字がそのまま読める |
+
+*[W3の記事](https://www.w3schools.com/css/css_rwd_viewport.asp)より*
 #### `vw`, `vh`
 **V**iewport **W**idthと**V**iewport **H**eightの略です。
 `1vw`や`1vh`はビューポートの1%を表します。

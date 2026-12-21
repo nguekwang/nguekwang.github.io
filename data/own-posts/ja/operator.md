@@ -7,7 +7,15 @@ An operator takes one or more operands, performs an operation, and returns a sin
 
 **Operand & Operator**: in `1 + 2`, `1` and `2` are the operands and `+` is the operator. An operator performs a computation and returns a value — if the result of a computation looks wrong, run it in the console to check its behavior directly.
 
-`![Operand and operator](../../../../images/operator-operand-and-operator.png)`
+```text
+          演算子
+            |
+  +---+   +---+   +---+
+  | 1 |   | + |   | 2 |
+  +---+   +---+   +---+
+    |               |
+オペランド      オペランド
+```
 
 ## Precedence and associativity
 

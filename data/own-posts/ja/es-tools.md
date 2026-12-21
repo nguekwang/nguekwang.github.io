@@ -20,7 +20,25 @@ Mermaid renders diagrams from text in a fenced code block tagged `mermaid`. It i
 
 - `style.md` covers styling Mermaid diagrams.
 
-`![](https://storage.googleapis.com/zenn-user-upload/555ca6dc2ba6-20240529.jpeg)`
+| | | |
+| --- | --- | --- |
+| Shape styles | `[rectangle]` | `(rounded rectangle)` |
+| | `((circle))` | `{diamond}` |
+| Connector styles | arrow: `A-->B` | dotted: `A-.->B` |
+| | no arrow: `A---B` | with a label: `A-->\|label\|B` |
+| Diagram types | `graph` | `pie` |
+| | `gantt` | `sequenceDiagram` |
+| | `stateDiagram` | `classDiagram` |
+| | `gitgraph` | `flowchart` |
+| | `mindmap` | `requirementDiagram` |
+| | `erDiagram` | `journey` |
+| | `C4Context` | |
+| Gantt | task state: `done`, `active`, `crit`, `after` | `section` |
+| Pie | `title` | |
+| Gitgraph | actions: `commit`, `branch`, `checkout`, `merge` | |
+| UML | lifelines: `participant` | `activate` |
+| | containers: `loop`, `alt`, `opt` | `class` |
+| Information | comment: `%%` | `note` |
 ```js:main.js
 %%{
   init: {

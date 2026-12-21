@@ -32,7 +32,7 @@ In particular, **binary**, **octal**, and **hexadecimal** are used. Here, we wil
 **Binary**
 
 <aside>
-<img src="https://www.notion.so/icons/calculator_lightgray.svg" alt="https://www.notion.so/icons/calculator_lightgray.svg" width="40px" /> Arithmetic operations in an **$m$-bit** **$n$-base** number system
+Arithmetic operations in an **$m$-bit** **$n$-base** number system
 
 Determine the number of **bits** and **the base**.
 
@@ -44,7 +44,7 @@ Binary operation
 
 ## Complement
 <aside>
-<img src="https://www.notion.so/icons/calculator_lightgray.svg" alt="https://www.notion.so/icons/calculator_lightgray.svg" width="40px" /> Represents negative numbers
+Represents negative numbers
 
 </aside>
 
@@ -62,7 +62,7 @@ Binary operation
 
 ## Point number
 <aside>
-<img src="https://www.notion.so/icons/calculator_lightgray.svg" alt="https://www.notion.so/icons/calculator_lightgray.svg" width="40px" /> Represents numbers containing a decimal point
+Represents numbers containing a decimal point
 
 </aside>
 

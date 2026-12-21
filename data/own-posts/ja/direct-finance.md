@@ -542,7 +542,17 @@ secondary market
     
 - 身売りとは
     
-    `![Untitled](../images/direct-finance-untitled.png)`
+    **会社を身売りするメリットとデメリット**
+    
+    | メリット | デメリット |
+    | --- | --- |
+    | 株式や事業の売却収入を得られる | 身売り後に、一定期間にわたって拘束される可能性がある |
+    | 事業承継を行える | 競業避止義務が発生するリスクがある |
+    | 個人保証や債務から解放される | 従業員や取引先に迷惑をかける可能性がある |
+    | 廃業費用をかけずにリタイアできる | |
+    | 更なる事業の成長を実現できる | |
+    | 経営者としての名声を得られる | |
+    | やりたいことに注力できる | |
     
 
 - 証券市場
@@ -600,4 +610,12 @@ https://www.nomura.co.jp/terms/japan/ha/buy-out-fund.html
 
 [https://www.smbcnikko.co.jp/terms/japan/e/J0772.html](https://www.smbcnikko.co.jp/terms/japan/e/J0772.html)
 
-`![Untitled](../images/direct-finance-untitled-1.png)`
+- 選択してください
+- 国内株式現物取引
+- 国内株式信用取引
+- 投資信託
+- 公社債
+- 累積投資
+- 外国証券
+- 先物・オプション取引
+- その他

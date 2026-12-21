@@ -897,11 +897,50 @@ Reino de Asturias
 
 非スラブからスラブ化していったが、キリル文字が生まれた場所なのか…！
 
-`![2204A55E-55F3-4EA7-B488-AF4A2A11A7B6.jpeg](../images/2204-a55-e-55-f3-4-ea7-b488-af4-a2-a11-a7-b6.jpeg)`
+- トラキア人（印欧語族）
+- -4c マケドニア
+- 168 東ローマ帝国
+- 6c ゴート人、フン人
+- 6c スラヴ人
+- 670 @ドナウ川 ブルガール人（スラヴ人したがえ、ビザンツ攻撃）
+- 681 アスパルフ＝ハン ブルガリア @プリスカ（少数が多数を → スラブ化）
+- 803〜814 クルム アヴァール撃退 → 西に広がる（めだつ!）
+- 852〜889 ボリスⅠ（キリスト?）
+    - 862 ビザンツに敗北
+    - 864 和議（改宗）
+    - 870 東方正教会「ブルガリア大主教座!」うけいれ
+- on キリスト教
+    - キュリロス（キリルの人）、メトディオス → グラゴール文字、スラブ語で布教
+    - でしがチェコ（モラビア）からついほう → ボリスひご
+    - 教会文書・典礼 スラブ語に、キリストしんとう・文化はんえい
+    - @キリル文字はブルガリアで! → セルビア・ロシア
+- 893〜927 シメオン フランク王国と並ぶ
+    - 913 ブルガリア皇帝（ツァール）に認められる
+    - ビザンツWAR ひへい
+    - シメオン没後 すいたい
+- → すいたい → 伊・仏のカタリ派の元 ボゴミル派広まる
 
-`![92A10EBD-9618-429B-9E9C-0D2D66CCD1F1.jpeg](../images/92-a10-ebd-9618-429-b-9-e9-c-0-d2-d66-ccd1-f1.jpeg)`
+- → ビザンツ「バルカン支配!」
+- 10c後 東ブルガリア自国へ、西では サムイル帝 @オフリド
+- 1014 ビザンツ バシレイオスⅡが猛攻
+- 1018 ビザンツのものに（第一次ブルガリア帝国）
+- バシⅡ死
+- 1185 特別税 → 北ブルで（タルノボで）クマン系ブル貴族 ペータル & アセン brother
+- 1187 第二次ブルガリア帝国
+- 1197〜1207 カロヤン 南へせーりょく
+- 1218〜1241 イワン＝アセンⅡ 更に拡大 → 再盛期
+    - 総主教座ふっかつ → 高い文化・国力
+- モンゴル・内訌 すいたい
+- 2nd モンゴル → 民衆不満
+- 1277 イバイロ 農民反乱
+- セルビア 西から
+- 14c 地方諸侯割拠 国内分裂
+- オスマン 南から
+- 14c末 全域オスマン
+    - ミッレト → 同化されない
+    - ティマール → 安定
+- 18c 〜 次へ
 
-`![206D0CD3-EBE2-4DEC-8CEB-48E39491D30B.jpeg](../images/206-d0-cd3-ebe2-4-dec-8-ceb-48-e39491-d30-b.jpeg)`
 
 ---
 
@@ -1053,16 +1092,22 @@ OKイベリア半島の歴史 ローマ化以前 ローマ時代 ゲルマン時
 
 **ShareRewrite**
 
-`![Screenshot 2024-08-04 at 12.02.39.png](../images/screenshot-2024-08-04-at-12-02-39.png)`
+![Africa satellite orthographic](../../../blog-images/nations-africa-iran-japan-russia/africa-satellite-orthographic.jpg)
+
+*Africa satellite orthographic.jpg · NASA · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File%3AAfrica_satellite_orthographic.jpg)*
 
 `![Untitled](../images/africa2.png)`
 
-`![Untitled](../images/africa.png)`
+![Africa (orthographic projection)](../../../blog-images/nations-africa-iran-japan-russia/africa-orthographic-projection.png)
+
+*Africa (orthographic projection).svg · Martin23230 · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File%3AAfrica_%28orthographic_projection%29.svg)*
 
 - Northern Africa
     - Arabic-spoken
         
-        `![Untitled](../images/untitled-2.png)`
+        ![Arab League map (equirectangular projection)](../../../blog-images/nations-africa-iran-japan-russia/arab-league-map-equirectangular-projection.png)
+
+        *Arab League map (equirectangular projection).svg · Master Uegly · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File%3AArab_League_map_%28equirectangular_projection%29.svg)*
         
         
         
@@ -1106,7 +1151,9 @@ OKイベリア半島の歴史 ローマ化以前 ローマ時代 ゲルマン時
         
         
         
-        `![Untitled](../images/untitled-2.png)`
+        ![Arab League map (equirectangular projection)](../../../blog-images/nations-africa-iran-japan-russia/arab-league-map-equirectangular-projection.png)
+
+        *Arab League map (equirectangular projection).svg · Master Uegly · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File%3AArab_League_map_%28equirectangular_projection%29.svg)*
         
 
 
@@ -1363,8 +1410,86 @@ OKイベリア半島の歴史 ローマ化以前 ローマ時代 ゲルマン時
 
 `![D1D2098F-36C0-40E9-88E6-857E2DE306BF.jpeg](../images/d1-d2098-f-36-c0-40-e9-88-e6-857-e2-de306-bf.jpeg)`
 
-`![5534EBAC-C7FE-4CDF-A03A-D6B26A253E40.jpeg](../images/5534-ebac-c7-fe-4-cdf-a03-a-d6-b26-a253-e40.jpeg)`
+ハンガリー
 
-`![A5AD9552-F97A-4409-A29B-7AA15538032B.jpeg](../images/a5-ad9552-f97-a-4409-a29-b-7-aa15538032-b.jpeg)`
+- マジャール人（ウラル 出 〜10c）→ トルコ 移動 → 895 カルパティア 定住 7部族
+- 7部族連合王国 = 二重統治制
+- 遊牧から定住農耕（民族くずれる）
+- 10c末 ゲーザとイシュトバーンⅠが国家統一（アールパード朝）
+    - キリスト教（ローマ教皇から王冠の授与）
+    - 王城県制、封建的主従関係
+- 貴族反乱 & 地方領主台頭 & バルカンめぐって VS ローマ・ビザンツ
+- 12c末 王領地分解 大貴族
+- 1222 金印憲章（×大豪族 ○貴族）
+- 1241 モンゴル
+- ベーラⅣ
+    - 植民で国土
+    - 農民自由化
+    - → 大豪族HAPPY → 群雄割拠
+- 領邦化は回避（王 <-> 貴族 同盟）→ 分権化
+- 大キゾク vs 中小キゾクたち
+- 15c 強大化（40%が60の大キゾクのもの）
+- 版図拡大!!
+- 1458 マーチャーシュ（中小キゾク支持）
+    - 大キゾク抑え 中央集権化
+    - 中欧の大帝国
+    - 死後 みだれ
+- 1514 対オスマン十字軍 → のうみん revolt → 賦役ふっかつ・強化
+- 1526 モハーチ敗北
+    - 西 ハプスブルク
+    - 中央 トルコしはい
+    - トランシルバニア トルコ保護（くわしくはつづき）
+    - 〜17c末
 
-`![F3F16881-5F3E-4158-BF7F-BDE3C7749F07.jpeg](../images/f3-f16881-5-f3-e-4158-bf7-f-bde3-c7749-f07.jpeg)`
+History of Hungary Part 2
+
+- 王領ハンガリー / オスマン領ハンガリー / トランシルヴァニア
+- カルロヴィッツ条約（1699）（ハプスブルク帝国によって再統合される）
+- 絶対主義 → ラーコーツィの独立戦争 → 敗北
+- ハプスブルク世襲王位（ドイツ化）
+- ナポレオンWAR & 西欧革命（改革）
+- 中貴族におし上げられたコシュート
+- オーストリアに対するハンガリー民族運動
+    - 責任内閣樹立 → 墺承認
+    - 完全独立宣言 → コシュート、独立WAR
+    - ロシアがオーストリア支援 → 敗北
+    - 農奴解放
+- 再・ハプスブルク絶対主義
+- 1867 アウスグライヒ
+- 二重 経済的繁栄!!
+- WWⅠ 二重帝国崩壊
+- → ハンガリー革命（カーロイ内閣）
+- 1918.11 共和制宣言（ハンガリー人民共和国）
+    - 共産党ができて、外交政策で破産
+- 1919.3 ハンガリー＝ソヴィエト共和国（クン＝ベラ）
+    - 国際的反革命
+    - 国内政策失敗
+- 1919.7 ホルティ 権威主義的支配体制
+    - 経済停滞
+    - ジェントリ（没落中貴族）中心 → ファシズム
+    - 親伊・独派
+    - 失地回復運動
+- WWⅡ 枢軸
+
+- WWⅡ 1944.3 政府動揺 → ドイツ軍事支配
+- 1944.12 ソ、デブレツェン進出 & 臨時政府 ダールノキ・ミクローシュ首班連合政権
+- 1945.4 ブダペストへ 権力GET（ソ連占領）
+- 1948 社会民主×共産
+    - 工場国有
+    - 農業集団
+    - → 社会主義政権
+    - 強圧（粛清）（ラーコシ）
+- 1956 ハンガリー事件
+- 1970s 宥和（カーダール）
+    - けーざいかいかく
+- 1980s かいほーせーさく
+    - 西から るいせきさいむ
+    - 競争力低下
+    - かんきょう・人権うんどう
+    - ハン系ルーマニア人（チャウシェスクから）流入
+- 1988 ソ、ペレストロイカ → うしろだて消 → 改革派（グロース）
+- 1989 一党独裁 ほうき、人民共和 → 共和
+- 1990
+    - 自由総選挙
+    - 複数政党制
+    - 経済改革

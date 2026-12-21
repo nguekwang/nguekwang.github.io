@@ -571,7 +571,7 @@ IMFによる介入の仕組み
 ## 移民
 
 <aside>
-<img src="https://www.notion.so/icons/light-bulb_lightgray.svg" alt="https://www.notion.so/icons/light-bulb_lightgray.svg" width="40px" /> キャラバン：中米諸国から米国への集団移民
+キャラバン：中米諸国から米国への集団移民
 
 </aside>
 

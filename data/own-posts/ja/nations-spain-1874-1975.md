@@ -127,7 +127,7 @@ genre: history
             キューバ独立運動の勃興
             
             <aside>
-            <img src="https://www.notion.so/icons/computer-chip_lightgray.svg" alt="https://www.notion.so/icons/computer-chip_lightgray.svg" width="40px" /> 10年戦争終結も経済的利害から関係継続。
+            10年戦争終結も経済的利害から関係継続。
             
             1890年代~本国と関係悪化 -> 独立運動が発生 -> 過激化
             
@@ -268,11 +268,13 @@ genre: history
         
         `![IMG_2335.png](../images/img-2335.png)`
         
-        `![Untitled](../images/untitled-15.png)`
+        ![Coat of Arms of Spain (1931-1939)](../../../blog-images/nations-spain-1874-1975/coat-of-arms-of-spain-1931-1939.png)
+
+        *Coat of Arms of Spain (1931-1939).svg · Heralder · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File%3ACoat_of_Arms_of_Spain_%281931-1939%29.svg)*
         
     
     <aside>
-    <img src="https://www.notion.so/icons/computer-chip_lightgray.svg" alt="https://www.notion.so/icons/computer-chip_lightgray.svg" width="40px" /> スペイン第二共和政の全体像
+    スペイン第二共和政の全体像
     
     1. 臨時政府
     2. 改革の2年（左）
@@ -315,14 +317,14 @@ genre: history
     - `1931~1933`**改革の2年**
         
         <aside>
-        <img src="https://www.notion.so/icons/computer-chip_lightgray.svg" alt="https://www.notion.so/icons/computer-chip_lightgray.svg" width="40px" /> 共和政左派+左翼(社会党)
+        共和政左派+左翼(社会党)
         
         </aside>
         
         - アルカラ・サモラ（共和政左派）・首相マヌエル・アサーニャ（共和政左派）
             
             <aside>
-            <img src="https://www.notion.so/icons/computer-chip_lightgray.svg" alt="https://www.notion.so/icons/computer-chip_lightgray.svg" width="40px" /> 政権　共和政左派　急進党（社会党とは相容れない）は連立を拒否。
+            政権　共和政左派　急進党（社会党とは相容れない）は連立を拒否。
             
             </aside>
             
@@ -427,7 +429,7 @@ genre: history
     - `1934~1936`**暗黒の2年**
         
         <aside>
-        <img src="https://www.notion.so/icons/computer-chip_lightgray.svg" alt="https://www.notion.so/icons/computer-chip_lightgray.svg" width="40px" /> 共和政右派+右派
+        共和政右派+右派
         
         </aside>
         
@@ -496,7 +498,7 @@ genre: history
         
     
     <aside>
-    <img src="https://www.notion.so/icons/computer-chip_lightgray.svg" alt="https://www.notion.so/icons/computer-chip_lightgray.svg" width="40px" /> ずっと続いた、スペイン国内の左右対立がヨーロッパを巻き込んで爆発。
+    ずっと続いた、スペイン国内の左右対立がヨーロッパを巻き込んで爆発。
     
     </aside>
     

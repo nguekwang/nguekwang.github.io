@@ -123,7 +123,7 @@ $a\leq X \leq b$ |
 2. $\sum ^{n}_{1}p_{k}=1$(This indicates that this is a PMF(Probability Mass Function))
 
 <aside>
-<img src="https://www.notion.so/icons/sun_lightgray.svg" alt="https://www.notion.so/icons/sun_lightgray.svg" width="40px" /> 全ての$k$に関して、$p_{k}\leq 1$
+全ての$k$に関して、$p_{k}\leq 1$
 
 </aside>
 
@@ -141,7 +141,7 @@ $a\leq X \leq b$ |
         
 
 <aside>
-<img src="https://www.notion.so/icons/sun_lightgray.svg" alt="https://www.notion.so/icons/sun_lightgray.svg" width="40px" /> 全ての$a, b$に関して、$\int\limits_{a}^{b}$$f(x)dx\leq1$
+全ての$a, b$に関して、$\int\limits_{a}^{b}$$f(x)dx\leq1$
 
 </aside>
 
@@ -155,7 +155,29 @@ $a\leq X \leq b$ |
         3. $P(a\leq X \leq b)=F(b)-F(a)$
         4. CDF(Cumulative Density Function)を微分したらPDF(Probability Density Function)が出る。
 
-`![Screenshot 2024-08-06 at 7.50.19.png](../images/probability-screenshot-2024-08-06-at-7-50-19.png)`
+```text
+離散型確率分布（1変数）
+├── ベルヌーイ分布
+├── 二項分布
+├── ポアソン分布
+├── 幾何分布
+└── 負の二項分布
+
+連続型確率分布（1変数）
+├── 正規分布
+├── 指数分布
+├── ガンマ分布
+├── χ^2 分布
+├── t 分布
+├── F 分布
+└── コーシー分布
+
+離散型確率分布（2変数）
+└── 多項分布
+
+連続型確率分布（2変数）
+└── 2次元正規分布
+```
 
 |  | Discrete | Continuous |
 | --- | --- | --- |
@@ -221,7 +243,9 @@ $$
 P(n, p)
 $$
 
-`![1000004793.png](../images/binomial-distribution-1000004793.png)`
+```text
+P(X = k) = nCk p^k (1 - p)^(n - k)    (k = 0, 1, 2, ..., n)
+```
 
 ---
 
@@ -299,7 +323,7 @@ $$
 $$
 
 <aside>
-<img src="https://www.notion.so/icons/language_lightgray.svg" alt="https://www.notion.so/icons/language_lightgray.svg" width="40px" /> **Standardization**
+**Standardization**
 
 $x$軸に関して、平均を引いて標準偏差で割ることで、データを標準正規分布に従わせる操作。
 

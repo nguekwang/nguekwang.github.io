@@ -388,7 +388,9 @@ genre: history
     
     `![https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/Flag_of_the_First_Spanish_Republic.svg/1920px-Flag_of_the_First_Spanish_Republic.svg.png](https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/Flag_of_the_First_Spanish_Republic.svg/1920px-Flag_of_the_First_Spanish_Republic.svg.png)`
     
-    `![Untitled](../images/untitled-14.png)`
+    ![Coat of Arms of Spain (1868–1870 and 1873–1874)](../../../blog-images/nations-spain-1808-1874/coat-of-arms-of-spain-18681870-and-18731874.png)
+
+    *Coat of Arms of Spain (1868–1870 and 1873–1874).svg · Heralder · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File%3ACoat_of_Arms_of_Spain_%281868%E2%80%931870_and_1873%E2%80%931874%29.svg)*
     
     - 臨時政府
         

@@ -56,7 +56,7 @@ genre: math
 ## Estimation
 
 <aside>
-<img src="https://www.notion.so/icons/light-bulb_lightgray.svg" alt="https://www.notion.so/icons/light-bulb_lightgray.svg" width="40px" /> Population parameter $\theta$
+Population parameter $\theta$
 
 - population mean $\mu$
 - population variance $\sigma^{2}$
@@ -164,7 +164,27 @@ $$
     
     最も重要な道具=確率分布（これ、今では納得できる）を使うという共通項。
     
-    `![image.jpg](../images/inferential-statistics-image.jpg)`
+    第7章 確率分布
+
+    - 7.1 標本抽出
+        - 7.1.1 全数調査
+        - 7.1.2 標本調査
+        - 7.1.3 単純無作為抽出法と系統抽出法
+        - 7.1.4 層化抽出法
+        - 7.1.5 クラスター抽出法と多段抽出法
+    - 7.2 確率分布のまとめ
+    - 7.3 ベルヌーイ試行
+    - 7.4 幾何分布
+    - 7.5 二項分布
+    - 7.6 ポアソン分布
+    - 7.7 一様分布
+    - 7.8 確率密度関数
+    - 7.9 正規分布
+    - 7.10 指数分布
+    - 7.11 $\chi^2$ 分布
+    - 7.12 $t$ 分布
+    - 7.13 $F$ 分布
+    - チェックシート
     
 
 # Hypothesis testing
@@ -194,25 +214,61 @@ Citations:
 
 ### Left-tailed test
 
-`![image-1722172507187.jpg4303862667082641540.jpg](../images/inferential-statistics-936a410e-d73a-4dc0-a8d1-5cbb2d2c2ec8.png)`
+```text
+                    t
+                    v
+  ==========+--------------> T
+    棄却域  |     採択域
+```
 
-`![image-1722172515386.jpg9069314523439227365.jpg](../images/inferential-statistics-48504573-a60a-4316-9994-434de0917f73.png)`
+```text
+       t
+       v
+  ==========+--------------> T
+    棄却域  |     採択域
+```
 
 `![image-1722173125511.jpg3253473728257746506.jpg](../images/inferential-statistics-image-1722173125511-jpg3253473728257746506.jpg)`
 
 ### Right-tailed test
 
-`![image-1722172478623.jpg987496447901277382.jpg](../images/inferential-statistics-286df7c6-d0cd-4b4d-959a-5a16302feedb.png)`
+```text
+         t
+         v
+  --------------+==========> T
+      採択域    |  棄却域
+```
 
-`![image-1722172492770.jpg8715241842332047314.jpg](../images/inferential-statistics-ded26b14-963c-459a-9fe6-89535ff1f2f1.png)`
+```text
+                      t
+                      v
+  --------------+==========> T
+      採択域    |  棄却域
+```
 
 `![image-1722173153823.jpg8637805806235736784.jpg](../images/inferential-statistics-image-1722173153823-jpg8637805806235736784.jpg)`
 
 ### Two-tailed test
 
-`![image-1722172405167.jpg5795221742640795289.jpg](../images/inferential-statistics-8e9def95-a4cc-4ce7-90fb-737c60bc2f45.png)`
+```text
+                 t
+                 v
+  =======+-----------+======> T
+  棄却域 |   採択域  | 棄却域
+```
 
-`![image-1722172466712.jpg8148427225701638235.jpg](../images/inferential-statistics-3be2388e-1bc6-4fa6-97cb-75ad654f41ba.png)`
+```text
+     t
+     v
+  =======+-----------+======> T
+
+                 or
+
+                         t
+                         v
+  =======+-----------+======> T
+  棄却域 |   採択域  | 棄却域
+```
 
 `![image-1722173171354.jpg4612772565458577062.jpg](../images/inferential-statistics-image-1722173171354-jpg4612772565458577062.jpg)`
 

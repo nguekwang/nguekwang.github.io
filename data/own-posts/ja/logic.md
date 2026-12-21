@@ -737,35 +737,43 @@ i∈I Bi
 
 - **A and B**
     
-    `![E8F39B33-98D4-4A21-8842-F831261D0BAE.png](../images/binary-operation-e8-f39-b33-98-d4-4-a21-8842-f831261-d0-bae.png)`
+    ![A and B](../../../blog-images/logic/venn-and.png)
+    *Venn0001.svg · Watchduck · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Venn0001.svg)*
     
 - **A or B**
     
-    `![2EC665E2-7DB7-4E86-BB58-0D73BF91F4F5.png](../images/binary-operation-2-ec665-e2-7-db7-4-e86-bb58-0-d73-bf91-f4-f5.png)`
+    ![A or B](../../../blog-images/logic/venn-or.png)
+    *Venn0111.svg · Watchduck · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Venn0111.svg)*
     
 - **A xor B**
     
-    `![DB07B510-664C-4EB3-8F25-6BA991690B1B.png](../images/binary-operation-db07-b510-664-c-4-eb3-8-f25-6-ba991690-b1-b.png)`
+    ![A xor B](../../../blog-images/logic/venn-xor.png)
+    *Venn0110.svg · Watchduck · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Venn0110.svg)*
     
 - **not A**
     
-    `![68A4D24F-ADD1-4800-B072-AEA5739EA78B.png](../images/binary-operation-68-a4-d24-f-add1-4800-b072-aea5739-ea78-b.png)`
+    ![not A](../../../blog-images/logic/venn-not-a.png)
+    *Venn1010.svg · Watchduck · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Venn1010.svg)*
     
 - **A nand B**
     
-    `![A710A292-0DE6-4EA3-9425-5D7040907D21.png](../images/binary-operation-a710-a292-0-de6-4-ea3-9425-5-d7040907-d21.png)`
+    ![A nand B](../../../blog-images/logic/venn-nand.png)
+    *Venn1110.svg · Watchduck · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Venn1110.svg)*
     
 - **A nor B**
     
-    `![027C2466-C06E-41F9-BAD3-202AD7BA3ACA.png](../images/binary-operation-027-c2466-c06-e-41-f9-bad3-202-ad7-ba3-aca.png)`
+    ![A nor B](../../../blog-images/logic/venn-nor.png)
+    *Venn1000.svg · Watchduck · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Venn1000.svg)*
     
 - **A <-> B**
 - **A -> B**
     
-    `![202CABE3-9AF5-40C2-AD08-9AF509736A20.png](../images/binary-operation-202-cabe3-9-af5-40-c2-ad08-9-af509736-a20.png)`
+    ![A -> B](../../../blog-images/logic/venn-implies.png)
+    *Venn1011.svg · Watchduck · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Venn1011.svg)*
     
 
-`![70CF1FEF-CA7F-4FE8-BBDC-4E5C80715073.png](../images/binary-operation-70-cf1-fef-ca7-f-4-fe8-bbdc-4-e5-c80715073.png)`
+![A <-> B](../../../blog-images/logic/venn-iff.png)
+*Venn1001.svg · Watchduck · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Venn1001.svg)*
 
 **論理包含**（ろんりほうがん、**含意**（がんい）、**内含**、implication、IMP）は、Aが偽またはBが真のときに真となるbinary operation
 

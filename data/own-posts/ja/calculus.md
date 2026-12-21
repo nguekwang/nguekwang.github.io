@@ -116,7 +116,7 @@ Linearityの項目参照。
 
 合成関数
 
-`![5C5C544B-8B5D-4829-A868-3C6D53A4BB43.png](../images/composed-function-5-c5-c544-b-8-b5-d-4829-a868-3-c6-d53-a4-bb43.png)`
+**例題1**　$y=(x^2+3x+1)^4$ を微分せよ。
 
 u=x^2+3x+1と置く。
 

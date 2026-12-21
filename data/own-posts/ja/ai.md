@@ -484,7 +484,37 @@ Perceptron
 
 
 
-`![image-1717980038485.jpg4632277557726858901.jpg](../../images/image-1717980038485-jpg4632277557726858901.jpg)`
+NLP
+
+- ① INPUT
+    - ①-a word
+        - ①-a-(i) feature func.
+            - (ii) word-context matrix, fastText matrix
+            - (iii) (ii) → SVD
+            - (iv) word2vec
+                1. CBoW
+                2. Skip-Gram
+                - → negative sampling
+    - ①-b phrases
+        - ①-b-(i)
+            - (ii)
+            - (iii) RNN
+            - (iv) bRNN
+            - (v) 双方向RNN
+            - (vi) 多層RNN
+            - (vii) average pooling
+            - (viii) max pooling
+            - (ix) LSTM
+            - (x) GRU
+            - (xi) CNN
+- ② MODEL
+    - ②-a language model
+        - ②-a-(i) n-gram LM
+        - (ii) neural LM
+            - 自然さ判定
+            - テキスト生成
+            - 事前学習済み
+- (OUTPUT)
 
 
 

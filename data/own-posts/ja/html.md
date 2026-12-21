@@ -198,7 +198,24 @@ Javascriptファイルを読み込む
 |ヘッド|Webページ自体の基本設定を記述します。|
 |ボディ|実際のページの内容を作っていきます|
 
-`![](https://storage.googleapis.com/zenn-user-upload/e0fe39179108-20240517.png)` 
+```text
+!
+!!!
+
+Emmet Abbreviation
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    |
+</body>
+</html>
+```
 
 3. `<head>`と`</head>`の間に入る要素を全て最大限分かりやすくして徹底解説します。
 4. `<body>`と`</body>`の中に入る要素は`<head></head>`に比べて非常に多いです。そのため、 wi
@@ -218,7 +235,19 @@ Javascriptファイルを読み込む
 </body>
 </html>
 ```
-`![](https://storage.googleapis.com/zenn-user-upload/f7664909f9e3-20240512.jpeg)`
+```text
+<html>
+├── <head>
+│   ├── <title>
+│   ├── <style>
+│   ├── <base>
+│   ├── <link>
+│   └── <meta>
+└── <body>
+    ├── <header>
+    ├── <main>
+    └── <footer>
+```
 
 # `<html></html>`
 これは「ルート要素」と呼ばれ、

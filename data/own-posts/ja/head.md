@@ -40,7 +40,9 @@ Webページ自体の基本設定をここで記述していきます。
 
 Webページの名前を書きます。
 ブラウザで、タブに表示される名前です。
-`![](https://storage.googleapis.com/zenn-user-upload/b45b2f5ce8b1-20240512.png)`
+```text
+編集中...Webページの骨組みを作
+```
 今僕が編集しているZennのページのタブはこのようになっています。
 #### `<style></style>`
 <!-- 実は、`<style></style>`に挟まれた境界で、CSSを書くことができます。 -->
