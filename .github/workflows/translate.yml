@@ -10,11 +10,16 @@
 # - A commit pushed with GITHUB_TOKEN does not start other workflows, so this job runs the data
 #   checks itself before pushing. The preview and screenshots follow the next push to the branch.
 # - Owner-written languages (mt_notice empty: en, ja, es) are never changed here, except blog posts:
-#   every English post (data/posts/en/) is translated into every other language (the owner's choice).
+#   every English post (data/posts/en/) is translated into every other language, and every English
+#   note (data/own-posts/en/) into the languages of own_post_languages in data/translation.yaml, as
+#   data/own-post-translations/<code>/ (the owner's choices).
+# - A post that fails is reported and left out; the others are committed, and the next run tries the
+#   failed one again. Pushing to the branch while this runs cancels it, and every post it had not yet
+#   committed is translated again on the next run.
 name: translate
 on:
   pull_request:
-    paths: [data/i18n/en.yaml, data/translation.yaml, "data/posts/en/**"]
+    paths: [data/i18n/en.yaml, data/translation.yaml, "data/posts/en/**", "data/own-posts/en/**"]
 permissions:
   contents: read
 concurrency:
@@ -63,12 +68,12 @@ jobs:
           python3 tools/privacy_check.py
       - name: Commit and push the translations
         run: |
-          if [ -z "$(git status --porcelain -- data/i18n data/posts)" ]; then
+          if [ -z "$(git status --porcelain -- data/i18n data/posts data/own-post-translations)" ]; then
             echo "No translation changes."
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/i18n data/posts
+          git add data/i18n data/posts data/own-post-translations
           git commit -m "$COMMIT_MESSAGE"
           git push origin "HEAD:refs/heads/$HEAD_REF"

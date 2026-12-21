@@ -10,6 +10,11 @@
 model: claude-opus-5-5
 effort: high
 
+# Languages every English post in data/own-posts/en/ (the owner's notes, otherwise in one language
+# only) is machine-translated into, as data/own-post-translations/<code>/<slug>.md (the owner's choice).
+own_post_languages:
+  - ja
+
 # Keys that each language writes for itself and that are never translated from English.
 # A new one of these needs a hand-written value in every language (build.py --check fails until then).
 own_keys:
