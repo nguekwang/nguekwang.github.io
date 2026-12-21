@@ -219,7 +219,7 @@ WezTermは名前付きイベントを発火し、Luaのコールバックは`wez
 
 ## 10 Neovimとの統合
 
-- **プロトコル対応**：Kittyキーボードプロトコル→Neovim 0.10以降でのキーの区別、Kittyグラフィックスプロトコル→`image.nvim`によるインライン描画、トゥルーカラー→カラースキームの正確な描画、undercurl対応→LSP診断のスタイル表示
+- **プロトコル対応**：Kittyキーボードプロトコル->Neovim 0.10以降でのキーの区別、Kittyグラフィックスプロトコル->`image.nvim`によるインライン描画、トゥルーカラー->カラースキームの正確な描画、undercurl対応->LSP診断のスタイル表示
 - **ペイン間の移動**：`smart-splits.nvim`（Neovimの分割ウィンドウとWezTermのペインをまたいでシームレスに`Ctrl-h/j/k/l`で移動）、`wezterm-config.nvim`（Neovim内からWezTermの設定を操作する）
 - **標準出力のヤンクのワークフロー**：
   - 方法A：クイックセレクト（`Ctrl-Shift-Space`）。画面上の任意のトークンをパターンマッチしてクリップボードへコピーする。Neovimは不要

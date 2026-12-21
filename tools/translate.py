@@ -284,6 +284,7 @@ Rules:
 - Write as this language's modern official documents and academic writing do: register, punctuation, brackets, spacing, quotation marks and digits.
 - Keep these exactly as written in English, wherever they appear: {terms}.
 - Keep the Markdown exactly: the same headings, lists, tables, links (translate link text, never the URL) and code, in the same order.
+- Keep symbols as the English writes them (such as -> and x); never turn them into arrows, multiplication signs or other symbol characters.
 - Keep the meaning; add nothing, drop nothing, no explanations.
 Return only a JSON object with the keys "title" and "body"."""
 
