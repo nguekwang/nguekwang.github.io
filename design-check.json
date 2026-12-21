@@ -9,6 +9,7 @@
     "file": "style.css",
     "properties": ["--font-size-heading", "--font-size-subheading", "--font-size-paragraph"]
   },
+  "data_classes": ["post"],
   "line_widths": { "file": "style.css", "border": "--border-width", "focus": "--focus-width" },
   "site_checks": {
     "text-no-source-names": { "why": "The site shows no data from sources." },
