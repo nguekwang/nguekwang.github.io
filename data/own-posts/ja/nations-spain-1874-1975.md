@@ -126,7 +126,7 @@ title: nations-spain-1874-1975
             キューバ独立運動の勃興
             
             <aside>
-            <img src="https://www.notion.so/icons/computer-chip_lightgray.svg" alt="https://www.notion.so/icons/computer-chip_lightgray.svg" width="40px" /> 10年戦争終結も経済的利害から関係継続。
+            10年戦争終結も経済的利害から関係継続。
             
             1890年代~本国と関係悪化 -> 独立運動が発生 -> 過激化
             
@@ -271,7 +271,7 @@ title: nations-spain-1874-1975
         
     
     <aside>
-    <img src="https://www.notion.so/icons/computer-chip_lightgray.svg" alt="https://www.notion.so/icons/computer-chip_lightgray.svg" width="40px" /> スペイン第二共和政の全体像
+    スペイン第二共和政の全体像
     
     1. 臨時政府
     2. 改革の2年（左）
@@ -314,14 +314,14 @@ title: nations-spain-1874-1975
     - `1931~1933`**改革の2年**
         
         <aside>
-        <img src="https://www.notion.so/icons/computer-chip_lightgray.svg" alt="https://www.notion.so/icons/computer-chip_lightgray.svg" width="40px" /> 共和政左派+左翼(社会党)
+        共和政左派+左翼(社会党)
         
         </aside>
         
         - アルカラ・サモラ（共和政左派）・首相マヌエル・アサーニャ（共和政左派）
             
             <aside>
-            <img src="https://www.notion.so/icons/computer-chip_lightgray.svg" alt="https://www.notion.so/icons/computer-chip_lightgray.svg" width="40px" /> 政権　共和政左派　急進党（社会党とは相容れない）は連立を拒否。
+            政権　共和政左派　急進党（社会党とは相容れない）は連立を拒否。
             
             </aside>
             
@@ -426,7 +426,7 @@ title: nations-spain-1874-1975
     - `1934~1936`**暗黒の2年**
         
         <aside>
-        <img src="https://www.notion.so/icons/computer-chip_lightgray.svg" alt="https://www.notion.so/icons/computer-chip_lightgray.svg" width="40px" /> 共和政右派+右派
+        共和政右派+右派
         
         </aside>
         
@@ -495,7 +495,7 @@ title: nations-spain-1874-1975
         
     
     <aside>
-    <img src="https://www.notion.so/icons/computer-chip_lightgray.svg" alt="https://www.notion.so/icons/computer-chip_lightgray.svg" width="40px" /> ずっと続いた、スペイン国内の左右対立がヨーロッパを巻き込んで爆発。
+    ずっと続いた、スペイン国内の左右対立がヨーロッパを巻き込んで爆発。
     
     </aside>
     

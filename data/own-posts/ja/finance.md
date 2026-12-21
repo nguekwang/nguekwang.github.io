@@ -146,7 +146,7 @@ Money Supplyを
     `定期預金`
     
     <aside>
-    <img src="https://www.notion.so/icons/computer-chip_lightgray.svg" alt="https://www.notion.so/icons/computer-chip_lightgray.svg" width="40px" /> 決まったときしか下ろせない。
+    決まったときしか下ろせない。
     
     </aside>
     

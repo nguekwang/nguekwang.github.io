@@ -76,7 +76,7 @@ Reading the above article, you’ll realize the importance of static typing.
     ```
     
     <aside>
-    <img src="/icons/computer-chip_lightgray.svg" alt="/icons/computer-chip_lightgray.svg" width="40px" /> you usually don’t need a return type annotation because TypeScript will infer the function’s return type based on its `return` statements.
+    you usually don’t need a return type annotation because TypeScript will infer the function’s return type based on its `return` statements.
     
     </aside>
     

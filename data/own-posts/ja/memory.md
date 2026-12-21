@@ -6,7 +6,6 @@ title: Memory
 
 記憶階層, 高速なものほど高価
 `![Memory Hierarchy](../images/mr-memory-hierarchy.jpeg)`
-<img src="images/mr_memory-hierarchy.jpeg" alt="Memory Hierarchy" width="500" height="auto">
 Classification of memory
 - RAM
 (rondom-access Memory), volatile(揮発性を持つ、電源を切ったらデータが消える)
@@ -449,7 +448,6 @@ Installing chache_memory is speed-up method of main_memory
     一連のアクセスを複数のbankに分割し、並列的に処理することで高速化を図る。
 
 
-    `![image]()`
 
 
     memory_bank0: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, …

@@ -122,7 +122,7 @@ $a\leq X \leq b$ |
 2. $\sum ^{n}_{1}p_{k}=1$(This indicates that this is a PMF(Probability Mass Function))
 
 <aside>
-<img src="https://www.notion.so/icons/sun_lightgray.svg" alt="https://www.notion.so/icons/sun_lightgray.svg" width="40px" /> 全ての$k$に関して、$p_{k}\leq 1$
+全ての$k$に関して、$p_{k}\leq 1$
 
 </aside>
 
@@ -140,7 +140,7 @@ $a\leq X \leq b$ |
         
 
 <aside>
-<img src="https://www.notion.so/icons/sun_lightgray.svg" alt="https://www.notion.so/icons/sun_lightgray.svg" width="40px" /> 全ての$a, b$に関して、$\int\limits_{a}^{b}$$f(x)dx\leq1$
+全ての$a, b$に関して、$\int\limits_{a}^{b}$$f(x)dx\leq1$
 
 </aside>
 
@@ -298,7 +298,7 @@ $$
 $$
 
 <aside>
-<img src="https://www.notion.so/icons/language_lightgray.svg" alt="https://www.notion.so/icons/language_lightgray.svg" width="40px" /> **Standardization**
+**Standardization**
 
 $x$軸に関して、平均を引いて標準偏差で割ることで、データを標準正規分布に従わせる操作。
 

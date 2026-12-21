@@ -464,7 +464,7 @@ Murió Eduardo Galeano ウルグアイを代表する作家の死: インター�
 - 農地改革の歴史
     
     <aside>
-    <img src="https://www.notion.so/icons/light-bulb_lightgray.svg" alt="https://www.notion.so/icons/light-bulb_lightgray.svg" width="40px" /> 人と土地の関係=>国家形成と深く関与
+    人と土地の関係=>国家形成と深く関与
     
     </aside>
     

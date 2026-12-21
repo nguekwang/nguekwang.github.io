@@ -101,7 +101,7 @@ This section is dedicated to
     - the [ECMAScript Internationalization API specification](https://tc39.es/ecma402/) (ECMA-402)
     
     <aside>
-    <img src="/icons/calculator_lightgray.svg" alt="/icons/calculator_lightgray.svg" width="40px" />
+    
     
     As soon as one browser implements a feature, we try to document it. 
     

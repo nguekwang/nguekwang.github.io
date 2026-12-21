@@ -550,7 +550,7 @@ title: nations-spain-habsburg
             - 対外政策
                 
                 <aside>
-                <img src="https://www.notion.so/icons/computer-chip_lightgray.svg" alt="https://www.notion.so/icons/computer-chip_lightgray.svg" width="40px" /> 評判維持のための積極的、16世紀のような帝国主義的な対外政策。
+                評判維持のための積極的、16世紀のような帝国主義的な対外政策。
                 
                 </aside>
                 
@@ -573,7 +573,7 @@ title: nations-spain-habsburg
                 | 1648 | ヴェストファーレン条約Westfälischer Friede |
                 
                 <aside>
-                <img src="https://www.notion.so/icons/computer-chip_lightgray.svg" alt="https://www.notion.so/icons/computer-chip_lightgray.svg" width="40px" /> 反乱の連鎖始まる、1640年危機。
+                反乱の連鎖始まる、1640年危機。
                 
                 </aside>
                 

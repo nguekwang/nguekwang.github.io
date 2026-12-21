@@ -24,13 +24,13 @@ $$
 
 ## 1.1 Semigroup
 
-<img src="https://www.notion.so/icons/gavel_gray.svg" alt="https://www.notion.so/icons/gavel_gray.svg" width="40px" /> Def: **Associative property** is the following property.
+Def: **Associative property** is the following property.
 
 $$
 a,b,b\in{}G\Longrightarrow(ab)c=a(bc)
 $$
 
-<img src="https://www.notion.so/icons/mathematics_gray.svg" alt="https://www.notion.so/icons/mathematics_gray.svg" width="40px" />  Set which meets 1.1, is **Semigroup**.
+Set which meets 1.1, is **Semigroup**.
 
 - Ex.
 
@@ -39,7 +39,7 @@ $$
 ---
 
 <aside>
-<img src="https://www.notion.so/icons/gavel_gray.svg" alt="https://www.notion.so/icons/gavel_gray.svg" width="40px" /> Def: **Unit** is the e. If **Unit** exists, the condition is met.
+Def: **Unit** is the e. If **Unit** exists, the condition is met.
 
 </aside>
 
@@ -48,7 +48,7 @@ $$
 $$
 
 <aside>
-<img src="https://www.notion.so/icons/mathematics_gray.svg" alt="https://www.notion.so/icons/mathematics_gray.svg" width="40px" />  Set which meets 1.1, 1.2 is **Monoid**.
+Set which meets 1.1, 1.2 is **Monoid**.
 
 - Ex.
 </aside>
@@ -58,7 +58,7 @@ $$
 ---
 
 <aside>
-<img src="https://www.notion.so/icons/gavel_gray.svg" alt="https://www.notion.so/icons/gavel_gray.svg" width="40px" /> Def: **Inverse** is the $a^{-1}$.
+Def: **Inverse** is the $a^{-1}$.
 
 </aside>
 
@@ -67,7 +67,7 @@ $$
 $$
 
 <aside>
-<img src="https://www.notion.so/icons/mathematics_gray.svg" alt="https://www.notion.so/icons/mathematics_gray.svg" width="40px" />  Set which meets 1.1, 1.2, 1.3 is **Group**.
+Set which meets 1.1, 1.2, 1.3 is **Group**.
 
 - Ex.
     
@@ -83,7 +83,7 @@ a,b\in{}G\Longrightarrow{}ab=ba
 $$
 
 <aside>
-<img src="https://www.notion.so/icons/mathematics_gray.svg" alt="https://www.notion.so/icons/mathematics_gray.svg" width="40px" />  Set which meets 1.1, 1.2, 1.3, 1.4  is **Commutative group**.
+Set which meets 1.1, 1.2, 1.3, 1.4  is **Commutative group**.
 
 </aside>
 

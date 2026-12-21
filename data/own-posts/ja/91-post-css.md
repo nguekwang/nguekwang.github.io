@@ -111,10 +111,6 @@ CSS を効率よく書くための機能
       color: #333;
     }`
     
-    `![](https://static.zenn.studio/images/copy-icon.svg)`
-    
-    `![](https://static.zenn.studio/images/wrap-icon.svg)`
-    
     CSS
     
     `/** input */
@@ -124,10 +120,6 @@ CSS を効率よく書くための機能
     .block {
       color: var(--text-color);
     }`
-    
-    `![](https://static.zenn.studio/images/copy-icon.svg)`
-    
-    `![](https://static.zenn.studio/images/wrap-icon.svg)`
     
     **!**
     ネイティブ CSS で対応済み
@@ -151,10 +143,6 @@ CSS を効率よく書くための機能
       color: var(--text-color);
     }`
     
-    `![](https://static.zenn.studio/images/copy-icon.svg)`
-    
-    `![](https://static.zenn.studio/images/wrap-icon.svg)`
-    
 - **演算**
     
     SCSS
@@ -170,10 +158,6 @@ CSS を効率よく書くための機能
       font-szie: 32px;
     }`
     
-    `![](https://static.zenn.studio/images/copy-icon.svg)`
-    
-    `![](https://static.zenn.studio/images/wrap-icon.svg)`
-    
     CSS
     
     `/** input */
@@ -183,10 +167,6 @@ CSS を効率よく書くための機能
     .block {
       font-szie: calc(var(--text-size) * 2);
     }`
-    
-    `![](https://static.zenn.studio/images/copy-icon.svg)`
-    
-    `![](https://static.zenn.studio/images/wrap-icon.svg)`
     
     **!**
     ネイティブ CSS で対応済み
@@ -209,29 +189,17 @@ CSS を効率よく書くための機能
       font-szie: 32px;
     }`
     
-    `![](https://static.zenn.studio/images/copy-icon.svg)`
-    
-    `![](https://static.zenn.studio/images/wrap-icon.svg)`
-    
 - **ファイルの分割管理**
     
     SCSS
     
     `@use "variables";`
     
-    `![](https://static.zenn.studio/images/copy-icon.svg)`
-    
-    `![](https://static.zenn.studio/images/wrap-icon.svg)`
-    
     PostCSS(postcss-import)
     
     `@import "variables.css";
     /** or */
     @import "variables.pcss";`
-    
-    `![](https://static.zenn.studio/images/copy-icon.svg)`
-    
-    `![](https://static.zenn.studio/images/wrap-icon.svg)`
     
 
 ---

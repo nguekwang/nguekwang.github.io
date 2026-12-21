@@ -55,7 +55,7 @@ title: Inferential statistics
 ## Estimation
 
 <aside>
-<img src="https://www.notion.so/icons/light-bulb_lightgray.svg" alt="https://www.notion.so/icons/light-bulb_lightgray.svg" width="40px" /> Population parameter $\theta$
+Population parameter $\theta$
 
 - population mean $\mu$
 - population variance $\sigma^{2}$

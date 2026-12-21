@@ -579,7 +579,7 @@ Anthropologyの対象は地球にしかない。ということで、このペ�
                 - 表情、身振り手振りなどによる感情表現は節度を守ること。
                 
                 <aside>
-                <img src="https://www.notion.so/icons/light-bulb_lightgray.svg" alt="https://www.notion.so/icons/light-bulb_lightgray.svg" width="40px" /> 拘束の多いこの時代に書かれた作品に後世に残る作品は少ない。
+                拘束の多いこの時代に書かれた作品に後世に残る作品は少ない。
                 
                 </aside>
                 
