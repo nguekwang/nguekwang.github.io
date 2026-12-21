@@ -1091,16 +1091,22 @@ OKイベリア半島の歴史 ローマ化以前 ローマ時代 ゲルマン時
 
 **ShareRewrite**
 
-`![Screenshot 2024-08-04 at 12.02.39.png](../images/screenshot-2024-08-04-at-12-02-39.png)`
+![Africa satellite orthographic](../../../blog-images/nations-africa-iran-japan-russia/africa-satellite-orthographic.jpg)
+
+*Africa satellite orthographic.jpg · NASA · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File%3AAfrica_satellite_orthographic.jpg)*
 
 `![Untitled](../images/africa2.png)`
 
-`![Untitled](../images/africa.png)`
+![Africa (orthographic projection)](../../../blog-images/nations-africa-iran-japan-russia/africa-orthographic-projection.png)
+
+*Africa (orthographic projection).svg · Martin23230 · CC BY-SA 3.0 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File%3AAfrica_%28orthographic_projection%29.svg)*
 
 - Northern Africa
     - Arabic-spoken
         
-        `![Untitled](../images/untitled-2.png)`
+        ![Arab League map (equirectangular projection)](../../../blog-images/nations-africa-iran-japan-russia/arab-league-map-equirectangular-projection.png)
+
+        *Arab League map (equirectangular projection).svg · Master Uegly · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File%3AArab_League_map_%28equirectangular_projection%29.svg)*
         
         
         
@@ -1144,7 +1150,9 @@ OKイベリア半島の歴史 ローマ化以前 ローマ時代 ゲルマン時
         
         
         
-        `![Untitled](../images/untitled-2.png)`
+        ![Arab League map (equirectangular projection)](../../../blog-images/nations-africa-iran-japan-russia/arab-league-map-equirectangular-projection.png)
+
+        *Arab League map (equirectangular projection).svg · Master Uegly · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File%3AArab_League_map_%28equirectangular_projection%29.svg)*
         
 
 

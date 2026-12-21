@@ -460,7 +460,9 @@ title: overview-liberal-arts-modern-literature
             
             **ブエロ・バリェホの抵抗**
             
-            `![Untitled](../images/exp-liberal-arts-untitled-59.png)`
+            ![Antonio-Buero-Vallejo](../../../blog-images/overview-liberal-arts-modern-literature/antonio-buero-vallejo.jpg)
+
+            *Antonio-Buero-Vallejo.jpg · AnonymousUnknown author · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File%3AAntonio-Buero-Vallejo.jpg)*
             
             **ベラスケスの抵抗**
             
@@ -620,9 +622,13 @@ title: overview-liberal-arts-modern-literature
         - Las fotos
             
             
-            `![Untitled](../images/exp-liberal-arts-untitled-69.png)`
+            ![Antonio-Buero-Vallejo](../../../blog-images/overview-liberal-arts-modern-literature/antonio-buero-vallejo.jpg)
+
+            *Antonio-Buero-Vallejo.jpg · AnonymousUnknown author · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File%3AAntonio-Buero-Vallejo.jpg)*
             
-            `![Untitled](../images/exp-liberal-arts-untitled-70.png)`
+            ![Antonio-Buero-Vallejo](../../../blog-images/overview-liberal-arts-modern-literature/antonio-buero-vallejo.jpg)
+
+            *Antonio-Buero-Vallejo.jpg · AnonymousUnknown author · Public domain · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File%3AAntonio-Buero-Vallejo.jpg)*
             
             `![Untitled](../images/exp-liberal-arts-untitled-71.png)`
             
