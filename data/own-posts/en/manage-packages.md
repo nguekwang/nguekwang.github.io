@@ -1,5 +1,6 @@
 ---
 title: Manage packages
+genre: dev-tools
 ---
 
 [npm Docs](https://docs.npmjs.com/)

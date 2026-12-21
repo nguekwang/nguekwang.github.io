@@ -1,5 +1,6 @@
 ---
 title: HTML
+genre: web
 ---
 
 ### コードの全体像

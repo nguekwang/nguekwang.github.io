@@ -1,5 +1,6 @@
 ---
 title: 数値表現・論理設計・オートマトン (画像の書き起こし)
+genre: computers
 ---
 
 ## IEEE 754 単精度のビット構成 (`math-image.md`)

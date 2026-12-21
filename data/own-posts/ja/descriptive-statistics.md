@@ -1,5 +1,6 @@
 ---
 title: Descriptive statistics
+genre: math
 ---
 
 - 統計検定2級

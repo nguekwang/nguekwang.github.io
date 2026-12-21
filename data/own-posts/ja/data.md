@@ -1,5 +1,6 @@
 ---
 title: data -py
+genre: programming
 ---
 
 ### combine str

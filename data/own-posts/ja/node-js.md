@@ -1,5 +1,6 @@
 ---
 title: CLAUDE
+genre: programming
 ---
 
 JavaScriptをローカルで実行するためのソフトウェア。これによってブラウザだけでなくスマホアプリやデスクトップアプリでもJavaScriptを実行できるようになった。

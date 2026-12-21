@@ -1,5 +1,6 @@
 ---
 title: SQL Data Types — Complete Reference
+genre: data
 ---
 
 A comprehensive reference of SQL data types, organized by category. Covers both SQL standard types and major vendor-specific extensions.

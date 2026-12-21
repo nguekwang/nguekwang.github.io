@@ -1,5 +1,6 @@
 ---
 title: Notation of SQL
+genre: data
 ---
 
 ## Overview

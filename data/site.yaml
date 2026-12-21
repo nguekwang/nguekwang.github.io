@@ -33,6 +33,10 @@ languages: [en, ja, es, fr, ru, zh-Hans, zh-Hant, ar, ko, vi, de, pt, it, nl, tr
 digits:
   fa: "۰۱۲۳۴۵۶۷۸۹"
 
+# Blog genres, in the order the blog page lists them. Each id needs a label under `blog_genres:`
+# in every data/i18n/<code>.yaml, and every post names one of them as `genre` in its front matter.
+blog_genres: [languages, web, programming, dev-tools, linux, computers, data, ai, math, history, society, culture]
+
 # Keywords, shown in groups (display order). Each group id needs a label under
 # `keyword_groups:` and each keyword id a translation under `keywords:` in every
 # data/i18n/<code>.yaml.

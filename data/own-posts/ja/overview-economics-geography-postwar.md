@@ -1,5 +1,6 @@
 ---
 title: overview-economics-geography-postwar
+genre: society
 ---
 
 > `overview.md` の分割: ミクロ・マクロ経済、会計、タイポグラフィ、地理学、満州事変と戦後の中国・日本。索引は [overview.md](../anth-overview/)。

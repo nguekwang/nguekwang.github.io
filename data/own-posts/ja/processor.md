@@ -1,5 +1,6 @@
 ---
 title: Processor
+genre: computers
 ---
 
 ## pc

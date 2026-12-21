@@ -1,5 +1,6 @@
 ---
 title: Assembly languages
+genre: computers
 ---
 
 ## 6502 Assembly Language

@@ -1,5 +1,6 @@
 ---
 title: '[Appendix] Base'
+genre: computers
 ---
 
 | Cardinal

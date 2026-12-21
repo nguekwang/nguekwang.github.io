@@ -1,5 +1,6 @@
 ---
 title: 'systemctl: machine, job, environment and manager state commands'
+genre: linux
 ---
 
 [systemctl-unit-file-commands.md](../systemctl-unit-file-commands/) の続き。

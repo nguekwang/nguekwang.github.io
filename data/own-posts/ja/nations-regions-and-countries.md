@@ -1,5 +1,6 @@
 ---
 title: nations-regions-and-countries
+genre: history
 ---
 
 > `nations.md` の分割: 地域別の索引、各国 (I-Z)、中央アジア、トルコ系民族、スウェーデン、中国アプリ、イタリア経済、国歌。索引は [nations.md](../nations/)。

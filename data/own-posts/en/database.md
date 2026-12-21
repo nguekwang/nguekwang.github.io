@@ -1,5 +1,6 @@
 ---
 title: database
+genre: data
 ---
 
 https://www.freecodecamp.org/japanese/news/connect-python-with-sql/

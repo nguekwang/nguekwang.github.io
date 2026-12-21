@@ -1,5 +1,6 @@
 ---
 title: Authoring Claude Code Skills
+genre: ai
 ---
 
 The spec for writing a skill, and the design for a self-evolving skill-generation

@@ -1,5 +1,6 @@
 ---
 title: 物理と化学 (画像の書き起こし)
+genre: math
 ---
 
 ## 図29 音源が移動する場合 (物理の教科書) (`doppler-effect-image.md`)

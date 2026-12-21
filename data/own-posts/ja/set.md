@@ -1,5 +1,6 @@
 ---
 title: Set
+genre: math
 ---
 
 ## Axiomatic set theory

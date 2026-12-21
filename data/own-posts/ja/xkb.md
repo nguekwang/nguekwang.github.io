@@ -1,5 +1,6 @@
 ---
 title: key bindings and key remapping
+genre: linux
 ---
 
 Can be managed in several ways, depending on your desktop environment, window manager, or if you're working in a barebones setup. Here's a general guide to help you get started:

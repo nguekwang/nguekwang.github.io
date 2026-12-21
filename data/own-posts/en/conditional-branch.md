@@ -1,5 +1,6 @@
 ---
 title: Conditional branch
+genre: programming
 ---
 
 # 1 Define processing only for true condition

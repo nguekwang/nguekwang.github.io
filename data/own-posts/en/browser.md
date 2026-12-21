@@ -1,5 +1,6 @@
 ---
 title: Browser
+genre: web
 ---
 
 The browser is the runtime that turns web documents and web programs into an interactive page. It fetches resources over the network, parses markup and styles, runs scripts, and paints the result to the screen. This directory collects the knowledge of that platform, split by subsystem.

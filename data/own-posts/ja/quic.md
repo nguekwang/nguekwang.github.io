@@ -1,5 +1,6 @@
 ---
 title: QUIC(+UDP)
+genre: computers
 ---
 
 **q**uick **U**DP **i**nternet **c**onnections

@@ -1,5 +1,6 @@
 ---
 title: Semantic Versioning
+genre: dev-tools
 ---
 
 バージョン番号 `X.Y.Z` の意味と記法についてのメモ。

@@ -1,5 +1,6 @@
 ---
 title: Digital Mathematics
+genre: math
 ---
 
 - 面白さを感じるための導入（分類できるようになったらしといて）

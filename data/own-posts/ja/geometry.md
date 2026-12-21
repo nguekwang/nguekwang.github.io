@@ -1,5 +1,6 @@
 ---
 title: Geometry
+genre: math
 ---
 
 幾何学の対象は空間である。

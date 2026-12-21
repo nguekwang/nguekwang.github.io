@@ -1,5 +1,6 @@
 ---
 title: ファイルの中から
+genre: linux
 ---
 
 ## 拡張正規表現`egrep`

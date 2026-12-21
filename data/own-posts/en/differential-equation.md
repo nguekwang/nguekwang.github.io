@@ -1,5 +1,6 @@
 ---
 title: Differential Equations
+genre: math
 ---
 
 Differential equations are often taught by mixing together **types of equations**, **solution methods**, **theoretical foundations**, and **applications**, making it difficult to see the overall structure of the subject.

@@ -1,5 +1,6 @@
 ---
 title: data-design
+genre: data
 ---
 
 ## Overview of Data basis

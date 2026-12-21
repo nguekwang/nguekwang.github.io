@@ -1,5 +1,6 @@
 ---
 title: ペルー / ボリビア / チリ 周辺の地図 (スクリーンショット)
+genre: history
 ---
 
 > Source: `notes/images/latin-america-screenshot-2024-07-26-at-11-52-01.png`

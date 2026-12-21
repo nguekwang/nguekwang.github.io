@@ -1,5 +1,6 @@
 ---
 title: '数学: 関数・微分積分・集合・群・置換 (画像の書き起こし)'
+genre: math
 ---
 
 ## 大学数学のカリキュラム地図 (`applied-mathematics-untitled.md`)

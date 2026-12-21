@@ -1,5 +1,6 @@
 ---
 title: Cookie
+genre: web
 ---
 
 This page documents the history of stateful HTTP and the evolution of Cookies — from their original invention as a session management mechanism to their current role at the center of web privacy regulation.

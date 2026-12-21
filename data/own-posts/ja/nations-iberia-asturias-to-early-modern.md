@@ -1,5 +1,6 @@
 ---
 title: nations-iberia-asturias-to-early-modern
+genre: history
 ---
 
 > `nations.md` の分割: イベリア半島、アストゥリアス王国の分割 (910) 以降のスペイン史。索引は [nations.md](../nations/)。

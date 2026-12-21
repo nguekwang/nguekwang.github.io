@@ -1,5 +1,6 @@
 ---
 title: disarmament
+genre: society
 ---
 
 `![image-1695795973672.jpg8255445048528388919.jpg](../images/image-1695795973672-jpg8255445048528388919.jpg)`

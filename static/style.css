@@ -403,6 +403,18 @@ dl.kw-groups ul {
 .names li {
   margin-bottom: 18px;
 }
+/* Blog page (templates/blog.html.j2): links to each genre at the top, then one small heading
+   per genre over its posts. */
+.toc {
+  margin-top: 20px;
+}
+.toc li {
+  margin-bottom: 6px;
+}
+.genre-h {
+  font-size: var(--font-size-subheading);
+  margin: 40px 0 0;
+}
 
 /* Optical centring for every pill (buttons, language menu, keywords). Where text-box is
    supported, trim the line box to cap height and baseline and use equal top and bottom

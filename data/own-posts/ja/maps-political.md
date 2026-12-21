@@ -1,5 +1,6 @@
 ---
 title: 政治地図 (画像の書き起こし)
+genre: history
 ---
 
 ## アフリカの政治地図 (africaguide.com) (`africa.md`)

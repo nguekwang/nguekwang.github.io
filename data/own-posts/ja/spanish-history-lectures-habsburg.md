@@ -1,5 +1,6 @@
 ---
 title: 'スペイン史講義: ハプスブルク朝から王位継承戦争まで (画像の書き起こし)'
+genre: history
 ---
 
 ## `iberian-history.md`

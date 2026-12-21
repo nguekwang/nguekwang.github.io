@@ -1,5 +1,6 @@
 ---
 title: Expressions and operators
+genre: programming
 ---
 
 This chapter documents all the JavaScript language operators, expressions and keywords.
