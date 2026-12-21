@@ -1,5 +1,6 @@
 ---
 title: Variable Declaration
+genre: programming
 ---
 
 ### JS

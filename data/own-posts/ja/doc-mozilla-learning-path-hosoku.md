@@ -1,5 +1,6 @@
 ---
 title: doc-mozilla-learning-path の補足
+genre: programming
 ---
 
 [doc-mozilla-learning-path](../doc-mozilla-learning-path/) の書きかけの部分を補う記事である。元の記事は書いたときのまま残している。元の記事の「関数自体を変数として定義することができる」は【未完了】のままで、関数ファクトリの説明が空になっている。

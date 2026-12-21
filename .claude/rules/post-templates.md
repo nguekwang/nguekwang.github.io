@@ -6,7 +6,7 @@ paths:
 
 # Post templates
 
-How a new blog post is built. The file format (front matter holding only `title`, CommonMark body, where the file goes) is in `data.md`. Write every new post in English first, like every other English post.
+How a new blog post is built. The file format (front matter holding only `title` and `genre`, CommonMark body, where the file goes) is in `data.md`. Write every new post in English first, like every other English post.
 
 A post is one of two kinds:
 
@@ -30,6 +30,7 @@ One introductory post has several general posts.
 ```markdown
 ---
 title: <A title that says what the post is about>
+genre: <one of blog_genres in data/site.yaml>
 ---
 
 <Opening: one or two sentences that catch the reader's interest.>
@@ -65,6 +66,7 @@ title: <A title that says what the post is about>
 ```markdown
 ---
 title: <A title that says what the post is about>
+genre: <one of blog_genres in data/site.yaml>
 ---
 
 This post covers <which part> of [<Title of the introductory post>](../<slug>/) in detail.

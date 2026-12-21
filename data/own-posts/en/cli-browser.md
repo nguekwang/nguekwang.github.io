@@ -1,5 +1,6 @@
 ---
 title: Keyboard-Driven Browsers
+genre: linux
 ---
 
 ## qutebrowser Availability

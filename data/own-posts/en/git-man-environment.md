@@ -1,5 +1,6 @@
 ---
 title: 'git(1) man page: environment variables and later sections'
+genre: dev-tools
 ---
 
 [git-man.md](../git-man/) の続き。

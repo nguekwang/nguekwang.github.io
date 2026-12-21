@@ -1,5 +1,6 @@
 ---
 title: CLAUDE
+genre: web
 ---
 
 ```html

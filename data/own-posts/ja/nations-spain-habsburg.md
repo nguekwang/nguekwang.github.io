@@ -1,5 +1,6 @@
 ---
 title: nations-spain-habsburg
+genre: history
 ---
 
 > `nations.md` の分割: スペイン: 概論4、ハプスブルク朝 (1516-1700)。索引は [nations.md](../nations/)。

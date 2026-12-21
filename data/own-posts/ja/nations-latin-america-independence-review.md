@@ -1,5 +1,6 @@
 ---
 title: nations-latin-america-independence-review
+genre: history
 ---
 
 > `nations.md` の分割: ラテンアメリカ: 独立運動、復習用 1-2。索引は [nations.md](../nations/)。

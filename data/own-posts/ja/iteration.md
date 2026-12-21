@@ -1,5 +1,6 @@
 ---
 title: Iteration
+genre: programming
 ---
 
 If iteration did not exist in programming, the approach to writing code would be significantly different, and several implications would arise. Here are some key aspects of how programming might be affected:

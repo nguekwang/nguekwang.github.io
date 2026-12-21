@@ -1,5 +1,6 @@
 ---
 title: git(1) man page
+genre: dev-tools
 ---
 
 ----

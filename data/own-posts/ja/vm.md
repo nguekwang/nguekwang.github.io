@@ -1,5 +1,6 @@
 ---
 title: vm
+genre: computers
 ---
 
 ## docker

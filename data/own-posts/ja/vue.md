@@ -1,5 +1,6 @@
 ---
 title: vue
+genre: programming
 ---
 
 ### 1

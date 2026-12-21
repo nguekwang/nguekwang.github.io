@@ -1,5 +1,6 @@
 ---
 title: Bitcoin (BTC)
+genre: society
 ---
 
 The original and most well-known blockchain, primarily used for peer-to-peer transactions and store of value.

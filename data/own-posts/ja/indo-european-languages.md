@@ -1,5 +1,6 @@
 ---
 title: Indo-European languages
+genre: languages
 ---
 
 ## Indo-European

@@ -1,5 +1,6 @@
 ---
 title: CSSの`display`プロパティの完全ガイド
+genre: web
 ---
 
 `display`プロパティは**2つの側面**を決定します：

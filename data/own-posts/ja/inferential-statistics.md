@@ -1,5 +1,6 @@
 ---
 title: Inferential statistics
+genre: math
 ---
 
 **`推定`**：標本（を確率変数として統計量の従う確率分布を用いて）から母数 $\theta$ を求めようとする

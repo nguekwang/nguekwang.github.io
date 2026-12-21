@@ -1,5 +1,6 @@
 ---
 title: Syntax
+genre: web
 ---
 
 ## 書き方は3通りある

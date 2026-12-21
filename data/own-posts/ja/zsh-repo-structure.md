@@ -1,5 +1,6 @@
 ---
 title: zshリポジトリのトップレベル構造
+genre: linux
 ---
 
 対象: https://github.com/zsh-users/zsh

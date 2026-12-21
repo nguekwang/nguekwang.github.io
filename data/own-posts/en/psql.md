@@ -1,5 +1,6 @@
 ---
 title: psql — Meta-Commands
+genre: data
 ---
 
 psql meta-commands (backslash commands) are interpreted by the psql client, not sent to the PostgreSQL server. They manage the session, database catalog, query buffer, output settings, and large objects.

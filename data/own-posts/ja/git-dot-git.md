@@ -1,5 +1,6 @@
 ---
 title: '`.git` directory'
+genre: dev-tools
 ---
 
 COMMIT_EDITMSG

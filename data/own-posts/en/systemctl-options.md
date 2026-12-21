@@ -1,5 +1,6 @@
 ---
 title: 'systemctl: options'
+genre: linux
 ---
 
 ## オプション

@@ -1,5 +1,6 @@
 ---
 title: WezTerm
+genre: linux
 ---
 
 WezTerm is a GPU-accelerated, cross-platform terminal emulator and multiplexer written in Rust, configured entirely in Lua. Unlike static-config terminals (Alacritty, foot), WezTerm exposes a full Lua API with event hooks, runtime object manipulation, and a plugin system — making it closer to a programmable terminal platform than a simple emulator. Unlike static config formats (YAML/TOML), Lua enables fully programmatic, dynamic configuration portable across machines.

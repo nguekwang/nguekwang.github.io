@@ -1,5 +1,6 @@
 ---
 title: Probability
+genre: math
 ---
 
 # Combinatorics

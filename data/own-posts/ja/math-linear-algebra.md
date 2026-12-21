@@ -1,5 +1,6 @@
 ---
 title: Linear algebra
+genre: math
 ---
 
 ## ベクトル

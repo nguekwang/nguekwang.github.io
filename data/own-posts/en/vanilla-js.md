@@ -1,5 +1,6 @@
 ---
 title: Vanilla.js
+genre: programming
 ---
 
 Vanilla.js means building the frontend with plain HTML, CSS, and JavaScript, and no framework. A framework adds no capability over the raw browser platform: everything it renders or schedules compiles down to the same DOM API and Web API that plain JavaScript calls directly. It adds ergonomics, which is a higher, faster-moving layer. Building against the platform keeps the code from rotting when a framework's major version breaks. This knowledge base builds its own site this way.

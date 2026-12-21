@@ -1,5 +1,6 @@
 ---
 title: Languages of the Americas
+genre: languages
 ---
 
 ## mexican-languages/main

@@ -1,5 +1,6 @@
 ---
 title: ETC directory
+genre: linux
 ---
 
 1. System Identity & Locale

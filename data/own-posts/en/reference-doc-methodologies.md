@@ -1,5 +1,6 @@
 ---
 title: Reference Doc Methodologies
+genre: dev-tools
 ---
 
 Reusable methodologies for producing systematic technical reference documentation, developed while organizing this notes vault.

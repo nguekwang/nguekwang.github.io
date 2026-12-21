@@ -1,5 +1,6 @@
 ---
 title: ECMAScriptのAPIについて
+genre: programming
 ---
 
 ## 3種類ある

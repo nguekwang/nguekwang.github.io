@@ -1,5 +1,6 @@
 ---
 title: JavaScriptの詳細な全体像
+genre: programming
 ---
 
 ```yaml

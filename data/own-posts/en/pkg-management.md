@@ -1,5 +1,6 @@
 ---
 title: pkg-management
+genre: dev-tools
 ---
 
 In Node.js dev, we use a lot of Packages. A package is program developed by third-party. The package is a minimal unit of those programs. We can manage those packages using npm.

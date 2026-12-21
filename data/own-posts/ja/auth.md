@@ -1,5 +1,6 @@
 ---
 title: openid
+genre: web
 ---
 
 [https://auth0.com/resources/ebooks/oauth-openid-connect-professional-guide]

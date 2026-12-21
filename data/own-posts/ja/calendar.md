@@ -1,5 +1,6 @@
 ---
 title: calendar
+genre: culture
 ---
 
 ## Solar Calendar

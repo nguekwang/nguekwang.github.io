@@ -1,5 +1,6 @@
 ---
 title: 'systemctl: exit status, environment, see also'
+genre: linux
 ---
 
 [systemctl-options.md](../systemctl-options/) の続き。

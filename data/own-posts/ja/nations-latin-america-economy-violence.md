@@ -1,5 +1,6 @@
 ---
 title: nations-latin-america-economy-violence
+genre: history
 ---
 
 > `nations.md` の分割: ラテンアメリカ: 経済、経済成長の歪み、復習用 8-9、内戦・移民・暴力。索引は [nations.md](../nations/)。

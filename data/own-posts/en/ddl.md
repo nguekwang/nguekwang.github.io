@@ -1,5 +1,6 @@
 ---
 title: SQL - DDL
+genre: data
 ---
 
 ## Create

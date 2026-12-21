@@ -1,5 +1,6 @@
 ---
 title: 数式の LaTeX 記法 (画像の書き起こし)
+genre: math
 ---
 
 ## 論理記号の LaTeX コマンド表 (`logical-signs-tex-c3515c58-b8c4-4a75-b771-a487bf92da29.md`)

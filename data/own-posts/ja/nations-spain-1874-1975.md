@@ -1,5 +1,6 @@
 ---
 title: nations-spain-1874-1975
+genre: history
 ---
 
 > `nations.md` の分割: スペイン: 第一次王政復古、第二共和政、内戦、フランコ独裁 (1874-)。索引は [nations.md](../nations/)。

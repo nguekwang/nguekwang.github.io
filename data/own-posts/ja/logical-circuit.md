@@ -1,5 +1,6 @@
 ---
 title: Logical Circuit
+genre: computers
 ---
 
 ## lc

@@ -1,5 +1,6 @@
 ---
 title: nations-africa-iran-japan-russia
+genre: history
 ---
 
 > `nations.md` の分割: アフリカ諸国の国旗、神聖ローマ帝国、イラン、日本の戦後、ソ連の各時代、アフリカ・アメリカ諸国 (A-H)、ドイツ、ハンガリー。索引は [nations.md](../nations/)。

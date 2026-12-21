@@ -1,5 +1,6 @@
 ---
 title: '統計: 記述統計・推測統計・確率 (画像の書き起こし)'
+genre: math
 ---
 
 ## `descriptive-statistics.md`

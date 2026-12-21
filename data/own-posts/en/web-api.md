@@ -1,5 +1,6 @@
 ---
 title: Web API
+genre: web
 ---
 
 A Web API is an interface the browser exposes to JavaScript so a script can reach the page, the network, the device, and browser storage. The language core in `../ecmascript/` cannot touch any of these on its own. Web APIs are the bridge between the language and the platform, which is why they live in their own category rather than inside the language.

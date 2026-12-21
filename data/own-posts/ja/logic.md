@@ -1,5 +1,6 @@
 ---
 title: Logic
+genre: math
 ---
 
 <details>

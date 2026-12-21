@@ -1,5 +1,6 @@
 ---
 title: nations-spain-19c-italy-israel
+genre: history
 ---
 
 > `nations.md` の分割: スペイン 19 世紀、ブルボン朝の復古、インド、イラン、イスラエル、イタリア。索引は [nations.md](../nations/)。

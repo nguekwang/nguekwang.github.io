@@ -1,5 +1,6 @@
 ---
 title: setup
+genre: linux
 ---
 
 パソコンにLinuxを入れて人生を変えよう

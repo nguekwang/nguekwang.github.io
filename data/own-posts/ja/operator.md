@@ -1,5 +1,6 @@
 ---
 title: Operator
+genre: programming
 ---
 
 An operator takes one or more operands, performs an operation, and returns a single value. This page covers how operators are ordered and grouped; the per-operator reference lives in `list/`.

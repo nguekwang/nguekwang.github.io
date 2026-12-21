@@ -1,5 +1,6 @@
 ---
 title: 3-step database design processs
+genre: data
 ---
 
 ```yaml

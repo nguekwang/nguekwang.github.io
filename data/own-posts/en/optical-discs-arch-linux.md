@@ -1,5 +1,6 @@
 ---
 title: optical-discs-arch-linux
+genre: linux
 ---
 
 Reading DVDs (and possibly CDs or Blu-rays) on **Arch Linux** requires a few packages and configurations depending on what you want to do: **play video, copy data, or rip content**. Here's a comprehensive guide.

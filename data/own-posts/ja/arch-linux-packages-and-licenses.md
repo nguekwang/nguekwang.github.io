@@ -1,5 +1,6 @@
 ---
 title: 'Arch Linux: packages and licenses'
+genre: linux
 ---
 
 ## arch-linux

@@ -1,5 +1,6 @@
 ---
 title: '[EXP]Statistics and Math'
+genre: math
 ---
 
 フェルミ推定・ケース問題・統計学の美しい有機的繋がりコンサル就活は知的で面白い

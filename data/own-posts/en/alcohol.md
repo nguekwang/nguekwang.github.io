@@ -1,5 +1,6 @@
 ---
 title: Alcoholic Drinks
+genre: culture
 ---
 
 Every alcoholic drink is ethanol in water carrying flavor. Ethanol enters only

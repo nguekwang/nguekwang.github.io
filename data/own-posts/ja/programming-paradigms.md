@@ -1,5 +1,6 @@
 ---
 title: 命令的（Imperative）スタイルと宣言的（Declarative）スタイル
+genre: programming
 ---
 
 JavaScriptで宣言的（declarative）と命令的（imperative）なスタイルのコードを書く方法を示す。

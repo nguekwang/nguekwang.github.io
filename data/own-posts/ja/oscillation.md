@@ -1,5 +1,6 @@
 ---
 title: Inertial force & Centrifugal force
+genre: math
 ---
 
 - Inertial frame of reference
