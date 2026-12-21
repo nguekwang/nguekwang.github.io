@@ -637,7 +637,13 @@ Episode　トルコの建国は５５２年
 
 # Ukraine
 
-`![699522C2-C3EA-4D06-BF3B-5C537819BCE1.jpeg](../images/699522-c2-c3-ea-4-d06-bf3-b-5-c537819-bce1.jpeg)`
+| 年月 | 出来事 |
+| --- | --- |
+| 1991年 | ソ連崩壊・ウクライナ独立、親ロシア派政権誕生 |
+| 2013年11月〜 | 民主化求める反政府デモ（約100人死亡） |
+| 2014年2月 | 親ロシア派政権がたおれる |
+| 2014年3月 | ロシアがクリミアに侵攻、クリミア半島併合 |
+| 2019年2月 | 憲法を改正、将来的なNATO加盟を目指す方針を明記 |
 
 ---
 
@@ -760,7 +766,13 @@ OKイベリア半島の歴史 ローマ化以前 ローマ時代 ゲルマン時
 
 **Consumer price index**
 
-`![Untitled](../images/economic-situation-of-italia-untitled.png)`
+```text
+CPI_t = C_t / C_0 * 100
+
+CPI_t = consumer price index in current period
+C_t   = cost of market basket in current period
+C_0   = cost of market basket in base period
+```
 
 ・実質GDPは周辺欧州諸国と比べ低い
 

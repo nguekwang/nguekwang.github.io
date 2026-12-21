@@ -154,7 +154,29 @@ $a\leq X \leq b$ |
         3. $P(a\leq X \leq b)=F(b)-F(a)$
         4. CDF(Cumulative Density Function)を微分したらPDF(Probability Density Function)が出る。
 
-`![Screenshot 2024-08-06 at 7.50.19.png](../images/probability-screenshot-2024-08-06-at-7-50-19.png)`
+```text
+離散型確率分布（1変数）
+├── ベルヌーイ分布
+├── 二項分布
+├── ポアソン分布
+├── 幾何分布
+└── 負の二項分布
+
+連続型確率分布（1変数）
+├── 正規分布
+├── 指数分布
+├── ガンマ分布
+├── χ^2 分布
+├── t 分布
+├── F 分布
+└── コーシー分布
+
+離散型確率分布（2変数）
+└── 多項分布
+
+連続型確率分布（2変数）
+└── 2次元正規分布
+```
 
 |  | Discrete | Continuous |
 | --- | --- | --- |
@@ -220,7 +242,9 @@ $$
 P(n, p)
 $$
 
-`![1000004793.png](../images/binomial-distribution-1000004793.png)`
+```text
+P(X = k) = nCk p^k (1 - p)^(n - k)    (k = 0, 1, 2, ..., n)
+```
 
 ---
 

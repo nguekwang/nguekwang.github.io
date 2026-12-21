@@ -93,7 +93,33 @@ title: overview-liberal-arts-modern-literature
                     
                     **重い傷を負わされた心臓よ。**
                     
-                    `![Untitled](../images/exp-liberal-arts-untitled-11.png)`
+                    LA GUITARRA
+
+                    Empieza el canto  
+                    de la guitarra.  
+                    Se rompen las copas  
+                    de la madrugada.  
+                    Empieza el llanto  
+                    de la guitarra.  
+                    Es inútil callarla,  
+                    es imposible callarla.  
+                    Llora monótona  
+                    como llora el agua,  
+                    como llora el viento  
+                    sobre la nevada.  
+                    Es imposible callarla.  
+                    Llora por cosas lejanas.  
+                    Arena del sur caliente  
+                    que pide camelias blancas.  
+                    Llora flecha sin blanco,  
+                    la tarde sin mañana,  
+                    y el primer pájaro muerto  
+                    sobre la rama.  
+                    ¡Oh, guitarra!  
+                    corazón malherido  
+                    por cinco espadas.
+
+                    Federico García Lorca
                     
                 - Las fotos
                     

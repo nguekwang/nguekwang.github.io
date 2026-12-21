@@ -34,7 +34,14 @@ The sample mean and sample variance are considered estimators of the expected va
     group, ring, field
     
 
-`![Screenshot 2024-07-28 at 14.55.22.png](../images/exp-statistics-and-math-screenshot-2024-07-28-at-14-55-22.png)`
+尺度がもつ情報量のイメージ
+
+| 尺度 | 情報 |
+| --- | --- |
+| 名義尺度 | 区別 |
+| 順序尺度 | 区別 + 順序 |
+| 間隔尺度 | 区別 + 順序 + 加減法 |
+| 比例尺度 | 区別 + 順序 + 加減法 + 四則演算 |
 
 ```mermaid
 flowchart TD

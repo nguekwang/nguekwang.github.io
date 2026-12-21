@@ -113,7 +113,14 @@ mkdir bash; mkdir c; New-Item -ItemType file -Path bash/hello_world.bat; New-Ite
 ### 2 インタプリタ言語で"Hello World!"
 まず、**翻訳**と**実行**を同時にやってくれるインタプリタ言語で"Hello World!"を表示させよう。
 * ①`bash`フォルダの中の、`hello_world.sh`（Windowsの人は`hello_world.bat`）を開く。
-`![image.png](https://qiita-image-store.s3.ap-northeast-1.amazonaws.com/0/3629535/8090f51b-1fed-1a8a-22fe-fef3778e2690.png)`
+
+  ```text
+  ├── bash
+  │   └── hello_world.bat
+  └── c
+      └── hello_world.c
+  ```
+
 * (2)Hello World!を表示させるコードをコピペ
 
 (以下)**Mac, Linux**用コード
@@ -128,7 +135,14 @@ echo Hello World!
 
 ### 3 コンパイル言語で"Hello World!"
 * `bash`フォルダの中の、`hello_world.c`を開く。
-`![image.png](https://qiita-image-store.s3.ap-northeast-1.amazonaws.com/0/3629535/8090f51b-1fed-1a8a-22fe-fef3778e2690.png)`
+
+  ```text
+  ├── bash
+  │   └── hello_world.bat
+  └── c
+      └── hello_world.c
+  ```
+
 * Hello World!を表示させるコードをコピペ
 ```
 #include <stdio.h>
