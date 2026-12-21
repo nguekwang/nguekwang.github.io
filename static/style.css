@@ -535,6 +535,11 @@ dl.langs li {
   border-radius: var(--code-radius);
   line-height: 1.5;
 }
+/* An image wider than the column (e.g. a demo GIF) shrinks to fit instead of widening the page. */
+.post img {
+  max-width: 100%;
+  height: auto;
+}
 .post pre code {
   background: none;
   border-radius: 0;
