@@ -28,7 +28,20 @@ column-rule-width
 column-rule-color
 column-rule
 
-`![](https://storage.googleapis.com/zenn-user-upload/e70dfed885b4-20240520.jpeg)`
+```text
+cheap copies of letter punches in the vast quantities.          <-- Orphan
+
+Computer technology revolutionized typography in the 20th
+century. Personal computers in the 1980s like the Macintosh
+allowed type designers to create types digitally
+using commercial graphic design software.
+
+Digital technology also enabled designers to create more ex-
+perimental typefaces, alongside the practical fonts of what is
+known as traditional typography.
+
+The cost for developing typefaces was drastically lowered,      <-- Widow
+```
 widows
 orphans
 

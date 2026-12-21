@@ -64,7 +64,56 @@ SvelteKitは、ReactにおけるNext.jsであり、Vue.jsにおけるNuxtであ�
 ## What is Svelte?
 ## What is SvelteKit?
 # Step initialization
-`![](https://storage.googleapis.com/zenn-user-upload/d4edff9857e6-20240508.png)`
+```text
+create-svelte version 6.1.2
+
+┌  Welcome to SvelteKit!
+│
+◇  Where should we create your project?
+│    (hit Enter to use current directory)
+│
+◇  Directory not empty. Continue?
+│  Yes
+│
+◇  Which Svelte app template?
+│  SvelteKit demo app
+│
+◇  Add type checking with TypeScript?
+│  Yes, using TypeScript syntax
+│
+◇  Select additional options (use arrow keys/space bar)
+│  Add ESLint for code linting, Add Prettier for code formatting, Add Playwright for browser testing, Add Vitest for unit testing, Try the Svelte 5 preview (unstable!)
+│
+└  Your project is ready!
+
+✔ Typescript
+  Inside Svelte components, use <script lang="ts">
+
+✔ ESLint
+  https://github.com/sveltejs/eslint-plugin-svelte
+
+✔ Prettier
+  https://prettier.io/docs/en/options.html
+  https://github.com/sveltejs/prettier-plugin-svelte#options
+
+✔ Playwright
+  https://playwright.dev
+
+✔ Vitest
+  https://vitest.dev
+
+Install community-maintained integrations:
+  https://github.com/svelte-add/svelte-add
+
+Next steps:
+  1: bun install
+  2: git init && git add -A && git commit -m "Initial commit" (optional)
+  3: bun run dev -- --open
+
+To close the dev server, hit Ctrl-C
+
+Stuck? Visit us at https://svelte.dev/chat
+```
 
 ---
 
@@ -76,7 +125,45 @@ layout: '@layout/Layout.astro'
 ```shell:Terminal
 bun create astro@latest
 ```
-![](https://storage.googleapis.com/zenn-user-upload/761c68f2f4c8-20240618.png =400x)
+```text
+ astro   Launch sequence initiated.
+
+   dir   Where should we create your new project?
+         ./second-series
+
+  tmpl   How would you like to start your new project?
+         Use blog template
+
+    ts   Do you plan to write TypeScript?
+         Yes
+
+   use   How strict should TypeScript be?
+         Strict
+
+  deps   Install dependencies?
+         Yes
+
+   git   Initialize a new git repository?
+         Yes
+
+      ✔  Project initialized!
+         ■ Template copied
+         ■ TypeScript customized
+         ■ Dependencies installed
+         ■ Git initialized
+
+  next   Liftoff confirmed. Explore your project!
+
+         Enter your project directory using cd ./second-series
+         Run bun run dev to start the dev server. CTRL+C to stop.
+         Add frameworks like react or tailwind using astro add.
+
+         Stuck? Join us at https://astro.build/chat
+
+╭─────╮  Houston:
+│ ◠ ◡ ◠  Good luck out there, astronaut!
+╰─────╯
+```
 ## 1.2 `second-series`ディレクトリに移動する
 ```shell:Terminal
 cd second-series
@@ -88,7 +175,30 @@ bun run dev
 ## 1.4 ブラウザで開く
 Astroでは、以下のURLで開くと現段階のサイトの様子を見ることができる。
 http://localhost:4321/
-`![](https://storage.googleapis.com/zenn-user-upload/018b25dc8d48-20240618.png)`
+```text
+Astro Blog                Home   Blog   About
+
+Hello, Astronaut!
+
+Welcome to the official Astro blog starter template. This template serves as a
+lightweight, minimally-styled starting point for anyone looking to build a personal
+website, blog, or portfolio with Astro.
+
+This template comes with a few integrations already configured in your
+astro.config.mjs file. You can customize your setup with Astro Integrations
+to add tools like Tailwind, React, or Vue to your project.
+
+Here are a few ideas on how to get started with the template:
+
+  - Edit this page in src/pages/index.astro
+  - Edit the site header items in src/components/Header.astro
+  - Add your name to the footer in src/components/Footer.astro
+  - Check out the included blog posts in src/content/blog/
+  - Customize the blog post page layout in src/layouts/BlogPost.astro
+
+Have fun! If you get stuck, remember to read the docs or join us on Discord to
+ask questions.
+```
 
 # Flask
 ## .1 インストール

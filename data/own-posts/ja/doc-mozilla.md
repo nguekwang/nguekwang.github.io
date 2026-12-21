@@ -34,7 +34,14 @@ ECMAScript
 
 ## そもそもプログラムはどのように実行されるのか
 まずそもそも、コンピュータは、0と1しか理解できません。そのため、実際にコンピュータが実行するコードはこのようなものになります。
-![](https://storage.googleapis.com/zenn-user-upload/9165a9a6afa7-20240607.png  =300x)*画像は[こちらのサイト](https://www.geeksforgeeks.org/what-is-machine-language/)より引用*
+```text
+01001010101
+10110010101
+10001110100
+110010101011
+110101010101
+```
+*[こちらのサイト](https://www.geeksforgeeks.org/what-is-machine-language/)の画像を文字に起こしたもの*
 
 本当に0と1の組み合わせだけでできた文章です。これを「機械語」と言います。しかし、これでは人間の我々にとってはさっぱりわかりませんね。
 
@@ -146,6 +153,14 @@ https://developer.mozilla.org/en-US/docs/Learn/JavaScript
 もしネットでHTMLやCSS, JavaScript, HTTPに関して調べたら大抵[MDN](https://developer.mozilla.org/en-US/)のページが上位に出てくるはずです（日本語バージョンもあります）。
 ### FACT2： VS CodeでのDocumentとしても使われている
 HTMLタグやCSSのプロパティ、JavaScriptのコマンドを選択してカーソルを数秒当てると、以下の写真のような説明が出てきます。そこに出てくる説明はすべて[MDN](https://developer.mozilla.org/en-US/)の本文をそのまま使っています。
-`![](https://storage.googleapis.com/zenn-user-upload/0c012f5bb80f-20240607.png)`
+```text
+<div style="display: contents">%sveltekit.body%</div>
+
+The div element has no special meaning at all. It represents its children.
+It can be used with the class, lang, and title attributes to mark up
+semantics common to a group of consecutive elements.
+
+MDN Reference
+```
 ### FACT3: 有名ブラウザを手がける企業である
 [Mozilla](https://www.mozilla.org/en-US/)は[FireFox](https://www.mozilla.org/en-US/firefox/)というエンジニア好みのブラウザを手がけるテック企業です。

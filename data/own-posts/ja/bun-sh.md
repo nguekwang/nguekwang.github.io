@@ -11,7 +11,17 @@ Bunとは、Web開発用のランタイムである。Bunをインストール�
 ```shell:Terminal
 curl -fsSL https://bun.sh/install | bash
 ```
-`![](https://storage.googleapis.com/zenn-user-upload/47f8ee73d37f-20240508.png)`
+```text
+######################################################################## 100.0%
+bun was installed successfully to ~/.bun/bin/bun
+
+Added "~/.bun/bin" to $PATH in "~/.zshrc"
+
+To get started, run:
+
+  exec /bin/zsh
+  bun --help
+```
 # レポジトリに移動
 これから開発を始める**空の**レポジトリに移動してください。
 ```shell:Terminal

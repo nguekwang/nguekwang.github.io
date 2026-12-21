@@ -2,7 +2,13 @@
 title: フォームをコンパクトにまとめる
 ---
 
-`![](https://storage.googleapis.com/zenn-user-upload/2687178f8266-20240517.png)`
+```text
+┌─ Choose your favorite monster ─┐
+│  ( ) Kraken                    │
+│  ( ) Sasquatch                 │
+│  ( ) Mothman                   │
+└────────────────────────────────┘
+```
 ```html:index.html
 <form>
     <fieldset>
