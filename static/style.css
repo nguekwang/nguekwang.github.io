@@ -23,6 +23,11 @@
      border, and the keyboard focus outline. */
   --border-width: 1px;
   --focus-width: 2px;
+  /* Code background: the grey (--sub) mixed into the page background, so it is a light grey in
+     the light theme and a dark grey in the dark one. */
+  --code-bg: color-mix(in srgb, var(--sub) 15%, var(--bg));
+  /* Corner radius of code in a line and of code blocks. */
+  --code-radius: 6px;
 }
 /* Dark colours. They apply when the system is dark and the visitor has not picked light
    with the theme toggle, or when the visitor picked dark (data-theme is set by theme.js).
@@ -467,18 +472,78 @@ dl.langs li {
 /* Blog posts (data/posts/, data/own-posts/, templates/post.html.j2). A wide table or code block
    scrolls sideways inside its own box (.table-wrap, written by markdown() in tools/build.py, and
    pre), never the whole page. Code keeps its own line breaks, so it scrolls instead of wrapping. */
-.post h2 {
+/* Headings inside a post sit below the post title (.page-h, the large size): levels 1 and 2 use
+   the small heading size, 1 with a rule under it; levels 3 to 6 use the paragraph size, 3 in the
+   accent colour and 4 to 6 in grey, so the levels stay apart with the three sizes only. */
+.post h1,
+.post h2,
+.post h3,
+.post h4,
+.post h5,
+.post h6 {
   font-size: var(--font-size-subheading);
+  line-height: 1.4;
   text-transform: none;
   letter-spacing: normal;
   color: var(--text);
+  border: 0;
+  padding: 0;
+  margin: 32px 0 12px;
+}
+.post h1 {
+  border-bottom: var(--border-width) solid var(--line);
+  padding-bottom: 6px;
+  margin-top: 40px;
+}
+.post h3,
+.post h4,
+.post h5,
+.post h6 {
+  font-size: var(--font-size-paragraph);
+  margin: 24px 0 8px;
+}
+.post h3 {
+  color: var(--accent);
+}
+.post h4,
+.post h5,
+.post h6 {
+  color: var(--sub);
+}
+/* A quotation: a line in the accent colour on its start side, text in grey. */
+.post blockquote {
+  margin: 16px 0;
+  padding: 0 0 0 16px;
+  border-inline-start: var(--border-width) solid var(--accent);
+  color: var(--sub);
+}
+/* Code in a line (backticks) and code blocks (fences): no border, a light grey background mixed
+   from the grey and the page background (so it follows the theme without a new colour) and
+   rounded corners (--code-radius), in the browser's monospace font at the paragraph size. */
+.post code {
+  font-size: var(--font-size-paragraph);
+  background: var(--code-bg);
+  border-radius: var(--code-radius);
+  padding: 0 4px;
+  overflow-wrap: anywhere;
+}
+.post pre {
+  overflow-x: auto;
+  margin: 16px 0;
+  padding: 12px 16px;
+  background: var(--code-bg);
+  border-radius: var(--code-radius);
+  line-height: 1.5;
+}
+.post pre code {
+  background: none;
+  border-radius: 0;
+  padding: 0;
+  overflow-wrap: normal;
 }
 .table-wrap {
   overflow-x: auto;
   margin: 16px 0;
-}
-.post pre {
-  overflow-x: auto;
 }
 .post table {
   border-collapse: collapse;
