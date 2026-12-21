@@ -1,5 +1,6 @@
 ---
 title: Initialization
+genre: programming
 ---
 
 ```jsx

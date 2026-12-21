@@ -149,6 +149,19 @@ names_back: "กลับไปที่โปรไฟล์"
 # Names as written on this language's pages. Status per language: data/institutions.yaml.
 blog_h: บล็อก
 blog_back: กลับไปที่บล็อก
+blog_genres:
+  languages: ภาษา
+  web: เว็บ
+  programming: ภาษาโปรแกรม
+  dev-tools: เครื่องมือพัฒนาซอฟต์แวร์
+  linux: Linux และเทอร์มินัล
+  computers: คอมพิวเตอร์และเครือข่าย
+  data: ฐานข้อมูลและข้อมูล
+  ai: AI
+  math: คณิตศาสตร์และวิทยาศาสตร์ธรรมชาติ
+  history: ประวัติศาสตร์และภูมิศาสตร์
+  society: สังคมและเศรษฐกิจ
+  culture: วรรณกรรมและวัฒนธรรม
 institutions:
   motomachi-hs: "โรงเรียนมัธยมปลายเทศบาลโมโตมาจิ ฮิโรชิมะ"
   osaka-u: "มหาวิทยาลัยโอซากะ"

@@ -1,5 +1,6 @@
 ---
 title: Ruby
+genre: programming
 ---
 
 ## ruby

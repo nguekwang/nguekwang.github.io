@@ -1,5 +1,6 @@
 ---
 title: コンピュータのハードウェアとネットワーク (画像の書き起こし)
+genre: computers
 ---
 
 ## NOT ゲートの回路記号 (`lc-logic-gate-not.md`)

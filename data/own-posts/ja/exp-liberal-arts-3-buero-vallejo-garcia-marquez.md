@@ -1,5 +1,6 @@
 ---
 title: exp-liberal-arts-3-buero-vallejo-garcia-marquez
+genre: culture
 ---
 
 > `exp-liberal-arts.md` ([EXP]Liberal Arts の画像の書き起こし) の分割 3/3: ラス・メニーナス、ブエロ・バリェホ、ガルシア=マルケス、ほか。索引は [exp-liberal-arts.md](../exp-liberal-arts/)。

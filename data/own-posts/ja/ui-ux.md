@@ -1,5 +1,6 @@
 ---
 title: ui-ux
+genre: web
 ---
 
 ログイン/新規登録をGoogleアカウントなどから。ログアウト

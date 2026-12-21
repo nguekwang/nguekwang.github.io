@@ -1,5 +1,6 @@
 ---
 title: 'Linux kernel: network'
+genre: linux
 ---
 
 ## linux-kernel/network

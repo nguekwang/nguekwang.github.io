@@ -1,5 +1,6 @@
 ---
 title: 'プログラミング: JavaScript・Python・開発ツール (画像の書き起こし)'
+genre: programming
 ---
 
 ## ECMAScript 誕生の経緯 (図解) (`external-screenshot-2024-08-31-at-20-44-09.md`)

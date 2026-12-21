@@ -38,6 +38,7 @@ import yaml
 
 from build import (
     DATA,
+    FRONT_MATTER,
     OWN_POST_TRANSLATIONS,
     OWN_POSTS,
     POSTS,
@@ -322,20 +323,24 @@ def english_posts(source):
 
 
 def english_post_at(ref, path):
-    """The English post's file text at git ref ("" if it did not exist)."""
+    """(title, body) of the English post at git ref, or None if it did not exist then.
+
+    Only the title and the body are translated, so a change to other front matter (genre) does
+    not count as a change.
+    """
     rel = os.path.relpath(path, ROOT)
     out = subprocess.run(["git", "show", f"{ref}:{rel}"], cwd=ROOT, capture_output=True, text=True)
-    return out.stdout if out.returncode == 0 else ""
+    m = FRONT_MATTER.match(out.stdout) if out.returncode == 0 else None
+    return ((yaml.safe_load(m.group(1)) or {}).get("title"), m.group(2)) if m else None
 
 
 def post_todo(ref, sets):
     """[(English file, translation file, code, slug)] to translate: changed since ref, or missing."""
     jobs = []
     for source, target, codes in sets:
-        for slug in english_posts(source):
+        for slug, post in english_posts(source).items():
             path = os.path.join(source, slug + ".md")
-            with open(path, encoding="utf-8") as f:
-                changed = f.read() != english_post_at(ref, path)
+            changed = post != english_post_at(ref, path)
             for code in codes:
                 out = os.path.join(target, code, slug + ".md")
                 if changed or not os.path.exists(out):
@@ -449,6 +454,8 @@ def escape_invisible(text):
 
 def write_language(code, en, own_keys, results):
     """Put the new translations into data/i18n/<code>.yaml, keeping every other line as it is."""
+    from ruamel.yaml.comments import CommentedMap
+
     path = os.path.join(DATA, "i18n", code + ".yaml")
     y = round_trip()
     with open(path, encoding="utf-8") as f:
@@ -457,7 +464,8 @@ def write_language(code, en, own_keys, results):
         node = doc
         for depth, k in enumerate(p[:-1]):
             if k not in node:
-                node.insert(list(get(en, p[:depth]).keys()).index(k), k, {})
+                # A round-trip map, not a plain dict, so the keys below can be inserted in order.
+                node.insert(list(get(en, p[:depth]).keys()).index(k), k, CommentedMap())
             node = node[k]
         last = p[-1]
         if last in node:

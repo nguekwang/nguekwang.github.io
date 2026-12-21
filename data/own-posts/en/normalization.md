@@ -1,5 +1,6 @@
 ---
 title: Database Normalization
+genre: data
 ---
 
 Normalization is the process of eliminating **data redundancy** to prevent **update anomalies**, grounded in **dependency theory**.

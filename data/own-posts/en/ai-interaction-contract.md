@@ -1,5 +1,6 @@
 ---
 title: Technical Interaction Contract
+genre: ai
 ---
 
 The single custom-instruction document that used to govern AI behaviour here

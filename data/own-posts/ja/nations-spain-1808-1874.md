@@ -1,5 +1,6 @@
 ---
 title: nations-spain-1808-1874
+genre: history
 ---
 
 > `nations.md` の分割: スペイン: ボナパルテ朝、ブルボン朝復位、サボイア朝、第一共和政 (1808-1874)。索引は [nations.md](../nations/)。

@@ -1,5 +1,6 @@
 ---
 title: FTP系プロトコル・ツール 網羅リスト
+genre: computers
 ---
 
 ## FTP系プロトコル・ツール 網羅リスト

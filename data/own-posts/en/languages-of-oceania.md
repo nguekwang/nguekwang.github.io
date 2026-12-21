@@ -1,5 +1,6 @@
 ---
 title: Languages of Oceania
+genre: languages
 ---
 
 ## Oceania

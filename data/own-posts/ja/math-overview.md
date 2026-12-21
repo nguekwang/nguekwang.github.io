@@ -1,5 +1,6 @@
 ---
 title: Basic Science
+genre: math
 ---
 
 Science Philosophy

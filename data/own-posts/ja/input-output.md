@@ -1,5 +1,6 @@
 ---
 title: Input / Output
+genre: computers
 ---
 
 ## input device

@@ -1,5 +1,6 @@
 ---
 title: character-encoding
+genre: computers
 ---
 
 ## Character Encodings — many more exist:

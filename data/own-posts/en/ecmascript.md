@@ -1,5 +1,6 @@
 ---
 title: ECMAScript
+genre: programming
 ---
 
 ECMAScript is the standardized core of the JavaScript language. It defines the syntax, the type system, and the built-in objects, independent of any host. A browser adds the Web APIs in `../web-api/`; a server adds the Node.js APIs in `es-tools/node-js/`. This directory covers the language itself.

@@ -1,5 +1,6 @@
 ---
 title: npm CLI usage (npm -l)
+genre: dev-tools
 ---
 
 All npm commands displayed on Terminal

@@ -1,5 +1,6 @@
 ---
 title: Data Infrastructure Components Comparison
+genre: data
 ---
 
 A comprehensive guide to understanding the different components of modern data infrastructure.

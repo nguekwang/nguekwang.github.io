@@ -1,5 +1,6 @@
 ---
 title: Building
+genre: culture
 ---
 
 ## Planning of Buildings

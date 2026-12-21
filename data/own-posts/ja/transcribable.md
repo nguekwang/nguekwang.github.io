@@ -1,5 +1,6 @@
 ---
 title: transcribable
+genre: culture
 ---
 
 This directory holds Markdown transcriptions of the image files in `notes/images`.

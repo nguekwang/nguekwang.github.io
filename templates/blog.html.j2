@@ -1,8 +1,13 @@
-{#- The blog, /<lang>/blog/: every post in this language, newest first.
-   Posts: data/posts/<code>/; built by build_blog() in tools/build.py. Layout: subpage.html.j2. -#}
+{#- The blog, /<lang>/blog/: every post in this language, grouped by genre (blog_genres in data/site.yaml,
+   each post's genre in its front matter), newest first within a genre. At the top, links to each genre.
+   Posts: data/posts/<code>/, data/own-posts/<code>/; built by build_blog() in tools/build.py. Layout: subpage.html.j2. -#}
 {% extends "subpage.html.j2" %}
 {% block content %}  <h1 class="page-h">{{ t.blog_h }}</h1>
-  <ul class="names">{% for p in posts %}
+  <ul class="toc">{% for g in genres %}
+    <li><a href="#{{ g.id }}">{{ g.name }}</a></li>{% endfor %}
+  </ul>{% for g in genres %}
+  <h3 class="genre-h" id="{{ g.id }}">{{ g.name }}</h3>
+  <ul class="names">{% for p in g.posts %}
     <li><a href="{{ p.slug }}/">{{ p.title }}</a>{% if p.date_text %}<br><span class="meta">{{ p.date_text }}</span>{% endif %}</li>{% endfor %}
-  </ul>
+  </ul>{% endfor %}
 {% endblock %}

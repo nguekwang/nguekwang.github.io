@@ -1,5 +1,6 @@
 ---
 title: HTMLのヘッド
+genre: web
 ---
 
 ```yaml

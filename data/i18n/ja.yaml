@@ -148,6 +148,20 @@ names_source: "出典"
 names_back: "プロフィールに戻る"
 blog_h: "ブログ"
 blog_back: "ブログ一覧に戻る"
+# Blog genre names (ids and order: blog_genres in data/site.yaml).
+blog_genres:
+  languages: "言語"
+  web: "Web"
+  programming: "プログラミング言語"
+  dev-tools: "開発ツール"
+  linux: "Linux とターミナル"
+  computers: "コンピュータとネットワーク"
+  data: "データベースとデータ"
+  ai: "AI"
+  math: "数学と自然科学"
+  history: "歴史と地理"
+  society: "社会と経済"
+  culture: "文学と文化"
 # Names as written on this language's pages. Status per language: data/institutions.yaml.
 institutions:
   motomachi-hs: "広島市立基町高等学校"

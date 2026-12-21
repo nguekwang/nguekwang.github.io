@@ -1,5 +1,6 @@
 ---
 title: What is purpose of using Dev Tool?
+genre: web
 ---
 
 上手く行ってるかどうか。

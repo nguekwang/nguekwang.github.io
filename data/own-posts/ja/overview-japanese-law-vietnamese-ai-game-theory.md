@@ -1,5 +1,6 @@
 ---
 title: overview-japanese-law-vietnamese-ai-game-theory
+genre: society
 ---
 
 > `overview.md` の分割: 日本法、ベトナム語、Max Weber、社会科学の基礎、ゲーム理論、地理と経済、人工知能の歴史、Name。索引は [overview.md](../anth-overview/)。

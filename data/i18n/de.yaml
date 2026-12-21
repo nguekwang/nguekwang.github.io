@@ -149,6 +149,19 @@ names_back: "Zurück zum Profil"
 # Names as written on this language's pages. Status per language: data/institutions.yaml.
 blog_h: Blog
 blog_back: Zurück zum Blog
+blog_genres:
+  languages: Sprachen
+  web: Web
+  programming: Programmiersprachen
+  dev-tools: Entwicklungswerkzeuge
+  linux: Linux und Terminal
+  computers: Computer und Netzwerke
+  data: Datenbanken und Daten
+  ai: KI
+  math: Mathematik und Naturwissenschaften
+  history: Geschichte und Geografie
+  society: Gesellschaft und Wirtschaft
+  culture: Literatur und Kultur
 institutions:
   motomachi-hs: "Städtische Motomachi-Oberschule Hiroshima"
   osaka-u: "Universität Osaka"

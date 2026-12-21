@@ -1,5 +1,6 @@
 ---
 title: Systemd とはなにか、なぜ必要なのか
+genre: linux
 ---
 
 ```

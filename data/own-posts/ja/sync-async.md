@@ -1,5 +1,6 @@
 ---
 title: Synchronous and Asynchronous processing
+genre: programming
 ---
 
 # Thread

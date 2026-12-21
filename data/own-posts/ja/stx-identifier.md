@@ -1,5 +1,6 @@
 ---
 title: Orthographic rules -JS
+genre: programming
 ---
 
 ### Case and width

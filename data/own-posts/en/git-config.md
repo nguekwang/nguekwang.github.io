@@ -1,5 +1,6 @@
 ---
 title: .gitconfig Format
+genre: dev-tools
 ---
 
 ## File Locations

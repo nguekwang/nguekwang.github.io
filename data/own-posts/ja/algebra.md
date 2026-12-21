@@ -1,5 +1,6 @@
 ---
 title: Algebra
+genre: math
 ---
 
 対称性・演算のもとでの不変性

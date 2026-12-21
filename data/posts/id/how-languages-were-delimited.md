@@ -6,7 +6,7 @@ Rumpun, cabang, dan kelompok bahasa memilah bahasa-bahasa berdasarkan apa yang m
 
 ## Bagaimana "sebuah bahasa" terbentuk
 
-Apa yang kini kita sebut "bahasa X" dibatasi belakangan. Pemicunya adalah pertumbuhan kapitalisme dan mesin cetak Gutenberg. Dari ragam-ragam yang dituturkan pada masa itu, orang memilih ragam yang menguntungkan mereka secara politik dan ekonomi lalu menata tata bahasanya, dan gagasan tentang "bahasa X" lambat laun mengakar. Bahasa baku memungkinkan buku, terutama Alkitab, dicetak dalam jumlah besar dan dijual. Bahasa Yunani, misalnya, tetap kuat karena para penuturnya menulis buku tata bahasa mereka sendiri.
+Apa yang kini kita sebut "bahasa X" dibatasi belakangan. Pemicunya adalah pertumbuhan kapitalisme dan mesin cetak Gutenberg. Dari ragam-ragam yang dituturkan pada masa itu, orang memilih ragam yang cocok bagi mereka secara politik dan ekonomi lalu menata tata bahasanya, dan gagasan tentang "bahasa X" lambat laun mengakar. Bahasa baku memungkinkan buku, terutama Alkitab, dicetak dalam jumlah besar dan dijual. Bahasa Yunani, misalnya, tetap kuat karena para penuturnya menulis buku tata bahasa mereka sendiri.
 
 ## Makna mengklasifikasikan
 

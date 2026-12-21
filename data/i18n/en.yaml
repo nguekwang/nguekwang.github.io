@@ -157,6 +157,20 @@ names_source: "Source"
 names_back: "Back to profile"
 blog_h: "Blog"
 blog_back: "Back to blog"
+# Blog genre names (ids and order: blog_genres in data/site.yaml).
+blog_genres:
+  languages: "Languages"
+  web: "Web"
+  programming: "Programming languages"
+  dev-tools: "Development tools"
+  linux: "Linux and the terminal"
+  computers: "Computers and networks"
+  data: "Databases and data"
+  ai: "AI"
+  math: "Mathematics and natural science"
+  history: "History and geography"
+  society: "Society and economy"
+  culture: "Literature and culture"
 # Names as written on this language's pages. Status per language: data/institutions.yaml.
 institutions:
   motomachi-hs: "Hiroshima Municipal Motomachi High School"

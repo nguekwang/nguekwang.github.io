@@ -1,5 +1,6 @@
 ---
 title: fcitx5
+genre: linux
 ---
 
 fcitx5 設定ファイル構造（MECE階層整理）

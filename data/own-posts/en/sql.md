@@ -1,5 +1,6 @@
 ---
 title: SQL
+genre: data
 ---
 
 ### SQL (Structured Query Language)

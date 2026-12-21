@@ -1,5 +1,6 @@
 ---
 title: Database Keys
+genre: data
 ---
 
 A **key** is a column or set of columns that uniquely identifies each row in a table. Keys are the foundation of relational integrity — they ensure that every record is addressable, and they define how tables relate to one another.

@@ -1,5 +1,6 @@
 ---
 title: Assembly language
+genre: programming
 ---
 
 ## assembly

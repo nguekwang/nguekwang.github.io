@@ -1,5 +1,6 @@
 ---
 title: overview-liberal-arts-expression-travel
+genre: culture
 ---
 
 > `overview.md` の分割: [EXP]Liberal Arts: 「表現」のデータベース、文学、Airport、旅行、リベラリズム。索引は [overview.md](../anth-overview/)。

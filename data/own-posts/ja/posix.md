@@ -1,5 +1,6 @@
 ---
 title: posix
+genre: linux
 ---
 
 ```sh
