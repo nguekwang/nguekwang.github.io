@@ -51,13 +51,13 @@ import yaml
 from babel import Locale
 from babel.dates import format_skeleton
 from jinja2 import Environment, FileSystemLoader, StrictUndefined, select_autoescape
-from markdown_it import MarkdownIt
 from markupsafe import Markup
 
 from security_policy import GOATCOUNTER_SCRIPT, security_policies
 from security_check import check_page
 
 from locations import ROOT
+from markdown_html import render as render_markdown
 
 DATA = os.path.join(ROOT, "data")
 OUT = os.path.join(ROOT, "_site")
@@ -445,41 +445,6 @@ def publications(site, code, t, pubs):
     return out
 
 
-def markdown():
-    """Markdown to HTML for blog posts: CommonMark plus tables, with raw HTML turned off.
-
-    Raw HTML stays off so a post cannot bring inline style or script (tools/security_check.py).
-    Column alignment becomes a class instead of the style attribute markdown-it writes, and every
-    table sits in a .table-wrap box that scrolls sideways on its own, so a wide table never widens
-    the page on a phone.
-    """
-    md = MarkdownIt("commonmark", {"html": False}).enable("table")
-
-    def cell(self, tokens, idx, options, env):
-        token = tokens[idx]
-        align = re.fullmatch(r"text-align:(left|center|right)", token.attrGet("style") or "")
-        if align:
-            token.attrs.pop("style")
-            token.attrSet("class", "align-" + align.group(1))
-        return self.renderToken(tokens, idx, options, env)
-
-    md.add_render_rule("th_open", cell)
-    md.add_render_rule("td_open", cell)
-    md.add_render_rule(
-        "table_open",
-        lambda self, tokens, idx, options, env: (
-            '<div class="table-wrap">' + self.renderToken(tokens, idx, options, env)
-        ),
-    )
-    md.add_render_rule(
-        "table_close",
-        lambda self, tokens, idx, options, env: (
-            self.renderToken(tokens, idx, options, env) + "</div>\n"
-        ),
-    )
-    return md
-
-
 def first_commit_date(path):
     """Date a file was first committed, or None without git history (never guessed)."""
     try:
@@ -513,7 +478,6 @@ def load_posts(codes, genres):
     posts, errors = [], []
     source = os.path.join(POSTS, REFERENCE)
     slugs = sorted(os.listdir(source)) if os.path.isdir(source) else []
-    md = markdown()
     for name in slugs:
         slug, ext = os.path.splitext(name)
         if ext != ".md" or not POST_SLUG.fullmatch(slug):
@@ -535,7 +499,7 @@ def load_posts(codes, genres):
                 continue
             source = code == REFERENCE
             lang, meta, lang_errors = read_post_lang(
-                where, path, md, SOURCE_POST_FIELDS if source else POST_FIELDS
+                where, path, SOURCE_POST_FIELDS if source else POST_FIELDS
             )
             errors += lang_errors
             if source and meta:
@@ -549,7 +513,7 @@ def load_posts(codes, genres):
         for name in sorted(os.listdir(folder)) if os.path.isdir(folder) else []:
             if name not in slugs:
                 errors.append(f"data/posts/{code}/{name}: no English post with this name")
-    own, own_errors = load_own_posts(codes, genres, md, {p["slug"] for p in posts})
+    own, own_errors = load_own_posts(codes, genres, {p["slug"] for p in posts})
     posts += own
     errors += own_errors
     # Newest first; posts not committed yet (no date) come first, as the newest.
@@ -557,7 +521,7 @@ def load_posts(codes, genres):
     return posts, errors
 
 
-def read_post_lang(where, path, md, fields):
+def read_post_lang(where, path, fields):
     """Return ({title, body}, front matter, errors) of one post file in one language."""
     parsed = read_post(path)
     if not parsed:
@@ -568,7 +532,7 @@ def read_post_lang(where, path, md, fields):
         errors.append(f"{where}: front matter holds exactly {sorted(fields)}")
     if not meta.get("title") or not body.strip():
         errors.append(f"{where}: the title or the body is empty")
-    return {"title": meta.get("title"), "body": Markup(md.render(body))}, meta, errors
+    return {"title": meta.get("title"), "body": Markup(render_markdown(body))}, meta, errors
 
 
 def post_genre(where, meta, genres):
@@ -579,7 +543,7 @@ def post_genre(where, meta, genres):
     return genre, []
 
 
-def load_own_posts(codes, genres, md, taken):
+def load_own_posts(codes, genres, taken):
     """Return (posts, errors) from data/own-posts/<code>/<slug>.md.
 
     Each of these posts is in one language only and is shown only on that language's blog.
@@ -603,7 +567,7 @@ def load_own_posts(codes, genres, md, taken):
                 continue
             seen.add(slug)
             lang, meta, lang_errors = read_post_lang(
-                where, os.path.join(OWN_POSTS, code, name), md, SOURCE_POST_FIELDS
+                where, os.path.join(OWN_POSTS, code, name), SOURCE_POST_FIELDS
             )
             errors += lang_errors
             if lang:
