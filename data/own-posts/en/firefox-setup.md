@@ -1,5 +1,6 @@
 ---
 title: Firefox Setup Preferences
+genre: web
 ---
 
 Personal reference for how Firefox should be configured when setting up a new profile/machine (independent of whatever automation script implements it).

@@ -1,5 +1,6 @@
 ---
 title: Model -nlp
+genre: ai
 ---
 
 <aside>

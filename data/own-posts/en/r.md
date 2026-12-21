@@ -1,5 +1,6 @@
 ---
 title: RDB — The Backbone of Data
+genre: data
 ---
 
 RDB is not merely a storage technology. It is a formal system built on mathematics — specifically set theory and predicate logic — that gives data structure, integrity, and meaning. Understanding why RDB is designed the way it is requires understanding the mathematical principles it is grounded in.

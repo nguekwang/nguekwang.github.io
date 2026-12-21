@@ -1,5 +1,6 @@
 ---
 title: character-encoding supplement
+genre: computers
 ---
 
 This post fills in the empty headings of [character-encoding](../character-encoding/). The original post is kept as it was written.

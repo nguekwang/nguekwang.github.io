@@ -1,5 +1,6 @@
 ---
 title: overview-sociology-airports-japan
+genre: society
 ---
 
 > `overview.md` の分割: Sociology、airports_in_japan、地政学、文学、音楽史、楽器。索引は [overview.md](../anth-overview/)。

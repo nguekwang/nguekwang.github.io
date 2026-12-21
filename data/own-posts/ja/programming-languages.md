@@ -1,5 +1,6 @@
 ---
 title: Programming languages
+genre: programming
 ---
 
 ## c-cpp/index

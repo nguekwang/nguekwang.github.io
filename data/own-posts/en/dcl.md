@@ -1,5 +1,6 @@
 ---
 title: SQL - DCL
+genre: data
 ---
 
 ## Overview — DCL Target Objects

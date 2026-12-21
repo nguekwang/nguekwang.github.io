@@ -1,5 +1,6 @@
 ---
 title: pkg-module
+genre: programming
 ---
 
 関数/クラス単位

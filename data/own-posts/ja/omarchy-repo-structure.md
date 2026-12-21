@@ -1,5 +1,6 @@
 ---
 title: omarchyリポジトリのトップレベル構造
+genre: linux
 ---
 
 対象: https://github.com/basecamp/omarchy

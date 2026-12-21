@@ -1,5 +1,6 @@
 ---
 title: Germanic languages
+genre: languages
 ---
 
 ## Germanic

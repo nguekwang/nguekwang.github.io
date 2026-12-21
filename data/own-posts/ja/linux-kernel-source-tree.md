@@ -1,5 +1,6 @@
 ---
 title: 'Linux kernel: source tree'
+genre: linux
 ---
 
 ## linux-kernel

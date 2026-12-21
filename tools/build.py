@@ -86,6 +86,9 @@ POSTS = os.path.join(DATA, "posts")
 # Posts that exist in one language only (the owner's notes, kept as written): the owner's choice.
 OWN_POSTS = os.path.join(DATA, "own-posts")
 POST_SLUG = re.compile(r"[a-z0-9]+(?:-[a-z0-9]+)*")
+# Front matter of a post's source (data/posts/en/, data/own-posts/): its title and its genre, one of
+# blog_genres in data/site.yaml. A translation (data/posts/<code>/) holds only its title.
+SOURCE_POST_FIELDS = {"title", "genre"}
 POST_FIELDS = {"title"}
 # Front matter between two "---" lines at the top of a post.
 FRONT_MATTER = re.compile(r"\A---\n(.*?)\n---\n(.*)\Z", re.DOTALL)
@@ -162,6 +165,13 @@ def check(site, texts, institutions, ai_tools):
         if set(order) != set(ref.get("keywords", {})):
             errors.append(
                 f"data/site.yaml keywords: ids differ from data/i18n/{REFERENCE}.yaml keywords"
+            )
+        genres = site.get("blog_genres") or []
+        if len(set(genres)) != len(genres):
+            errors.append("data/site.yaml blog_genres: duplicate ids")
+        if set(genres) != set(ref.get("blog_genres", {})):
+            errors.append(
+                f"data/site.yaml blog_genres: ids differ from data/i18n/{REFERENCE}.yaml blog_genres"
             )
         for code, t in texts.items():
             compare(ref, t, code, errors)
@@ -457,12 +467,13 @@ def read_post(path):
     return (yaml.safe_load(m.group(1)) or {}, m.group(2)) if m else None
 
 
-def load_posts(codes):
+def load_posts(codes, genres):
     """Return (posts, errors) from data/posts/<code>/<slug>.md, newest first.
 
     English (data/posts/en/) is the source of every post; each other language has its own
     translation of every English post, with the same slug, like the language files in data/i18n/.
-    A post's date is the date its English file was first committed.
+    A post's date is the date its English file was first committed, and its genre (one of
+    `genres`) is written in the English file.
     """
     posts, errors = [], []
     source = os.path.join(POSTS, REFERENCE)
@@ -477,6 +488,7 @@ def load_posts(codes):
         post = {
             "slug": slug,
             "date": first_commit_date(os.path.join("data", "posts", REFERENCE, name)),
+            "genre": None,
             "langs": {},
         }
         for code in codes:
@@ -485,8 +497,14 @@ def load_posts(codes):
             if not os.path.exists(path):
                 errors.append(f"{where}: missing (every language has every English post)")
                 continue
-            lang, lang_errors = read_post_lang(where, path)
+            source = code == REFERENCE
+            lang, meta, lang_errors = read_post_lang(
+                where, path, SOURCE_POST_FIELDS if source else POST_FIELDS
+            )
             errors += lang_errors
+            if source and meta:
+                post["genre"], genre_errors = post_genre(where, meta, genres)
+                errors += genre_errors
             if lang:
                 post["langs"][code] = lang
         posts.append(post)
@@ -495,7 +513,7 @@ def load_posts(codes):
         for name in sorted(os.listdir(folder)) if os.path.isdir(folder) else []:
             if name not in slugs:
                 errors.append(f"data/posts/{code}/{name}: no English post with this name")
-    own, own_errors = load_own_posts(codes, {p["slug"] for p in posts})
+    own, own_errors = load_own_posts(codes, genres, {p["slug"] for p in posts})
     posts += own
     errors += own_errors
     # Newest first; posts not committed yet (no date) come first, as the newest.
@@ -503,21 +521,29 @@ def load_posts(codes):
     return posts, errors
 
 
-def read_post_lang(where, path):
-    """Return ({title, body}, errors) of one post file in one language."""
+def read_post_lang(where, path, fields):
+    """Return ({title, body}, front matter, errors) of one post file in one language."""
     parsed = read_post(path)
     if not parsed:
-        return None, [f"{where}: starts with front matter between two --- lines"]
+        return None, None, [f"{where}: starts with front matter between two --- lines"]
     meta, body = parsed
     errors = []
-    if set(meta) != POST_FIELDS:
-        errors.append(f"{where}: front matter holds exactly {sorted(POST_FIELDS)}")
+    if set(meta) != fields:
+        errors.append(f"{where}: front matter holds exactly {sorted(fields)}")
     if not meta.get("title") or not body.strip():
         errors.append(f"{where}: the title or the body is empty")
-    return {"title": meta.get("title"), "body": Markup(render_markdown(body))}, errors
+    return {"title": meta.get("title"), "body": Markup(render_markdown(body))}, meta, errors
 
 
-def load_own_posts(codes, taken):
+def post_genre(where, meta, genres):
+    """Return (genre, errors): the post's genre, which must be one of blog_genres in data/site.yaml."""
+    genre = meta.get("genre")
+    if genre not in genres:
+        return None, [f"{where}: genre is one of blog_genres in data/site.yaml, not {genre!r}"]
+    return genre, []
+
+
+def load_own_posts(codes, genres, taken):
     """Return (posts, errors) from data/own-posts/<code>/<slug>.md.
 
     Each of these posts is in one language only and is shown only on that language's blog.
@@ -540,11 +566,15 @@ def load_own_posts(codes, taken):
                 errors.append(f"{where}: another post has the same name")
                 continue
             seen.add(slug)
-            lang, lang_errors = read_post_lang(where, os.path.join(OWN_POSTS, code, name))
+            lang, meta, lang_errors = read_post_lang(
+                where, os.path.join(OWN_POSTS, code, name), SOURCE_POST_FIELDS
+            )
             errors += lang_errors
             if lang:
+                genre, genre_errors = post_genre(where, meta, genres)
+                errors += genre_errors
                 date = first_commit_date(os.path.join("data", "own-posts", code, name))
-                posts.append({"slug": slug, "date": date, "langs": {code: lang}})
+                posts.append({"slug": slug, "date": date, "genre": genre, "langs": {code: lang}})
     return posts, errors
 
 
@@ -598,7 +628,7 @@ def main():
     errors = check(site, texts, institutions, ai_tools)
     if REFERENCE in texts:
         errors += check_publications(pubs, texts[REFERENCE])
-    posts, post_errors = load_posts(site["languages"])
+    posts, post_errors = load_posts(site["languages"], site.get("blog_genres") or [])
     errors += post_errors
     if errors:
         print(f"{len(errors)} problem(s) in data/:", file=sys.stderr)
@@ -841,9 +871,24 @@ def build_blog(env, site, texts, langs, posts, website_name, date, updated_url):
         for code in codes:
             t = texts[code]
             shown = [
-                dict(p["langs"][code], slug=p["slug"], date_text=post_date(site, code, p["date"]))
+                dict(
+                    p["langs"][code],
+                    slug=p["slug"],
+                    genre=p["genre"],
+                    date_text=post_date(site, code, p["date"]),
+                )
                 for p in ([post] if post else posts)
                 if code in p["langs"]
+            ]
+            # The blog page lists the posts by genre, in the order of blog_genres in data/site.yaml,
+            # leaving out genres with no post in this language.
+            genres = [
+                {
+                    "id": g,
+                    "name": t["blog_genres"][g],
+                    "posts": [x for x in shown if x["genre"] == g],
+                }
+                for g in site["blog_genres"]
             ]
             name = shown[0]["title"] if post else t["blog_h"]
             title = f"{name} – {site_title(site, texts, code)}"
@@ -856,6 +901,7 @@ def build_blog(env, site, texts, langs, posts, website_name, date, updated_url):
                     code=code,
                     t=t,
                     posts=shown,
+                    genres=[g for g in genres if g["posts"]],
                     path=path,
                     up="../" * (depth + 1),
                     home="../" * depth,

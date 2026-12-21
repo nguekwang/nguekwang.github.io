@@ -1,5 +1,6 @@
 ---
 title: Github
+genre: dev-tools
 ---
 
 # GitHub, GitLab, Gitea, Bitbucket, ...知ってる？Gitホスティングサービスとは

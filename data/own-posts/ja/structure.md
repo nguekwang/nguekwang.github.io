@@ -1,5 +1,6 @@
 ---
 title: Control structure
+genre: programming
 ---
 
 Control structure decides the order in which statements run. The axis is the four ways control moves through a program.

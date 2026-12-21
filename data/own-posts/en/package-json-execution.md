@@ -1,5 +1,6 @@
 ---
 title: 'package.json: fields on execution'
+genre: dev-tools
 ---
 
 [package-json.md](../package-json/) の続き。

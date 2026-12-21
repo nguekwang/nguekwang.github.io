@@ -149,6 +149,19 @@ names_back: "Quay lại hồ sơ"
 # Names as written on this language's pages. Status per language: data/institutions.yaml.
 blog_h: Blog
 blog_back: Quay lại blog
+blog_genres:
+  languages: Ngôn ngữ
+  web: Web
+  programming: Ngôn ngữ lập trình
+  dev-tools: Công cụ phát triển
+  linux: Linux và dòng lệnh
+  computers: Máy tính và mạng
+  data: Cơ sở dữ liệu và dữ liệu
+  ai: AI
+  math: Toán học và khoa học tự nhiên
+  history: Lịch sử và địa lý
+  society: Xã hội và kinh tế
+  culture: Văn học và văn hóa
 institutions:
   motomachi-hs: "Trường THPT Thành phố Hiroshima Motomachi"
   osaka-u: "Đại học Osaka"

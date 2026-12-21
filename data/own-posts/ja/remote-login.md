@@ -1,5 +1,6 @@
 ---
 title: remote login
+genre: linux
 ---
 
 ## ssh

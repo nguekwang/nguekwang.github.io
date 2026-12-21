@@ -1,5 +1,6 @@
 ---
 title: exp-liberal-arts-2-lorca-cortazar-velazquez
+genre: culture
 ---
 
 > `exp-liberal-arts.md` ([EXP]Liberal Arts の画像の書き起こし) の分割 2/3: ロルカ (写真・素描)、コルタサル、ベラスケス。索引は [exp-liberal-arts.md](../exp-liberal-arts/)。

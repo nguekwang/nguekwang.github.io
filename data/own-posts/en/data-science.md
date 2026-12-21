@@ -1,5 +1,6 @@
 ---
 title: Data Science
+genre: data
 ---
 
 ## SQL - DDL

@@ -1,5 +1,6 @@
 ---
 title: 金輪際npm, npxを使ってはいけない。bun, bunxを使おう
+genre: dev-tools
 ---
 
 ```yaml

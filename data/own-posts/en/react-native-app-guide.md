@@ -1,5 +1,6 @@
 ---
 title: React Native App — Build & Deployment Guide
+genre: programming
 ---
 
 ## 1 Setting Up the Development Environment

@@ -1,5 +1,6 @@
 ---
 title: nations-spain-bourbon-18c
+genre: history
 ---
 
 > `nations.md` の分割: スペイン: ブルボン朝 (1700-1808)。索引は [nations.md](../nations/)。

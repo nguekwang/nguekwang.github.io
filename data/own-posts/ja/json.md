@@ -1,5 +1,6 @@
 ---
 title: JSON
+genre: data
 ---
 
 JSON (JavaScript Object Notation) is a text format for structured data, derived from JavaScript object literals. It is the default format for exchanging data between a browser and a server. The language parses and serializes it through the built-in `JSON` object (`JSON.parse`, `JSON.stringify`).

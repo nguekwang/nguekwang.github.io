@@ -1,5 +1,6 @@
 ---
 title: Exception handling
+genre: programming
 ---
 
 <aside>

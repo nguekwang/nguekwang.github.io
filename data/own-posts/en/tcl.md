@@ -1,5 +1,6 @@
 ---
 title: SQL - TCL
+genre: data
 ---
 
 Transaction Control Language

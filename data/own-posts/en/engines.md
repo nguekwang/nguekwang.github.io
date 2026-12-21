@@ -1,5 +1,6 @@
 ---
 title: Engines
+genre: web
 ---
 
 A browser runs a page with two engines working together: a rendering engine that turns HTML and CSS into pixels, and a JavaScript engine that executes the script. This directory covers both.

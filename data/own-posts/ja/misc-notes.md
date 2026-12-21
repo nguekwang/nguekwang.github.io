@@ -1,5 +1,6 @@
 ---
 title: Misc Dev Notes
+genre: computers
 ---
 
 Miscellaneous notes that don't yet warrant their own dedicated file: workflow conventions, 応用情報技術者試験 vocabulary, and assorted security/software-engineering terms.

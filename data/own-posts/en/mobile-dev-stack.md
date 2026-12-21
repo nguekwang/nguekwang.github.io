@@ -1,5 +1,6 @@
 ---
 title: Mobile App Development — Tech Stack Overview
+genre: programming
 ---
 
 This page provides a structured overview of the technology stack used in mobile app development, covering native and cross-platform approaches across iOS and Android.

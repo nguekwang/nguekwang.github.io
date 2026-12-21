@@ -1,5 +1,6 @@
 ---
 title: data-design supplement
+genre: data
 ---
 
 This post fills in the empty sections of [data-design](../data-design/). The original post is kept as it was written. The original post lists data lake, data warehouse and data mart without explaining them, and leaves Process of problem-solving, Types of problem-solving and Functional Requirements empty.

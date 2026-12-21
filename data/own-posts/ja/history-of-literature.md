@@ -1,5 +1,6 @@
 ---
 title: history-of-literature
+genre: culture
 ---
 
 ## Feature Structure

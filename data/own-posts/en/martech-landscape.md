@@ -1,5 +1,6 @@
 ---
 title: B2B MarTech Landscape
+genre: society
 ---
 
 ## Executive Summary

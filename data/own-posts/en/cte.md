@@ -1,5 +1,6 @@
 ---
 title: CTE (Common Table Expression)
+genre: data
 ---
 
 # Overview

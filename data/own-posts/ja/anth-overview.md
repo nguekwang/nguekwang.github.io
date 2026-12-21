@@ -1,5 +1,6 @@
 ---
 title: Overview (索引)
+genre: culture
 ---
 
 人文・社会科学の雑多なメモ (Notion からの書き出し)。2026-11-30 に約 245 KB の 1 ファイルを内容の区切りで 8 つに分けた。Marketing の節のうち [martech-landscape.md](../../../en/blog/martech-landscape/) と同じ段落は martech-landscape.md にだけ残した。

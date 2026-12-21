@@ -1,5 +1,6 @@
 ---
 title: npm help config
+genre: dev-tools
 ---
 
 - `npm help config`

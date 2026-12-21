@@ -1,5 +1,6 @@
 ---
 title: data-fmt
+genre: data
 ---
 
 ## dt

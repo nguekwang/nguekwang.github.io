@@ -1,5 +1,6 @@
 ---
 title: Language diversity
+genre: languages
 ---
 
 ## language-diversity/2026-10-24

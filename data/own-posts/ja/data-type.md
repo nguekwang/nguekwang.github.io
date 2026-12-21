@@ -1,5 +1,6 @@
 ---
 title: Data type -JS
+genre: programming
 ---
 
 Data Types Available in JavaScript
