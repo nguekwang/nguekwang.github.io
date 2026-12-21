@@ -1,5 +1,6 @@
 ---
 title: Languages of East Asia
+genre: languages
 ---
 
 ## ja-aki

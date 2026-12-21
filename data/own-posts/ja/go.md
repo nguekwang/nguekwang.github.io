@@ -1,5 +1,6 @@
 ---
 title: Go
+genre: programming
 ---
 
 ## Basic Code
