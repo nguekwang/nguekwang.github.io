@@ -149,6 +149,19 @@ names_back: "بازگشت به نمایه"
 # Names as written on this language's pages. Status per language: data/institutions.yaml.
 blog_h: وبلاگ
 blog_back: بازگشت به وبلاگ
+blog_genres:
+  languages: زبان‌ها
+  web: وب
+  programming: زبان‌های برنامه‌نویسی
+  dev-tools: ابزارهای توسعه
+  linux: Linux و ترمینال
+  computers: رایانه و شبکه
+  data: پایگاه داده و داده‌ها
+  ai: هوش مصنوعی
+  math: ریاضیات و علوم طبیعی
+  history: تاریخ و جغرافیا
+  society: جامعه و اقتصاد
+  culture: ادبیات و فرهنگ
 institutions:
   motomachi-hs: "دبیرستان شهری موتوماچی هیروشیما"
   osaka-u: "دانشگاه اوساکا"

@@ -149,6 +149,19 @@ names_back: "العودة إلى الصفحة الشخصية"
 # Names as written on this language's pages. Status per language: data/institutions.yaml.
 blog_h: المدونة
 blog_back: العودة إلى المدونة
+blog_genres:
+  languages: اللغات
+  web: الويب
+  programming: لغات البرمجة
+  dev-tools: أدوات التطوير
+  linux: Linux وسطر الأوامر
+  computers: الحواسيب والشبكات
+  data: قواعد البيانات والبيانات
+  ai: الذكاء الاصطناعي
+  math: الرياضيات والعلوم الطبيعية
+  history: التاريخ والجغرافيا
+  society: المجتمع والاقتصاد
+  culture: الأدب والثقافة
 institutions:
   motomachi-hs: "مدرسة موتوماتشي الثانوية البلدية في هيروشيما"
   osaka-u: "جامعة أوساكا"
