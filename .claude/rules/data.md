@@ -13,10 +13,11 @@ All page text lives here as YAML. HTML structure is in `templates/`.
 - `data/publications.yaml`: publications and theses (see below).
 - `data/institutions.yaml`: institution names per language (official or translated).
 - `data/privacy.yaml`: allow list for `tools/privacy_check.py` (see `build-and-ci.md`).
-- `data/translation.yaml`: machine translation settings: model, keys each language writes itself (`own_keys`), and terms kept as written in English (`protected_terms`) (see `writing-style.md`).
+- `data/translation.yaml`: machine translation settings: model, the languages the English own posts are translated into (`own_post_languages`), keys each language writes itself (`own_keys`), and terms kept as written in English (`protected_terms`) (see `writing-style.md`).
 - `data/ai_tools.yaml`: services that read a project's GitHub repository, and each project's public repository (see `projects.md`).
 - `data/posts/<code>/<slug>.md`: blog posts, English first (see below).
 - `data/own-posts/<code>/<slug>.md`: blog posts in one language only (see below).
+- `data/own-post-translations/<code>/<slug>.md`: machine translations of the English ones of those posts (see below).
 
 ## Every language has the same items
 
@@ -54,4 +55,5 @@ All page text lives here as YAML. HTML structure is in `templates/`.
 - Every other language has its own copy of every English post at `data/posts/<code>/<slug>.md`, machine-translated by `.github/workflows/translate.yml`, Japanese and Spanish included (the owner's choice for posts). Do not translate posts by hand. `python3 tools/build.py --check` fails when a language lacks a post or has one with no English source.
 - Each language's blog page (`/<lang>/blog/`) lists its posts newest first; each post is at `/<lang>/blog/<slug>/`. A post's date is the date its English file was first committed (from git, never written by hand).
 - Posts in one language only (the owner's choice, for the owner's study notes, published as written): `data/own-posts/<code>/<slug>.md`, same file format, not translated. Such a post is listed and built only for its own language, and its page's language menu, hreflang links and sitemap entry name only that language. This is the one exception to "every language shows the same thing". Its slug differs from every other post's (`python3 tools/build.py --check` fails otherwise), and its date is the date its file was first committed.
+- The exception to that (the owner's choice): every English post in `data/own-posts/en/` is also shown in each language of `own_post_languages` in `data/translation.yaml` (Japanese), from its translation at `data/own-post-translations/<code>/<slug>.md`, with the same address and date, and its language menu, hreflang links and sitemap entry name those languages too. `.github/workflows/translate.yml` writes the translations; do not translate them by hand. `python3 tools/build.py --check` fails when one is missing or has no English post.
 - Without any post in a language there is no blog in that language: no blog pages and no link to it on that language's profile page (no empty section).
