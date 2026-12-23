@@ -1,5 +1,5 @@
 ---
-title: Nations (索引)
+title: Nations
 genre: history
 ---
 

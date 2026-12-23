@@ -1,5 +1,5 @@
 ---
-title: overview-economics-geography-postwar
+title: postwar
 genre: society
 ---
 

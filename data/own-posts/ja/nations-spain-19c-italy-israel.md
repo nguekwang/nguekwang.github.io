@@ -1,5 +1,5 @@
 ---
-title: nations-spain-19c-italy-israel
+title: spain-19c-italy-israel
 genre: history
 ---
 

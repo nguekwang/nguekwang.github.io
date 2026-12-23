@@ -1,5 +1,5 @@
 ---
-title: nations-spain-1874-1975 の補足
+title: spain-1874-1975_2
 genre: history
 ---
 

@@ -1,5 +1,5 @@
 ---
-title: overview-international-politics-law
+title: international-politics-law
 genre: society
 ---
 

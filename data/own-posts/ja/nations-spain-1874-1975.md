@@ -1,5 +1,5 @@
 ---
-title: nations-spain-1874-1975
+title: spain-1874-1975_1
 genre: history
 ---
 

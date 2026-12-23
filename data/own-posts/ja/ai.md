@@ -1,5 +1,5 @@
 ---
-title: AI LLM Models — 一覧と整理
+title: AI models 1
 genre: ai
 ---
 

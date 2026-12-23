@@ -1,5 +1,5 @@
 ---
-title: overview-japanese-law-vietnamese-ai-game-theory
+title: japanese-law-vietnamese-ai-game-theory
 genre: society
 ---
 

@@ -1,5 +1,5 @@
 ---
-title: '[EXP]Statistics and Math'
+title: Statistics and Math
 genre: math
 ---
 

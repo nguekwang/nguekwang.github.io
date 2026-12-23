@@ -1,5 +1,5 @@
 ---
-title: Model -nlp
+title: AI models 2
 genre: ai
 ---
 
