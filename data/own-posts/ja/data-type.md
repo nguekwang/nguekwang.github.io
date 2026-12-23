@@ -268,7 +268,7 @@ Represents an error object that can be thrown or caught during runtime.
 
 # Error
 
-`Error` is the base type for exceptions. It carries a message and a stack trace, and subclasses such as `TypeError` and `RangeError` mark specific failures. Errors are raised with `throw` and caught in a `try` / `catch` block; see `../../../structure/exception-handling.md`.
+`Error` is the base type for exceptions. It carries a message and a stack trace, and subclasses such as `TypeError` and `RangeError` mark specific failures. Errors are raised with `throw` and caught in a `try` / `catch` block; see `../../../stx-identifier/exception-handling.md`.
 
 - `error-type-in-javascript.md` covers the built-in error types.
 

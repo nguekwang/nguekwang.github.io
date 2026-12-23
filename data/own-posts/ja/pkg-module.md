@@ -37,6 +37,8 @@ Do the one action from the following 3 methods.
     node main.js --input-type=module
     ```
 
+## Module system の補足
+
 [Module system](../pkg-module/) の書きかけの部分を補う記事である。元の記事は書いたときのまま残している。
 
 ## CommonJS と ES Modules のリンク先

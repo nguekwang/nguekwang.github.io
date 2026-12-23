@@ -40,6 +40,8 @@ bun install
 ```shell:Terminal
 bun create [フレームワーク名]
 
+## 金輪際npm, npxを使ってはいけない。bun, bunxを使おう の補足
+
 [金輪際npm, npxを使ってはいけない。bun, bunxを使おう](../bun-sh/) の書きかけの部分を補う記事である。元の記事は書いたときのまま残している。
 
 ## フレームワークのインストールの続き

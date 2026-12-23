@@ -865,4 +865,4 @@ Git コマンド
 用語
      gitglossary(7) を参照のこと。
 
-「環境変数」以降は [git-man-environment.md](../git-man-environment/) に分割した。
+「環境変数」以降は [git-man-environment.md](../git-man/) に分割した。

@@ -1062,4 +1062,4 @@ private
 
 # 実行時のフィールド
 
-実行時に使うフィールド（type, scripts, dependencies, devDependencies, optionalDependencies, peerDependencies, peerDependenciesMeta, bundleDependencies, workspaces, engines, override, browserslist）は [package-json-execution.md](../package-json-execution/) を参照。
+実行時に使うフィールド（type, scripts, dependencies, devDependencies, optionalDependencies, peerDependencies, peerDependenciesMeta, bundleDependencies, workspaces, engines, override, browserslist）は [package-json-execution.md](../package-json/) を参照。

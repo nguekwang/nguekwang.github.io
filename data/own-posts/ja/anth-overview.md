@@ -3,7 +3,7 @@ title: Overview (索引)
 genre: culture
 ---
 
-人文・社会科学の雑多なメモ (Notion からの書き出し)。2026-11-30 に約 245 KB の 1 ファイルを内容の区切りで 8 つに分けた。Marketing の節のうち [martech-landscape.md](../../../en/blog/martech-landscape/) と同じ段落は martech-landscape.md にだけ残した。
+人文・社会科学の雑多なメモ (Notion からの書き出し)。2026-11-30 に約 245 KB の 1 ファイルを内容の区切りで 8 つに分けた。Marketing の節のうち [martech-landscape.md](../../../ja/blog/overview-economics-marketing/) と同じ段落は martech-landscape.md にだけ残した。
 
 - [overview-economics-geography-postwar.md](../overview-economics-geography-postwar/): ミクロ・マクロ経済、会計、タイポグラフィ、地理学、満州事変と戦後の中国・日本
 - [overview-economics-marketing.md](../overview-economics-marketing/): Economics (Marketing: CCCM と One-to-One、Relevancy、DMP、オンライン広告、AI 検索への商品表示)

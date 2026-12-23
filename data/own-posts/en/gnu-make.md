@@ -789,6 +789,8 @@ target: prerequisites
 - `MAKE`
 - Built-in variables and rules
 
+## gnu-make supplement
+
 This post fills in the TODO list at the end of [gnu-make](../gnu-make/). The original post is kept as it was written. Each topic gets a short explanation and an example. Topics the original post already covers (automatic variables, `.ONESHELL`, `-n`) are given only the parts it leaves out.
 
 ## Dry run and confirmation

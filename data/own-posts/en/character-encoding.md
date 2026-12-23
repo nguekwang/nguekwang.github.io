@@ -55,6 +55,8 @@ ASCII
 
 Representation of multimedia
 
+## character-encoding supplement
+
 This post fills in the empty headings of [character-encoding](../character-encoding/). The original post is kept as it was written.
 
 ## Character set and encoding

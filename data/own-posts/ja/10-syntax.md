@@ -59,6 +59,8 @@ perspective
 perspective-origin
 <!-- backface-visibility -->
 
+## Syntax の補足
+
 [Syntax](../10-syntax/) の書きかけの部分を補う記事である。元の記事は書いたときのまま残している。元の記事は、At-rules の例を並べただけのところと、最後に transform 関連のプロパティ名を並べただけのところで止まっている。
 
 ## Style rules の各部の名前
