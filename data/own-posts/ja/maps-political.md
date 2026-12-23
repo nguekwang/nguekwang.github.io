@@ -1,5 +1,5 @@
 ---
-title: 政治地図 (画像の書き起こし)
+title: 政治地図
 genre: history
 ---
 

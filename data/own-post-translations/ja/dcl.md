@@ -1,5 +1,5 @@
 ---
-title: SQL - DCL
+title: SQL > DCL
 ---
 
 ## 概要：DCLの対象オブジェクト

@@ -1,5 +1,5 @@
 ---
-title: exp-liberal-arts-3-buero-vallejo-garcia-marquez
+title: buero-vallejo-garcia-marquez
 genre: culture
 ---
 

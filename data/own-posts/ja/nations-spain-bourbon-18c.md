@@ -1,5 +1,5 @@
 ---
-title: nations-spain-bourbon-18c
+title: spain-bourbon-18c
 genre: history
 ---
 

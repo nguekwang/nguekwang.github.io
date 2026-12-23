@@ -1,5 +1,5 @@
 ---
-title: SQL - DCL
+title: SQL > DCL
 genre: data
 ---
 

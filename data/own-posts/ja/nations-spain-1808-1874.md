@@ -1,5 +1,5 @@
 ---
-title: nations-spain-1808-1874
+title: spain-1808-1874
 genre: history
 ---
 

@@ -1,5 +1,5 @@
 ---
-title: '[Appendix] Base'
+title: Base
 genre: computers
 ---
 

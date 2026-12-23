@@ -1,5 +1,5 @@
 ---
-title: SQL - DDL
+title: SQL > DDL
 ---
 
 ## 作成

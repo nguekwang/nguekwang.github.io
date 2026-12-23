@@ -1,5 +1,5 @@
 ---
-title: SQL - TCL
+title: SQL > TCL
 genre: data
 ---
 

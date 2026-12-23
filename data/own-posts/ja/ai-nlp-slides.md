@@ -1,5 +1,5 @@
 ---
-title: AI・自然言語処理 (画像の書き起こし)
+title: AI・自然言語処理
 genre: ai
 ---
 

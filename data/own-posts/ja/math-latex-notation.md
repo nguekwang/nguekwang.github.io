@@ -1,5 +1,5 @@
 ---
-title: 数式の LaTeX 記法 (画像の書き起こし)
+title: 数式の LaTeX 記法
 genre: math
 ---
 

@@ -1,5 +1,5 @@
 ---
-title: overview-sociology-airports-japan
+title: airports-japan
 genre: society
 ---
 

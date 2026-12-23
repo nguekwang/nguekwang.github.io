@@ -1,5 +1,5 @@
 ---
-title: 物理と化学 (画像の書き起こし)
+title: 物理と化学
 genre: math
 ---
 

@@ -1,5 +1,5 @@
 ---
-title: SQL - DML
+title: SQL > DML
 genre: data
 ---
 

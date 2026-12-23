@@ -1,5 +1,5 @@
 ---
-title: SQL - DML
+title: SQL > DML
 ---
 
 ## 記法
@@ -40,7 +40,7 @@ title: SQL - DML
 ORDER BY {column} {DESC|ASC}
 ```
 
-### 集約関数とGROUP BY
+### 集約関数 + GROUP BY
 ```sql
 SELECT {columns}, COUNT(*)
 FROM {table}
@@ -76,7 +76,7 @@ GROUP BY {columns}
 | 2 | `JOIN` | 結合するテーブルを指定する |
 | 3 | `ON`, `USING` | 結合条件を指定する |
 | 4 | `WHERE` | 行を絞り込む |
-| 5 | `GROUP BY`／集約関数 | 集約単位を定義する／レコードの粒度を変更する |
+| 5 | `GROUP BY` / 集約関数 | 集約単位を定義する / レコードの粒度を変更する |
 | 6 | `HAVING` | レコードの粒度を変更した後に行を絞り込む |
 | 7 | `SELECT` | 列を選択する |
 | 8 | `ORDER BY` | 並べ替える |
@@ -139,10 +139,10 @@ LEFT JOIN B ON A.id = B.id;
 | JOINの種類 | 返す行 | ON条件の要否 |
 |---|---|---|
 | INNER JOIN | **両方**のテーブルで一致する行 | 必要 |
-| LEFT JOIN | 左側のすべての行＋一致した右側の行（不一致はNULL） | 必要 |
-| RIGHT JOIN | 右側のすべての行＋一致した左側の行（不一致はNULL） | 必要 |
+| LEFT JOIN | 左側のすべての行 + 一致した右側の行（不一致はNULL） | 必要 |
+| RIGHT JOIN | 右側のすべての行 + 一致した左側の行（不一致はNULL） | 必要 |
 | FULL OUTER JOIN | 両テーブルのすべての行（いずれの側でも不一致はNULL） | 必要 |
-| CROSS JOIN | 直積（すべての行xすべての行） | 不要 |
+| CROSS JOIN | 直積（すべての行 x すべての行） | 不要 |
 | SELF JOIN | テーブルをそれ自身と結合する（別名が必要）。任意のJOINの種類で実装され、一般には`LEFT JOIN`（不一致行を含む）または`INNER JOIN`（一致行のみ）を用いる。 | 必要 |
 
 `JOIN`は、2つ以上のテーブルの行を、それらの間の関連する列に基づいて結合する。これは、リレーショナルデータベースにおいて複数のテーブルにまたがるデータを照会する主要な方法である。
@@ -181,7 +181,7 @@ SELECT {column}, {column}, ... FROM {table}
 
 ## ウィンドウ関数
 
-ウィンドウ関数＝現在の行に関連する行の集合にわたって値を計算するが、**行ごとに**1つの値を返す（行を集約しない）。
+ウィンドウ関数 = 現在の行に関連する行の集合にわたって値を計算するが、**行ごとに**1つの値を返す（行を集約しない）。
 
 使用可能な場所：`SELECT`、`ORDER BY`のみ。`WHERE`、`HAVING`、`GROUP BY`では使用できない。ウィンドウの結果で絞り込むには、サブクエリまたはCTEで囲む。
 
@@ -223,7 +223,7 @@ RANK() OVER (ORDER BY salary_int DESC)
 | `FIRST_VALUE`, `LAST_VALUE` | 任意（ないと無意味） |
 | ウィンドウ関数としての`SUM`, `COUNT`, `AVG` | 任意 |
 
-#### フレーム句（ROWS／RANGE）
+#### フレーム句（ROWS / RANGE）
 
 現在の行を基準として、どの行をウィンドウに含めるかを定義する。`ORDER BY`がある場合にのみ意味を持つ。
 
@@ -253,7 +253,7 @@ AVG(price_int) OVER (ORDER BY date_date ROWS BETWEEN 1 PRECEDING AND 1 FOLLOWING
 
 | | スカラー | 集約 | ウィンドウ |
 |---|---|---|---|
-| 参照範囲 | 1行 | N行->1グループ | N行（ウィンドウ） |
+| 参照範囲 | 1行 | N行 -> 1グループ | N行（ウィンドウ） |
 | 行を集約するか | いいえ | はい | いいえ |
 | 戻り値 | 入力行ごとに1つの値 | グループごとに1つの値 | 入力行ごとに1つの値 |
 | 必要なもの | — | `GROUP BY`または`SELECT`単独 | `OVER (...)` |
@@ -335,7 +335,7 @@ COALESCE(discount, 0)
 ```
 
 ### スカラー関数 
-スカラー関数＝1つ（または複数）の値を受け取り、1つの値を返す（1行ずつ処理する）。
+スカラー関数 = 1つ（または複数）の値を受け取り、1つの値を返す（1行ずつ処理する）。
 
 列名（式）が有効な場所であればどこでも使用できる：`SELECT`、`WHERE`、`ON`、`GROUP BY`、`HAVING`、`ORDER BY`、`VALUES`、`SET`。
 
@@ -406,6 +406,6 @@ CAST('42' AS INT)
 CAST(42 AS VARCHAR)
 -- `42`'42'
 
-## Logic
+## 論理
 - `IN({predicate})`
 - `

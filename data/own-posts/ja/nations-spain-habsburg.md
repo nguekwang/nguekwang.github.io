@@ -1,5 +1,5 @@
 ---
-title: nations-spain-habsburg
+title: spain-habsburg
 genre: history
 ---
 
