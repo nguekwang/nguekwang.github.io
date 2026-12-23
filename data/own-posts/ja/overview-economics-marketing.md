@@ -1,5 +1,5 @@
 ---
-title: overview-economics-marketing
+title: marketing
 genre: society
 ---
 

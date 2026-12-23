@@ -1,5 +1,5 @@
 ---
-title: AI LLM Models — 一覧と整理
+title: AI models 1
 genre: ai
 ---
 
@@ -825,7 +825,7 @@ Deep learningはこのブームの時に既に生まれていた。Expert system
     - Reduction in routine clerical work
     - Emphasis on continuous learning and skill development
 
-## Model -nlp
+## AI models 2
 
 <aside>
  言語モデル（系列変換モデル）は兎に角、生成確率を計算するだけ！
@@ -1090,7 +1090,7 @@ if (found) {
 ```
 # Hash Search
 
-## AI・自然言語処理 (画像の書き起こし)
+## AI・自然言語処理
 
 ## AI、機械学習、深層学習の関係 (インフォグラフィック) (`ai.md`)
 

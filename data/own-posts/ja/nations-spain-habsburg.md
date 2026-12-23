@@ -1,5 +1,5 @@
 ---
-title: nations-spain-habsburg
+title: spain-habsburg
 genre: history
 ---
 
@@ -762,7 +762,7 @@ genre: history
                 フランドルはマリア・テレサのものだ。
                 
 
-## スペイン史講義: ハプスブルク朝から王位継承戦争まで (画像の書き起こし)
+## スペイン史講義: ハプスブルク朝から王位継承戦争まで
 
 ## `iberian-history.md`
 
@@ -1555,7 +1555,7 @@ LA GUERRA DE SUCESIÓN
 
 > ウィンドウのタイトルバー:「概論3 王位継承戦争と国家の再編成」
 
-## nations-spain-bourbon-18c
+## spain-bourbon-18c
 
 > `nations.md` の分割: スペイン: ブルボン朝 (1700-1808)。索引は [nations.md](../nations/)。
 
@@ -2101,7 +2101,7 @@ LA GUERRA DE SUCESIÓN
         | 1808.5 | 国王としての全権放棄(バイヨンヌの王冠放棄(la abdicacion de Bayona)) |
         |  | ナポレオン軍に包囲された宮廷の機能が停止。 |
 
-## スペイン史講義: カルロス3世から第二共和政まで (画像の書き起こし)
+## スペイン史講義: カルロス3世から第二共和政まで
 
 ## 概論4 カルロス3世の啓蒙改革: パリ条約 (1763) (`image-8.md`)
 
@@ -2478,7 +2478,7 @@ LA GUERRA DE SUCESIÓN
 - 「十月闘争」の余波
   - カタルーニャの政治運動が活性化: ジェネラリタートが独立国の樹立を宣言 -> 鎮圧
 
-## nations-spain-1808-1874
+## spain-1808-1874
 
 > `nations.md` の分割: スペイン: ボナパルテ朝、ブルボン朝復位、サボイア朝、第一共和政 (1808-1874)。索引は [nations.md](../nations/)。
 
@@ -2940,7 +2940,7 @@ LA GUERRA DE SUCESIÓN
             検閲の実施
             
 
-## nations-spain-19c-italy-israel
+## spain-19c-italy-israel
 
 > `nations.md` の分割: スペイン 19 世紀、ブルボン朝の復古、インド、イラン、イスラエル、イタリア。索引は [nations.md](../nations/)。
 

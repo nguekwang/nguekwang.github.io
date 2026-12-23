@@ -1,5 +1,5 @@
 ---
-title: exp-liberal-arts-2-lorca-cortazar-velazquez
+title: lorca-cortazar-velazquez
 genre: culture
 ---
 

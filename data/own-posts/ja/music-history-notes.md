@@ -1,5 +1,5 @@
 ---
-title: 音楽史の手書きノート (画像の書き起こし)
+title: 音楽史
 genre: culture
 ---
 

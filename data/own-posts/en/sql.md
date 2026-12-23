@@ -24,7 +24,7 @@ The dependency flows in one direction: DDL must exist before DML has anything to
 | TCL | Transaction Control Language | Commit or roll back DML changes as atomic units | DML |
 | DCL | Data Control Language | Grant and revoke execution rights across all layers | — (governs all) |
 
-## SQL - DDL
+## SQL > DDL
 
 ## Create
 
@@ -230,7 +230,7 @@ DROP TABLE IF EXISTS users;
 DROP VIEW IF EXISTS active_users;
 ```
 
-## SQL - DML
+## SQL > DML
 
 ## Notation
 
@@ -640,7 +640,7 @@ CAST(42 AS VARCHAR)
 - `IN({predicate})`
 - `
 
-## SQL - DCL
+## SQL > DCL
 
 ## Overview — DCL Target Objects
 
@@ -777,7 +777,7 @@ REVOKE INSERT ON users FROM analyst;
 DROP USER IF EXISTS analyst;
 ```
 
-## SQL - TCL
+## SQL > TCL
 
 Transaction Control Language
 

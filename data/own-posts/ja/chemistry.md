@@ -265,7 +265,7 @@ Potassium Hydroxide
 ## Macromolecule (Polymer)
 - 分子量が1万を超える巨大な分子を高分子という。
 
-## 物理と化学 (画像の書き起こし)
+## 物理と化学
 
 ## 図29 音源が移動する場合 (物理の教科書) (`doppler-effect-image.md`)
 

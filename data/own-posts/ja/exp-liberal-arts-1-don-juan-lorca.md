@@ -1,5 +1,5 @@
 ---
-title: exp-liberal-arts-1-don-juan-lorca
+title: don-juan-lorca
 genre: culture
 ---
 
