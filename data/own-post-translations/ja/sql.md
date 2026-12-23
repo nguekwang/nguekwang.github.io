@@ -23,7 +23,7 @@ SQLは四つの下位言語に分けられ、それぞれが固有の役割を�
 | TCL | トランザクション制御言語（Transaction Control Language） | DMLによる変更を不可分の単位としてコミットまたはロールバックする | DML |
 | DCL | データ制御言語（Data Control Language） | すべての層にわたって実行権限を付与・取り消しする | —（すべてを統制） |
 
-## SQL - DDL
+## SQL > DDL
 
 ## 作成
 
@@ -229,7 +229,7 @@ DROP TABLE IF EXISTS users;
 DROP VIEW IF EXISTS active_users;
 ```
 
-## SQL - DML
+## SQL > DML
 
 ## 表記
 
@@ -639,7 +639,7 @@ CAST(42 AS VARCHAR)
 - `IN({predicate})`
 - `
 
-## SQL - DCL
+## SQL > DCL
 
 ## 概要：DCLの対象オブジェクト
 
@@ -776,7 +776,7 @@ REVOKE INSERT ON users FROM analyst;
 DROP USER IF EXISTS analyst;
 ```
 
-## SQL - TCL
+## SQL > TCL
 
 トランザクション制御言語（Transaction Control Language）
 
