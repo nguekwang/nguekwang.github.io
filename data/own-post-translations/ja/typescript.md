@@ -52,10 +52,7 @@ title: TypeScript
 
 - 関数
     
-    <aside>
-     TSでは、入出力の型を指定できる。
-    
-    </aside>
+    > TSでは、入出力の型を指定できる。
     
     **入力（パラメーター）**
     
@@ -75,10 +72,7 @@ title: TypeScript
     }
     ```
     
-    <aside>
-    <img src="/icons/computer-chip_lightgray.svg" alt="/icons/computer-chip_lightgray.svg" width="40px" /> TypeScriptは`return`文に基づいて関数の戻り値の型を推論するため、通常、戻り値の型注釈は必要ない。
-    
-    </aside>
+    > TypeScriptは`return`文に基づいて関数の戻り値の型を推論するため、通常、戻り値の型注釈は必要ない。
     
     ### そもそもJSの関数の種類がよくわかっていない
     
