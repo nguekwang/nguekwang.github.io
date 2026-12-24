@@ -728,17 +728,14 @@ Ký tự Trung Quốc
 
 青銅器時代中期
 
-<aside>
-📖 【英語極め】
-文字化けgarbling
-文字盤a dial
-文字フォントa font
-字面ではOn the surface
-文字多重放送captioning; teletext(broadcasting)
-文字コードa character code
-手書きで handwriting
-
-</aside>
+> 📖 【英語極め】
+> 文字化けgarbling
+> 文字盤a dial
+> 文字フォントa font
+> 字面ではOn the surface
+> 文字多重放送captioning; teletext(broadcasting)
+> 文字コードa character code
+> 手書きで handwriting
 
 in capital [small] letters/ in uppercase [lowercase] letters
 
@@ -764,10 +761,7 @@ a pictograph; a pictorial symbol; a hieroglyph; an emoticon
 
 **エジプト文字**
 
-<aside>
-📖 〈提案〉みんなでルールを共有しているかどうか
-
-</aside>
+> 📖 〈提案〉みんなでルールを共有しているかどうか
 
 以下は「絵文字」とされるが、すでに文字としての態をなしているから、それをもって絵文字ということはできない。厳密に言えば絵文字という言葉自体矛盾している。
 
@@ -782,11 +776,8 @@ a pictograph; a pictorial symbol; a hieroglyph; an emoticon
 
 #### ペトログラフ/ペトログラフ
 
-<aside>
-📖 【英語極め】
-**martyr: 殉教者・殉職者**
-
-</aside>
+> 📖 【英語極め】
+> **martyr: 殉教者・殉職者**
 
 文字は、定住社会で発達しやすい。
 
@@ -798,18 +789,15 @@ a pictograph; a pictorial symbol; a hieroglyph; an emoticon
 
 - 中国の漢字
 
-<aside>
-📖 MasteringEnglish
-
-nascent新生の
-
-preeminent抜群の
-
-exert力を発揮する
-
-usurp (王座などを)奪う
-
-</aside>
+> 📖 MasteringEnglish
+>
+> nascent新生の
+>
+> preeminent抜群の
+>
+> exert力を発揮する
+>
+> usurp (王座などを)奪う
 
 
 | -586 | エルサレムはバビロニア人に占領され、第一神殿が破壊され、何万ものユダヤ人がユーフラテス川沿岸に移住されられた。その間、アラム語+アラム文字も習得した。 |
@@ -852,10 +840,7 @@ Ugaritic Phonecian
 
 - 理論的な枠組み
     
-    <aside>
-    📖 これまで述べられてきた、文字についての考え方
-    
-    </aside>
+    > 📖 これまで述べられてきた、文字についての考え方
     
     話しては消えてゆく話し言葉・それを残しておく書字体との間の関連
     
@@ -896,13 +881,10 @@ Ugaritic Phonecian
     
     - 消えやすい仕組み（身振り言語）
         
-        <aside>
-        📖
-        
-        [MasteringEnglish]
-        language
-        
-        </aside>
+        > 📖
+        >
+        > [MasteringEnglish]
+        > language
         
         - Spoken languages
         - Gesture
@@ -922,12 +904,8 @@ Ugaritic Phonecian
 
 ## メソポタミアの楔形文字の原型
 
-<aside>
-📖 masteringEnglish
-stratigraphy
-
-
-</aside>
+> 📖 masteringEnglish
+> stratigraphy
 
  
 

@@ -121,7 +121,7 @@ PC Chrome-> アドレスバー右端に「インストール」アイコン（�
  自作アプリに出させるには
 1. サイトを HTTPS で公開する（例: GitHub Pages, Vercel, Netlify）。
 
-2. manifest.json を作って <link rel="manifest" href="/manifest.json"> を <head> に追加。
+2. manifest.json を作って `<link rel="manifest" href="/manifest.json">` を `<head>` に追加。
 
 3. Service Worker を navigator.serviceWorker.register('/sw.js') で登録。
 

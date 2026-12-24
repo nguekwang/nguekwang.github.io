@@ -39,41 +39,29 @@ Set which meets 1.1, is **Semigroup**.
 
 ---
 
-<aside>
-Def: **Unit** is the e. If **Unit** exists, the condition is met.
-
-</aside>
+> Def: **Unit** is the e. If **Unit** exists, the condition is met.
 
 $$
 \exists{}e\in{}G,\forall{}a\in{}G,ae=ea=a
 $$
 
-<aside>
-Set which meets 1.1, 1.2 is **Monoid**.
-
-- Ex.
-</aside>
+> Set which meets 1.1, 1.2 is **Monoid**.
+>
+> - Ex.
 
 ## 1.3 Group
 
 ---
 
-<aside>
-Def: **Inverse** is the $a^{-1}$.
-
-</aside>
+> Def: **Inverse** is the $a^{-1}$.
 
 $$
 \forall{}a\in{}G,\exists{}a^{-1}\in{}G,aa^{-1}=a^{-1}a=e
 $$
 
-<aside>
-Set which meets 1.1, 1.2, 1.3 is **Group**.
-
-- Ex.
-    
-    
-</aside>
+> Set which meets 1.1, 1.2, 1.3 is **Group**.
+>
+> - Ex.
 
 ## 1.4 Commutative group(Abelian group, Additive group)
 
@@ -83,10 +71,7 @@ $$
 a,b\in{}G\Longrightarrow{}ab=ba
 $$
 
-<aside>
-Set which meets 1.1, 1.2, 1.3, 1.4  is **Commutative group**.
-
-</aside>
+> Set which meets 1.1, 1.2, 1.3, 1.4  is **Commutative group**.
 
 - Ex.
     
@@ -107,10 +92,7 @@ Set which meets 1.1, 1.2, 1.3, 1.4  is **Commutative group**.
 
 [代数系](https://informatics.sist.ac.jp/suganuma/kougi/other_lecture/SE/math/algebraic/algebraic.htm)
 
-<aside>
- 群、環、体…は、ある性質を持った集合。どんどん制限するルールが高くなる、イメージ？
-
-</aside>
+>  群、環、体…は、ある性質を持った集合。どんどん制限するルールが高くなる、イメージ？
 
 
 
@@ -366,10 +348,7 @@ $$
 
 ### Direct product
 
-<aside>
- 2つの集合のdirect productは、互いの集合同士を全て結んだその矢印たちの集合。
-
-</aside>
+>  2つの集合のdirect productは、互いの集合同士を全て結んだその矢印たちの集合。
 
 $$
 A \times B \stackrel{\rm{def}}{=} \{ (a, b) \mid a \in A \text{ and } b \in B \}
@@ -438,10 +417,7 @@ A は B に含まれる，または B は A を含む。
 
 これを抽象化すると、距離のある空間**距離空間**の概念が得られる。
 
-<aside>
- 空間->集合と関数 ということ？？
-
-</aside>
+>  空間->集合と関数 ということ？？
 
 Def. 
 

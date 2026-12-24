@@ -57,7 +57,7 @@ transform-box
 
 perspective
 perspective-origin
-<!-- backface-visibility -->
+backface-visibility
 
 ## Syntax の補足
 

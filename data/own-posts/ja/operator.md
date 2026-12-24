@@ -691,14 +691,9 @@ Take boolean as operand.
 2. Truthy valueがあったらその時点で処理を終了し、そのvalueを返す
 3. 最後までtruthyがなかった場合は最後のoperandを返す。
 
-<aside>
-
-
-つまり、返された値がtruthyだったらtrue、falsyだったらfalse。
-
-`Boolean()`を使って明確に`true`か`false`か表示することもできる。
-
-</aside>
+> つまり、返された値がtruthyだったらtrue、falsyだったらfalse。
+>
+> `Boolean()`を使って明確に`true`か`false`か表示することもできる。
 
 ### Comma
 

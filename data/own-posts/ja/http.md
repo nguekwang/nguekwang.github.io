@@ -7,10 +7,7 @@ genre: web
 
 # IP_adress in Cache? or DNS(Domain Name System)
 
-<aside>
-**Domain(for human) <-> IP_adress(for computer)**
-
-</aside>
+> **Domain(for human) <-> IP_adress(for computer)**
 
 https: 443
 

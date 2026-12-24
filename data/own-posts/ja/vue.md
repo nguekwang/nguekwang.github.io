@@ -184,8 +184,8 @@ Official Plugins
 アプリケーションの状態
 #### 7.4 Vuexの思想
 - Store 
-状態を保持する
-<br>常の
+状態を保持する\
+常の
 ```js
 import Vue from 'vue'
 import Vuex from 'vuex'

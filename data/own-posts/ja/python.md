@@ -7,12 +7,9 @@ genre: programming
 
 ### In terminal
 
-<aside>
-💡 Imagine you will create on local directory called `dir`.
-
-This docs explain all thing to start with django development.
-
-</aside>
+> 💡 Imagine you will create on local directory called `dir`.
+>
+> This docs explain all thing to start with django development.
 
 ```bash
 # 1. go into `dir`
@@ -36,10 +33,7 @@ python3 manage.py startapp <your app name>
 
 `![Untitled](https://prod-files-secure.s3.us-west-2.amazonaws.com/d36be01f-c315-4c3e-890b-9b2043984cc4/95a5d3ad-66b3-4a68-a8cf-529acea8f8c8/Untitled.png)`
 
-<aside>
-💡 # 5. add <app_ofyours> to `INSTALLED_APPS` @settings.py and do other settings
-
-</aside>
+> 💡 # 5. add <app_ofyours> to `INSTALLED_APPS` @settings.py and do other settings
 
 ```python
 python3 manage.py makemigrations
@@ -765,14 +759,11 @@ sumsq
     [**openpyxl**](https://openpyxl.readthedocs.io/en/stable/index.html#)
     
 
-<aside>
-🔒 **import**
-
-1.workbook > 2.worksheet > 3.cell
-
-**save**
-
-</aside>
+> 🔒 **import**
+>
+> 1.workbook > 2.worksheet > 3.cell
+>
+> **save**
 
 ### install
 
@@ -868,10 +859,7 @@ ws3 = wb["New Title"]
 > add delete cell
 > 
 
-<aside>
-🔒 本命はこれ。特に、excelとlistの変換がメイン。
-
-</aside>
+> 🔒 本命はこれ。特に、excelとlistの変換がメイン。
 
 access to single cell
 
@@ -956,12 +944,9 @@ for row in ws.iter_rows(min_row=1, max_col=3, max_row=2, values_only=True):
     ```
     
 
-<aside>
-<img src="https://www.notion.so/icons/computer-chip_lightgray.svg" alt="https://www.notion.so/icons/computer-chip_lightgray.svg" width="40px" /> The left represents the name
-
-The right represents the ".add()" process.
-
-</aside>
+> ![https://www.notion.so/icons/computer-chip_lightgray.svg](https://www.notion.so/icons/computer-chip_lightgray.svg) The left represents the name
+>
+> The right represents the ".add()" process.
 
 - **misc1(philo,feat_sup,new_feat/rel,—,com_guid, )**
     - Philosophy
@@ -1603,10 +1588,7 @@ c(c++), ts, :c#
 - add
 - pick up
 
-<aside>
- 【鉄則】情報工学において、数の数え方は0,1,2,3,4,…
-
-</aside>
+>  【鉄則】情報工学において、数の数え方は0,1,2,3,4,…
 
 ```python
 ### 1.1 define a new list

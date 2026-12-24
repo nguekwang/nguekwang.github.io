@@ -101,16 +101,11 @@ This section is dedicated to
     - the [ECMAScript Language Specification](https://tc39.es/ecma262/) (ECMA-262)
     - the [ECMAScript Internationalization API specification](https://tc39.es/ecma402/) (ECMA-402)
     
-    <aside>
-    
-    
-    As soon as one browser implements a feature, we try to document it. 
-    
-    This means that cases where some [proposals for new ECMAScript features](https://github.com/tc39/proposals) have already been implemented in browsers, documentation and examples in MDN articles may use some of those new features.
-    
-    Most of the time, this happens between the [stages](https://tc39.es/process-document/) 3 and 4, and is usually before the spec is officially published.
-    
-    </aside>
+    > As soon as one browser implements a feature, we try to document it.
+    >
+    > This means that cases where some [proposals for new ECMAScript features](https://github.com/tc39/proposals) have already been implemented in browsers, documentation and examples in MDN articles may use some of those new features.
+    >
+    > Most of the time, this happens between the [stages](https://tc39.es/process-document/) 3 and 4, and is usually before the spec is officially published.
     
 - Do not confuse JavaScript with the [Java programming language](https://en.wikipedia.org/wiki/Java_(programming_language))
     

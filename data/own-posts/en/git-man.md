@@ -162,7 +162,7 @@ For defining command aliases, see git-config(1) and look for descriptions of ali
      For installing custom "git" subcommands, see the description for the  PATH  envi‐
      ronment variable in this manual.
 
-<details markdown='1'><summary><h2>HIGH-LEVEL COMMANDS (PORCELAIN)</h2></summary>
+## HIGH-LEVEL COMMANDS (PORCELAIN)
      We separate the porcelain commands into the main commands and some ancillary user utilities.
 
    Main porcelain commands
@@ -441,7 +441,6 @@ For defining command aliases, see git-config(1) and look for descriptions of ali
          changes the commit history.
 
          git reset can also be used to restore the index, overlapping with git restore.
-</details>
 
 ## LOW-LEVEL COMMANDS (PLUMBING)
      Although Git includes its own porcelain layer, its low-level commands are sufficient to support development of alternative porcelains. Developers of such porcelains might start by reading about git-update-index(1) and git-read-tree(1).

@@ -78,7 +78,6 @@ genre: web
 ### ファイル
 ```html:index.html
     <input type="file"></input> <!--  -->
-```
     <input type="reset"></input> <!-- -->
     <input type="button"></input> <!-- -->
     <input type="hidden"></input> <!-- -->

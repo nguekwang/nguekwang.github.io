@@ -6239,9 +6239,7 @@ It will ignore SIGHUP and keep running even if you close the terminal.
 Process Scheduler
 ジョブ（人間から見た処理）管理はカーネルの機能の一つ。
 ```
-<aside>
-💡 ジョブ管理は、概念の問題なので、簡単。
-</aside>
+> 💡 ジョブ管理は、概念の問題なので、簡単。
 - バッチ処理（至極当然の話）
     
     複数のジョブを登録しておく。空き時間をつくらず次々と働かせる

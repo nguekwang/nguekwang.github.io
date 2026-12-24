@@ -529,10 +529,7 @@ w, ts, tʃ
 
 ##### Vowels
 
-<aside>
-<img src="https://www.notion.so/icons/light-bulb_lightgray.svg" alt="https://www.notion.so/icons/light-bulb_lightgray.svg" width="40px" /> メキシコ諸語の母音体系は以下の3種類に大別される
-
-</aside>
+> ![https://www.notion.so/icons/light-bulb_lightgray.svg](https://www.notion.so/icons/light-bulb_lightgray.svg) メキシコ諸語の母音体系は以下の3種類に大別される
 
 1. 5より少ない
     1. /i, u, a/
@@ -568,25 +565,13 @@ w, ts, tʃ
 
 ## Mexico Anthem -yt
 
-<aside>
-🎶 Mexicanos, al grito de guerra
+> 🎶 Mexicanos, al grito de guerra
 
-</aside>
+> 🎶 el acero aprestad y el bridón.
 
-<aside>
-🎶 el acero aprestad y el bridón.
+> 🎶 𝄆 Y retiemble en sus centros la Tierra,
 
-</aside>
-
-<aside>
-🎶 𝄆 Y retiemble en sus centros la Tierra,
-
-</aside>
-
-<aside>
-🎶 al sonoro rugir del cañón. 𝄇
-
-</aside>
+> 🎶 al sonoro rugir del cañón. 𝄇
 
 **I**
 

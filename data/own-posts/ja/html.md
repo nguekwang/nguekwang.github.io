@@ -38,19 +38,19 @@ Asign class to every tag which is shown on the production env because they are a
 
 ### `<head></head>`
 
-<title></title>
+`<title></title>`
 
 Webサイト・Webページのタイトルを指定する
 
-<meta></meta>
+`<meta></meta>`
 
 descriptionやcanonicalなどSEO的な目的で使用される
 
-<link></link>
+`<link></link>`
 
 CSSファイルやアイコンフォントなど外部にあるファイルを読み込む
 
-<script></script>
+`<script></script>`
 
 Javascriptファイルを読み込む
 
@@ -80,12 +80,9 @@ Javascriptファイルを読み込む
         id=”…”を含む
         
     
-    <aside>
-    `<div>`、`<span>`、`<img>`など、さまざまな要素を入れることができます。`<label>`に囲まれた部分がクリック可能領域になります。
+    > `<div>`、`<span>`、`<img>`など、さまざまな要素を入れることができます。`<label>`に囲まれた部分がクリック可能領域になります。
     
-    </aside>
-    
-    - <input type=”…” name=”…” id=”…”></input>
+    - `<input type=”…” name=”…” id=”…”></input>`
         - `type`
             
             送信するファイルを選択する。
@@ -156,11 +153,11 @@ Javascriptファイルを読み込む
         - `name`
         - `id="..."`
             
-            <label for=”…”></label>と組み合わせるために使う
+            `<label for=”…”></label>`と組み合わせるために使う
             
-    - <button></button> or <input type="button">
+    - `<button></button>` or `<input type="button">`
         
-        <button></button> can include daughter element while <input type=”input”> cannot.
+        `<button></button>` can include daughter element while `<input type=”input”>` cannot.
         
     - `<label>`の中に入れては行けないもの
         - `<a>` and `<button>`
@@ -173,7 +170,7 @@ Javascriptファイルを読み込む
             
         - `<label>`
             
-            <label></label>は入れ子にできない。
+            `<label></label>`は入れ子にできない。
             
 - `<div></div>`
     
@@ -181,10 +178,7 @@ Javascriptファイルを読み込む
     
     a division or a section in an HTML document.
     
-    <aside>
-     By default, browsers always place a line break before and after the `<div>` element.
-    
-    </aside>
+    >  By default, browsers always place a line break before and after the `<div>` element.
 
 ---
 
@@ -333,7 +327,7 @@ Webページの名前を書きます。
 ```
 今僕が編集しているZennのページのタブはこのようになっています。
 #### `<style></style>`
-<!-- 実は、`<style></style>`に挟まれた境界で、CSSを書くことができます。 -->
+実は、`<style></style>`に挟まれた境界で、CSSを書くことができます。
 #### `<base>`
 ```html:index.html
 <head>
@@ -422,8 +416,6 @@ layout: '@layout/Layout.astro'
     <nav>
     </nav>
 
-    <aside>
-    </aside>
 
     <address>
     </address>
