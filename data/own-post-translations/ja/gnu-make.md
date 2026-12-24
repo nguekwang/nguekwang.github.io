@@ -787,3 +787,176 @@ target: prerequisites
 - `flavor`
 - `MAKE`
 - 組み込み変数と組み込みルール
+
+## gnu-make補遺
+
+本稿は、[gnu-make](../gnu-make/)の末尾にあるTODOリストを補うものである。元の記事は書かれたときのまま残してある。各項目には短い説明と例を付す。元の記事ですでに扱っている項目（自動変数、`.ONESHELL`、`-n`）については、元の記事で扱っていない部分のみを記す。
+
+## ドライランと確認
+
+- `make -n`（`--just-print`）は、レシピを実行せずに表示する。
+- `make -q`（`--question`）は何も実行せず、ターゲットが最新であれば終了ステータス0、そうでなければ1で終了する。
+- `+`で始まる行、または`$(MAKE)`を含む行は、`-n`の下でも実行される。これにより、再帰的なmakeが何を行うかを表示できる。
+- Makeには、組み込みのyes/no確認プロンプトはない。レシピからシェルを用いて尋ねることはできる。
+
+```make
+clean:
+	@read -p "Delete build/? [y/N] " ans && [ "$$ans" = y ] && rm -rf build
+```
+
+## ルールの種類
+
+| 種類 | 内容 | 例 |
+| --- | --- | --- |
+| 明示ルール | ターゲットファイルを直接指定する | `app: main.o util.o` |
+| パターンルール | `%`を含むターゲットで、任意の語幹に一致する | `%.o: %.c` |
+| 静的パターンルール | 列挙したターゲットの集合に限定したパターンルール | `$(OBJS): %.o: %.c` |
+| 暗黙ルール | makeがあらかじめ知っているルールで、ルールが書かれていない場合に用いられる | `$(CC)`による`.c`から`.o`への変換 |
+
+```make
+OBJS := main.o util.o
+
+# Static pattern rule: only main.o and util.o use this recipe
+$(OBJS): %.o: %.c
+	$(CC) $(CFLAGS) -c $< -o $@
+```
+
+## 複数ターゲット
+
+通常のコロンを用いた`a b: c`は、レシピを共有する二つの独立したルールを意味する。すなわち、レシピはターゲットごとに1回ずつ実行される場合がある。GNU Make 4.3以降では、`a b &: c`（グループ化ターゲット）は、レシピを1回実行すれば両方のファイルが作られることを意味する。
+
+```make
+parser.c parser.h &: parser.y
+	bison -d -o parser.c parser.y
+```
+
+## 順序のみの前提条件
+
+`|`の後に置いた前提条件は先にビルドされるが、そのタイムスタンプが新しくても、ターゲットは古いとみなされない。よくある用途は出力ディレクトリである。ディレクトリのタイムスタンプは、ファイルが追加されるたびに変わるためである。
+
+```make
+build/app.o: app.c | build
+	$(CC) -c $< -o $@
+
+build:
+	mkdir -p $@
+```
+
+## ワイルドカード
+
+`*.c`などのワイルドカードは、ターゲットと前提条件では展開されるが、変数定義では展開されない。変数定義では`wildcard`関数を使用する。
+
+```make
+SRCS := $(wildcard src/*.c)
+OBJS := $(SRCS:.c=.o)
+```
+
+## 元の記事にない自動変数
+
+| 変数 | 値 |
+| --- | --- |
+| `$*` | `%`が一致した語幹 |
+| `$?` | ターゲットより新しい前提条件 |
+| `$\|` | 順序のみの前提条件 |
+| `$(@D)`と`$(@F)` | `$@`のディレクトリ部分とファイル部分 |
+
+## 変数の種類
+
+| 演算子 | 種類 | 右辺が展開される時点 |
+| --- | --- | --- |
+| `=` | 再帰展開 | 変数が使用されるたび |
+| `:=`または`::=` | 単純展開 | 定義時に1回 |
+| `?=` | 条件付き | 未設定の場合にのみ設定する |
+| `+=` | 追加 | 変数がすでに持つ種類を保つ |
+| `!=` | シェル | 右辺をシェルで1回実行する |
+
+```make
+A = $(B)
+B = later
+C := $(B)
+B = changed
+# $(A) is "changed", $(C) is "later"
+```
+
+## 変数の由来
+
+- 環境変数：makeの環境にあるすべての変数はmake変数になる。makefile内の定義はこれを上書きする。ただし、`make -e`を使用した場合を除く。
+- コマンドライン変数：`make CFLAGS=-O2`は、makefile内の通常の定義をすべて上書きする。これに優先するのは、makefile内の`override`ディレクティブのみである。
+- `export VAR`は、make変数をレシピの環境およびサブmakeに渡す。
+
+## originとflavor
+
+`$(origin VAR)`は、変数の由来を示す。値は`undefined`、`default`、`environment`、`environment override`、`file`、`command line`、`override`、`automatic`のいずれかである。`$(flavor VAR)`は`undefined`、`recursive`、`simple`のいずれかを示す。
+
+```make
+ifeq ($(origin CC),default)
+CC := clang
+endif
+```
+
+## 特殊ターゲット
+
+| ターゲット | 効果 |
+| --- | --- |
+| `.PHONY` | 列挙したターゲットはファイルではない。同名のファイルが存在しても、常に実行される |
+| `.DEFAULT_GOAL` | ターゲットではなく変数である。ターゲットを指定せずに`make`を実行したときのゴールを指定する。指定がない場合は、ファイル内の最初のターゲットがゴールとなる |
+| `.DELETE_ON_ERROR` | レシピが失敗した場合、作成中だったターゲットを削除する。これにより、書きかけのファイルが最新とみなされることを防ぐ |
+| `.PRECIOUS` | makeが中断された場合や、列挙したターゲットが中間ファイルである場合でも、それらを削除しない |
+| `.SECONDARY` | 列挙したターゲットを中間ファイルとして扱うが、自動的に削除することはない |
+| `.ONESHELL` | 1行ごとに別のシェルを使うのではなく、レシピのすべての行を一つのシェルで実行する |
+| `.NOTPARALLEL` | `-j`の下でも、このmakefileを1ジョブずつ実行する |
+
+## 並列実行
+
+`make -j4`は、最大4つのレシピを同時に実行する。Makeは前提条件のグラフに従うだけなので、実際の依存関係はすべて書き出しておかなければならない。前提条件が欠けていると、逐次ビルドでは偶然うまく動いても、`-j`の下では壊れる。`.NOTPARALLEL`は、一つのmakefileについて並列実行を無効にする。GNU Make 4.4以降では、前提条件を1つずつビルドしなければならないターゲットを列挙することもできる。
+
+## 再帰的makeとMAKE
+
+makefileは、サブディレクトリでmakeを実行できる。その際は、`make`ではなく必ず`$(MAKE)`として呼び出す。`$(MAKE)`は同じオプションを持つ同じプログラムであり、ジョブサーバーを通じて`-j`を引き継ぎ、`-n`の下でも実行される。
+
+```make
+all:
+	$(MAKE) -C lib
+	$(MAKE) -C app
+```
+
+よく知られた批判として、再帰的makeは依存関係グラフを分割するため、どのmakeもグラフ全体を把握できないという点がある。各部分を`include`する単一のmakefileを用いれば、この問題を避けられる。
+
+## call、foreach、eval
+
+```make
+# call: a user-defined function. $(1), $(2) are its arguments
+greet = Hello, $(1)!
+MSG := $(call greet,world)
+
+# foreach: repeat for each word
+DIRS := a b c
+OUT := $(foreach d,$(DIRS),build/$(d))
+
+# eval: read generated text as makefile syntax, here one rule per program
+define PROG_rule
+$(1): $(1).o
+	$$(CC) -o $$@ $$^
+endef
+$(foreach p,app tool,$(eval $(call PROG_rule,$(p))))
+```
+
+`eval`とともに用いる`define`の中では、最初の展開の後にも残す必要があるドル記号を`$$`と書く。
+
+## 組み込み変数と組み込みルール
+
+Makeは、暗黙ルールと、それらが使用する変数のデータベースを持つ。`CC`（デフォルトは`cc`）、`CXX`、`CFLAGS`、`CPPFLAGS`、`LDFLAGS`、`LDLIBS`、`AR`、`RM`（デフォルトは`rm -f`）などである。`app: app.o`とだけ書いておけば、makeは`app.c`から`app.o`をビルドし、それをリンクする方法をすでに知っている。`make -p`はこのデータベースを表示する。`make -r`は組み込みルールを無効にし、`make -R`はさらに組み込み変数も無効にする。
+
+## 出典
+
+- [GNU Makeマニュアル](https://www.gnu.org/software/make/manual/make.html)
+- [GNU Makeマニュアル：前提条件の種類](https://www.gnu.org/software/make/manual/html_node/Prerequisite-Types.html)
+- [GNU Makeマニュアル：静的パターンルール](https://www.gnu.org/software/make/manual/html_node/Static-Pattern.html)
+- [GNU Makeマニュアル：ルール内の複数ターゲット](https://www.gnu.org/software/make/manual/html_node/Multiple-Targets.html)
+- [GNU Makeマニュアル：特殊な組み込みターゲット名](https://www.gnu.org/software/make/manual/html_node/Special-Targets.html)
+- [GNU Makeマニュアル：変数の2つの種類](https://www.gnu.org/software/make/manual/html_node/Flavors.html)
+- [GNU Makeマニュアル：origin関数](https://www.gnu.org/software/make/manual/html_node/Origin-Function.html)
+- [GNU Makeマニュアル：MAKE変数の働き](https://www.gnu.org/software/make/manual/html_node/MAKE-Variable.html)
+- [GNU Makeマニュアル：eval関数](https://www.gnu.org/software/make/manual/html_node/Eval-Function.html)
+- [GNU Makeマニュアル：暗黙ルールが使用する変数](https://www.gnu.org/software/make/manual/html_node/Implicit-Variables.html)
+- [Peter Miller：Recursive Make Considered Harmful](https://aegis.sourceforge.net/auug97.pdf)

@@ -235,7 +235,7 @@ TCL Create operations initiate a new transaction or establish a savepoint.
 **Example: BEGIN**
 
 
-詳細は [tcl.md](../tcl/) を参照。
+詳細は [tcl.md](../sql/) を参照。
 
 
 **Example: SAVEPOINT**

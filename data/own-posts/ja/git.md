@@ -23,7 +23,7 @@ DESCRIPTION
 - Bare repository
     - name.git/
 
-`.git` ディレクトリの中身の一覧と解説は [git-dot-git.md](../git-dot-git/) を参照。
+`.git` ディレクトリの中身の一覧と解説は [git-dot-git.md](../git/) を参照。
 
 
 Unstaged changes (files modified but not added):
@@ -210,9 +210,9 @@ git show <commit-id>
 ## Parts
 
 - [git-config.md](../../../en/blog/git-config/): `.gitconfig` の書式、場所、主要セクション、値の型、CLI クイックリファレンス
-- [git-dot-git.md](../git-dot-git/): `.git` ディレクトリを読み解く記事と中身の一覧
+- [git-dot-git.md](../git/): `.git` ディレクトリを読み解く記事と中身の一覧
 - [git-man.md](../../../en/blog/git-man/): git(1) man page(SYNOPSIS, OPTIONS, GIT COMMANDS, GUIDES, 識別子・用語)
-- [git-man-environment.md](../../../en/blog/git-man-environment/): git(1) man page の ENVIRONMENT VARIABLES 以降(DISCUSSION, SECURITY, FURTHER DOCUMENTATION, SEE ALSO)
+- [git-man-environment.md](../../../en/blog/git-man/): git(1) man page の ENVIRONMENT VARIABLES 以降(DISCUSSION, SECURITY, FURTHER DOCUMENTATION, SEE ALSO)
 
 ## Additional notes (from Notion export)
 
@@ -289,3 +289,119 @@ git push origin master
 access to a file (CUI Git): `clone リポジトリのURL` -> `cd リポジトリ名` -> `code .` (VS Code で開く)。
 
 GithubDesktop / git config / How to reconcile merge conflicts は個別のNotionページとして参照されていたが、本ファイルの既存セクションでおおむね扱われている内容と重複。
+
+## `.git` directory
+
+COMMIT_EDITMSG
+config
+description
+FETCH_HEAD
+HEAD
+hooks
+index
+info
+logs
+modules
+objects
+ORIG_HEAD
+packed-refs
+refs
+shallow
+
+## CLIのGitは様々な勘違いを引き起こす
+筆者はCLIのGitを本格的に使い始めて実質4カ月ほど経つ。主要20コマンド程位ならフラッグ(`-r`とや`-all`など)も含めて十分使えるようになり、「Gitのことが分かってきた」と勘違いしていた。
+
+## 【結論】`.git`で遊ぼう
+しかし実務等で使用していると、ところどころ自分が思ってない挙動をすることがあった。しかし、それらのバグを一つずつ丁寧に検証していくと、全て「`.git`ディレクトリへの理解が足りない」ことに帰着することが分かった。
+以降では、筆者が「もっと早く知っておけばよかった（正しく理解していないといつか痛い目に遭う）」事項を幾つか紹介する。
+
+![筆者の GitHub のコミット数のグラフ](../../../blog-images/git-dot-git/contributions.png)
+*筆者の[GitHubアカウント](https://github.com/yunaimatsu)。留年回避に必死だったテスト期間は如実にコミット数が少ないのが分かる*
+
+## 前提知識
+基本的なLinux操作(本記事では`ls`(`l`), `tree`, `cd`を使います)、中級レベルのGitHub/Gitに関する知識。
+
+## 1 `.git`ディレクトリを見る
+そもそも、`.git`ディレクトリを見たことがあるだろうか。
+```
+$ ls -a
+```
+というコマンドで見つけることができる。`-a`というフラッグ（オプション）はallの略だ。本来`ls`コマンドでは表示されない`.`から始まるファイルも表示するためには`-a`フラッグをつける必要がある。
+
+## 2 `.git`の中身を見る
+```
+$ cd .git && ls -a
+```
+というコマンドで`.git`ディレクトリの中へ入り、一覧を表示させる。
+```
+./
+../
+COMMIT_EDITMSG
+FETCH_HEAD
+HEAD
+ORIG_HEAD
+branches/
+config
+description
+hooks/
+index
+info/
+logs/
+objects/
+refs/
+```
+## 3 更に、それぞれの中身を見てみる
+```
+$ tree -L 2
+```
+このコマンドで、
+```
+COMMIT_EDITMSG
+├── FETCH_HEAD
+├── HEAD
+├── ORIG_HEAD
+├── branches
+├── config
+├── description
+├── hooks
+│   ├── applypatch-msg.sample
+│   ├── commit-msg.sample
+│   ├── fsmonitor-watchman.sample
+│   ├── post-update.sample
+│   ├── pre-applypatch.sample
+│   ├── pre-commit.sample
+│   ├── pre-merge-commit.sample
+│   ├── pre-push.sample
+│   ├── pre-rebase.sample
+│   ├── pre-receive.sample
+│   ├── prepare-commit-msg.sample
+│   ├── push-to-checkout.sample
+│   └── update.sample
+├── index
+├── info
+│   └── exclude
+├── logs
+│   ├── HEAD
+│   └── refs
+├── objects
+│   ├── 01
+│   ├── 03
+│   ├── 05
+│   ├── 06
+
+...
+
+│   ├── f9
+│   ├── fa
+│   ├── fc
+│   ├── fd
+│   ├── fe
+│   ├── info
+│   └── pack
+└── refs
+    ├── heads
+    ├── remotes
+    └── tags
+
+162 directories, 22 files
+```

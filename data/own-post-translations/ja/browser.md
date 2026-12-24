@@ -52,3 +52,33 @@ title: ブラウザー
 | Memory | ヒープスナップショットを取得し、メモリリークを発見する |
 | Application | ストレージ、Cookie、Service Workerを検査する |
 | Lighthouse | パフォーマンス、アクセシビリティ、SEO、PWAへの対応状況を監査する |
+
+## エンジン
+
+ブラウザーは、二つのエンジンを連携させてページを実行する。HTMLとCSSをピクセルに変換するレンダリングエンジンと、スクリプトを実行するJavaScriptエンジンである。このディレクトリは、その両方を扱う。
+
+## レンダリングエンジン
+
+レンダリングエンジンは、マークアップとスタイルを解析し、レンダーツリーを構築し、そのレイアウトを行い、描画する。分類の軸は、各エンジンがどの系統に由来するかである。
+
+| エンジン | 採用例 | 備考 |
+| --- | --- | --- |
+| Blink | Chrome、Edge、Opera | 2013年にWebKitからフォーク |
+| WebKit | Safari | KHTMLの系統を引く |
+| Gecko | Firefox | Mozillaが開発 |
+| Servo | 研究用、組込み用 | Rustで書かれた並列エンジン |
+| Goanna | Pale Moon | Geckoのフォーク |
+| EdgeHTML | 旧Edge | EdgeのBlinkへの移行に伴い廃止 |
+| Trident | 旧Internet Explorer | 廃止 |
+
+## JavaScriptエンジン
+
+JavaScriptエンジンは、スクリプトを解析、コンパイル、実行するものであり、通常はジャストインタイムコンパイラーを用いる。各レンダリングエンジンは、いずれか一つのJavaScriptエンジンと組み合わされている。
+
+| エンジン | 採用例 | 開発元 |
+| --- | --- | --- |
+| V8 | Chrome、Edge、Node.js | Google |
+| JavaScriptCore | Safari | Apple |
+| SpiderMonkey | Firefox | Mozilla |
+
+V8はオープンソースであるため、Chromeだけでなく、同じエンジンを通じてサーバーサイドのNode.jsも支えている。

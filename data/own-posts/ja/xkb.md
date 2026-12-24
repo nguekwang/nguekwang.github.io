@@ -287,3 +287,86 @@ Emacs and X11 still support Meta, Super, Hyper.
 - A specific historical dig on the Emacs key ecosystem (Meta, Ctrl, Hyper)                                          
 
 OKMacのキーボード配列は無駄のカタマリ！自分好みの配列に変えちゃおう Macキーボード配列には、スティーブジョブズが仕掛けたワナがいっぱい！この読んでる皆さんの多くは、学業や仕事でパソコンを多用すると思います。しかし、そのパソコンにもし、生産性を下げるワナが仕掛けてあったら…？日々自分が知らないところで、どんどん生産性が下がっていたら…？そう思うと、恐怖で眠れませんよね…。残念ながら、皆さんのMacのキーボードには、そのようなワナが沢山仕掛けてあります。ミントオセンキーをなくせ！皆さんは、ミントオセンキーをご存知ですか。漢字で書くと「見んと押せん」キー、つまり「見ないと押せないキー」です。これは僕の造語で恐縮なのですが、要はホームポジションを崩し、一旦手元をチラ見しないと押せないキーのことです。ミントオセンキーには以下のようなものがあります。ESC(エスケープ)キー 矢印キー(<-(以上)->(以下)) 英語(US)配列の[`~キー(エンジニアは頻繁に使います) 見ての通り、非常によく使うキーが並んでいます。これは、スティーブ・ジョブズがMacBookやMagicKeyboardに仕掛けたワナ以外の何物でもありません。大丈夫。Macのキー配列は変えられるMacのキー配列を変えられる唯一のソフト、Karabiner(カラビナー)。下記のリンクからダウンロードできます。httpskarabinerelements.pqrs.orghttpskarabinerelements.pqrs.orgダウンロードしたら、以下の手順でアプリを開きます。⌘+Space(Spotlightサーチ)を押す．Karabinerと打つEnterキーを押すKarabinerまで打つと、KarabinerElementsとサジェストされるはず 設定は超簡単！KarabinerElementsの最初の画面アプリを開いたら、左のツールバーをご覧ください。ボタン沢山ありますね💦実はこのアプリ、本当に様々なことができます。KarabinerElementsのツールバー 一旦今日使うのは以下の2つのみです。上のSimpleModificationsはある1つのキーを別の他のキーに割り当てる設定をする場所です。下のComplexModificationsは複数のキーを同時に、押した書類を別の1つのキーに割り当てる設定をする場所です。最新のアプリやツールではミントオセンキーをショートカットキーから外す動きが起きている ショートカットキーに詳しい人は、ブラウザで前のページに戻る時あるとキーを押す習慣があると思います。しかし最近のツール、例えばNotionやArcブラウザでは`⌘+{`&nbsp;がデフォルトのページバックキーです。このように”ミントオセンキー”は生産性向上の現場から次第に駆逐されていると僕は考えています。ぜひ本稿で紹介したキーボード配列に変更し、更なる最適化ライフをお楽しみ下さい！！
+
+## キーバインド一覧
+
+生成日時: 2026-10-03 23:13
+
+`.claude/skills/document-keybindings/scripts/extract-keybindings.py` が各設定ファイルから決定的に抽出した結果。設定ファイルを変更したら、このスクリプトを再実行して更新する(手動で編集しない)。
+
+## Hyprland (ウィンドウマネージャ)
+
+出典: `user/hypr/hyprland.lua`
+
+| キー | 動作 |
+| --- | --- |
+| SUPER + 1 | Screenshot area |
+| SUPER + 2 | Screenshot full screen |
+| SUPER + 3 | Record area |
+| SUPER + 4 | Record full screen |
+| SUPER + 5 | Stop recording |
+| SUPER + f | Brightness up |
+| SUPER + b | Brightness down |
+| SUPER + n | Volume down |
+| SUPER + p | Volume up |
+| SUPER + SHIFT + h | Move window left |
+| SUPER + SHIFT + j | Move window down |
+| SUPER + SHIFT + k | Move window up |
+| SUPER + SHIFT + l | Move window right |
+| SUPER + h | Focus left |
+| SUPER + j | Focus down |
+| SUPER + k | Focus up |
+| SUPER + l | Focus right |
+| SUPER + , | Toggle qutebrowser overlay |
+| SUPER + SHIFT + ; | Browser (qutebrowser) |
+| SUPER + Enter | Terminal |
+| SUPER + m | Full screen |
+| SUPER + q | Close window |
+
+## foot (ターミナル)
+
+出典: `user/hypr/foot.ini`
+
+| キー | 動作 |
+| --- | --- |
+| Control+Shift+k | スクロールバックを1行上へ |
+| Control+Shift+j | スクロールバックを1行下へ |
+| Control+Shift+Page_Up | スクロールバックを1ページ上へ |
+| Control+Shift+Page_Down | スクロールバックを1ページ下へ |
+
+## qutebrowser (ブラウザ、Meta = Superキー)
+
+出典: `user/browsers/qutebrowser.py`
+
+| キー | コマンド | モード |
+| --- | --- | --- |
+| <alt-d> | download-clear | normal |
+| <Ctrl-b> | config-cycle tabs.show always never | normal |
+| <Ctrl-g> | mode-leave | passthrough |
+| <Meta-j> | tab-next | normal |
+| <Meta-k> | tab-prev | normal |
+| <Meta-c> | fake-key <Ctrl-c> | normal / insert / caret |
+| <Meta-v> | fake-key <Ctrl-v> | normal / insert / caret |
+| j | scroll down | normal |
+| k | scroll up | normal |
+| h | scroll left | normal |
+| l | scroll right | normal |
+
+## Neovim (エディタ、<D-x> = Superキー)
+
+出典: `user/nvim/init.lua`
+
+| モード | キー | 動作 |
+| --- | --- | --- |
+| ノーマル | <D-\\> | Toggle terminal |
+| ターミナル | <Esc> | `<C-\><C-n>` |
+| ノーマル | <D-h> | `<C-w>h` |
+| ノーマル | <D-j> | `<C-w>j` |
+| ノーマル | <D-k> | `<C-w>k` |
+| ノーマル | <D-l> | `<C-w>l` |
+| ターミナル | <D-h> | `<C-\><C-n><C-w>h` |
+| ターミナル | <D-j> | `<C-\><C-n><C-w>j` |
+| ターミナル | <D-k> | `<C-\><C-n><C-w>k` |
+| ターミナル | <D-l> | `<C-\><C-n><C-w>l` |
+| ノーマル | <S-h> | `:BufferLineCyclePrev<CR>` |
+| ノーマル | <S-l> | `:BufferLineCycleNext<CR>` |

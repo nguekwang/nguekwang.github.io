@@ -824,3 +824,417 @@ Deep learningはこのブームの時に既に生まれていた。Expert system
     - Increased focus on management and strategy roles
     - Reduction in routine clerical work
     - Emphasis on continuous learning and skill development
+
+## AI models 2
+
+<aside>
+ 言語モデル（系列変換モデル）は兎に角、生成確率を計算するだけ！
+
+言語モデルはLM(N-gram LMとNeural LM)やSeq2seqに大分され、その中でも沢山ある。しかし結局は全て、$P(y_{t}|Y_{0:t-1})$をどうモデル化するかの違いである。
+
+</aside>
+
+# Formulation
+
+$$
+P(\boldsymbol{Y})=P(y_{0})\prod ^{T+1}_{t=1}P(y_{t}|\boldsymbol{Y}_{0:t-1})\\{}\\P(y_{t}|Y_{0:t-1})
+$$
+
+$P(\boldsymbol{Y})=P(y_{0})\prod ^{T+1}_{t=1}P(y_{t}|\boldsymbol{Y}_{0:t-1})\\P(y_{t}|Y_{0:t-1})$の計算方法とモデル化の方法によってLMの特徴が決まる。
+
+$\boldsymbol{Y}=(y_{1}, y_{2},..., y_{T})$
+
+->精度が良い言語モデルは、$P(y_{t}|Y_{0:t-1})$を精度よくモデル化したもの。
+
+1. N-gram LM
+
+$P(y_{t}|Y_{0:t-1})\approx P(y_{t}|\boldsymbol{Y}_{t-n+1:t-1})$
+
+1. 
+- evaluation
+    
+    
+- the usage
+    
+    
+    
+    
+
+## List of language model
+
+- 1. Language Model
+    
+    <aside>
+     Model the probability of generating text or words
+    
+    </aside>
+    
+    
+    ### Neural LM
+    
+    
+    
+    
+    ### Sequence
+    
+    <aside>
+     系列変換モデルは、言語モデルに「入力文」という条件が付いた条件付き言語モデルといえる。つまり、系列変換モデルは言語モデルから独立した何か特別なものではなく、言語モデルの延長線上にある。
+    
+    </aside>
+
+---
+
+# Corpus
+
+# `Tagged` or `Raw`
+
+## Tagged corpus(Annotated corpus, Labeled corpus)
+
+## Raw corpus(Unannotated corpus, Unlabeled corpus)
+
+---
+
+# `Multilingual` or `Monolingual`
+
+### Multilingual corpus
+
+Translation corpus
+
+Parallel corpus
+
+---
+
+# N-gram LM
+
+$n$グラム言語モデルでは、コーパスに出現する全ての$n$グラムのデータを保持することになる。
+
+->語彙サイズが$|\mathbb{V}|$の場合、$|\mathbb{V}|^{n}$通りの$n$グラムが要る。グラム数を増やすと、語彙データの数がExponentially 増えてしまう。
+
+->そのため、グラム数は固定する。
+
+---
+
+# Seq2seq Model
+
+(Conditional Language Model)
+
+## Encoder
+
+入力文を読み込んで出力文を生成するのに必要な情報を作成する
+
+入力文の各単語の単語ベクトルを受け取り、ネットワークにより合成する
+
+Encoderの出力は$h_{i}$である。
+
+$i$番目の単語に対応するベクトル$h_{i}$を並べたもの$H$
+
+## Decoder
+
+1. Get $\boldsymbol{H}$
+2. Generate a sentence
+
+## Attention mechanism
+
+---
+
+# Reinforcement Learning
+
+教師あり：データ<->（この間だけ！）ラベル、正解率
+
+強化学習：状態、行動、収益、全ての交流を学ぶ。
+
+教師あり学習との共通点
+
+教師あり学習との相違点
+
+1. 状態・行動の次に「次の状態」がある。
+    
+    強化学習では、後ろが全部影響受ける。
+    
+    状態同士が相関する。（教師あり学習ではすべての状態が独立）
+    
+2. 収益がわかるまで時間差がある。
+
+To maximize the profit, select the action regarding. the state.
+
+$$
+収益：報酬の合計\\g=\sum{r_{x}}
+$$
+
+ex) 動画サイト。利益：合計の試聴時間。報酬：一回の試聴時間。
+
+ex) 将棋や囲碁。勝ったら１点、負けたらマイナス１点。そして数字を高める。
+
+|  | policy | Markov Decision Process  |
+| --- | --- | --- |
+|  | controllable | uncontrollable |
+|  | S->A | A->S |
+
+状態に応じて行動変える
+
+uncontrollable: 行動によって次の状態になる・報酬もらえる。
+
+情報はデータで処理
+
+Generalized policy iteration
+
+試す、データ集める、学習する
+
+行動によって報酬がもらえる
+
+裏で牛耳る価値関数V.Q.
+
+---
+
+# Linear Search
+1. 
+```js
+function linearSearch(array, target) {
+    for (let i = 0; i < array.length; i++) {
+        if (array[i] === target) {
+            return i; // Return the index of the target element
+        }
+    }
+    return -1; // Return -1 if the target is not found
+}
+
+// Example usage:
+const numbers = [5, 3, 8, 4, 2];
+const target = 4;
+const result = linearSearch(numbers, target);
+
+if (result !== -1) {
+    console.log(`Element found at index: ${result}`);
+} else {
+    console.log("Element not found");
+}
+```
+# Binary Tree Search
+```js
+class TreeNode {
+    constructor(value) {
+        this.value = value;
+        this.left = null;
+        this.right = null;
+    }
+}
+
+class BinarySearchTree {
+    constructor() {
+        this.root = null;
+    }
+
+    // Insert a new value into the binary search tree
+    insert(value) {
+        const newNode = new TreeNode(value);
+        if (this.root === null) {
+            this.root = newNode;
+            return this;
+        }
+        let currentNode = this.root;
+        while (true) {
+            if (value < currentNode.value) {
+                // Go left
+                if (currentNode.left === null) {
+                    currentNode.left = newNode;
+                    return this;
+                }
+                currentNode = currentNode.left;
+            } else {
+                // Go right
+                if (currentNode.right === null) {
+                    currentNode.right = newNode;
+                    return this;
+                }
+                currentNode = currentNode.right;
+            }
+        }
+    }
+
+    // Search for a value in the binary search tree
+    search(value) {
+        if (this.root === null) return false; // Tree is empty
+        let currentNode = this.root;
+
+        while (currentNode) {
+            if (value === currentNode.value) {
+                return true; // Value found
+            } else if (value < currentNode.value) {
+                currentNode = currentNode.left; // Go left
+            } else {
+                currentNode = currentNode.right; // Go right
+            }
+        }
+        return false; // Value not found
+    }
+}
+
+// Example usage:
+const bst = new BinarySearchTree();
+bst.insert(10);
+bst.insert(5);
+bst.insert(15);
+bst.insert(3);
+bst.insert(7);
+bst.insert(12);
+bst.insert(18);
+
+const targetValue = 7;
+const found = bst.search(targetValue);
+
+if (found) {
+    console.log(`Value ${targetValue} found in the binary search tree.`);
+} else {
+    console.log(`Value ${targetValue} not found in the binary search tree.`);
+}
+```
+# Hash Search
+
+## AI・自然言語処理
+
+## AI、機械学習、深層学習の関係 (インフォグラフィック) (`ai.md`)
+
+> Source: `notes/images/ai.png`
+
+入れ子状の3つの帯で、年代とともに範囲が狭まる3概念を示す。
+
+| 概念 | 説明 | 年代の始まり |
+| --- | --- | --- |
+| ARTIFICIAL INTELLIGENCE | Early artificial intelligence stirs excitement. | 1950's |
+| MACHINE LEARNING | Machine learning begins to flourish. | 1980's |
+| DEEP LEARNING | Deep learning breakthroughs drive AI boom. | 2010's |
+
+目盛り: 1950's / 1960's / 1970's / 1980's / 1990's / 2000's / 2010's
+
+Since an early flush of optimism in the 1950s, smaller subsets of artificial intelligence - first machine learning, then deep learning, a subset of machine learning - have created ever larger disruptions.
+
+## NLP 手書きノート: INPUT / MODEL / OUTPUT の整理 (`image-1717980038485-jpg4632277557726858901.md`)
+
+> Source: `notes/images/image-1717980038485-jpg4632277557726858901.jpg`
+
+NLP
+
+　①INPUT　　　　②MODEL　　　　(OUTPUT)
+
+①-a word　　　　②-a language model
+
+①-a-(i) feature func.　②-a-(i) n-gram LM
+
+　　(ii) word-context matrix, FastText　　(ii) neural LM
+　　(iii) (ii) -> SVD　　　o 自然さ判定
+　　(iv) word2vec　　　　o テキスト生成
+　　　1. CBoW　　　　　　o 事前学習済み
+　　　2. Skip-Gram
+　　　negative sampling (1. と 2. にかかる)
+
+①-b phrases
+
+①-b-(i)
+　　(ii)
+　　(iii) fRNN
+　　(iv) bRNN
+　　(v) 双方向RNN
+　　(vi) 多層RNN
+　　(vii) average pooling
+　　(viii) max pooling
+　　(ix) LSTM
+　　(x) GRU
+　　(xi) CNN
+
+補足: (i) と (ii) の項目名は空欄のまま。negative sampling は CBoW / Skip-Gram を括る記号から矢印で引かれている。
+
+## 絵文字のワンホットベクトル化 (スライド) (`meetings-screenshot-2024-06-28-at-18-19-50.md`)
+
+> Source: `notes/images/meetings-screenshot-2024-06-28-at-18-19-50.png`
+
+左の表は感情のラベルごとに絵文字を3つずつ並べたもの。
+
+| ラベル | 絵文字 |
+| --- | --- |
+| Happy | 笑顔 / 投げキス / ハートに囲まれた笑顔 |
+| Sad | 泣き顔 / 目を閉じた苦い顔 / 舌を出した顔 |
+| Excited | 大笑い / パーティー顔 / 投げキス |
+| Sick | 泣き顔 / 嘔吐する顔 / マスクの顔 |
+
+右の説明
+
+The emoji vectors for the emojis will be: [happy, sad, excited, sick]
+
+- 投げキス = [1, 0, 1, 0]
+- 泣き顔 = [0, 1, 0, 1]
+- マスクの顔 = [0, 1, 0, 1]
+- ....
+
+## 講演スライド「付録: 用語の解説1」(LLM fine tuning) (`postedit.md`)
+
+> Source: `notes/images/postedit.jpg`
+
+オンライン講演の画面をタブレットで表示し、それを撮影した写真。右下に参加者のカメラ映像が小さく重なる。
+
+付録：用語の解説1
+
+左段
+
+注1) LLM fine tuning
+
+LLM (Large Language Model) の fine-tuning は、事前学習済みの大規模言語モデルを特定のタスクや領域に適応させるプロセスです。以下に、LLM fine-tuning の解説を提供します。
+
+Fine-tuning の目的:
+特定のタスクや領域に対するモデルの性能向上
+ドメイン固有の知識や言語スタイルの獲得
+新しい機能や能力の追加
+
+Fine-tuning のプロセス:
+a. データ準備:
+タスク固有のデータセットの収集
+データのクリーニングと前処理
+適切なフォーマットへの変換
+
+b. モデルの選択:
+適切な事前学習済みモデルの選択 (例：Lama3など)
+モデルアーキテクチャの検討
+
+c. ハイパーパラメータの設定:
+学習率、バッチサイズ、エポック数などの調整
+最適化アルゴリズムの選択
+
+d. 学習プロセス:
+準備したデータセットを使用してモデルを学習
+損失関数の監視と学習の進捗確認
+過学習を防ぐための正則化技術の適用
+
+e. 評価と反復:
+モデルの性能評価
+必要に応じてハイパーパラメータの調整や追加データの収集
+
+右段
+
+Fine-tuning の手法:
+a. Full Fine-tuning:
+モデル全体のパラメータを更新
+計算コストが高いが、高い適応性を実現
+
+b. Parameter-Efficient Fine-tuning (PEFT):
+LoRA (Low-Rank Adaptation) => 内山様講演
+Adapter Layers
+Prefix Tuning
+これらの手法は、一部のパラメータのみを更新し、効率的な学習を実現
+
+Fine-tuning の利点:
+タスク固有の性能向上
+少ないデータでも効果的な学習が可能
+転移学習による効率的なモデル開発
+
+Fine-tuning の課題:
+過学習のリスク (Instructionインテリジェンスの喪失など)
+計算リソースの要求
+適切なデータセットの確保
+
+最新のトレンド:
+In-Context翻訳やFew-shot learning と fine-tuning の組み合わせ
+Continual learning (継続的学習) の研究
+マルチタスク fine-tuning
+
+LLM fine-tuning は、汎用的な言語モデルを特定のニーズに適応させる[判読不能]切に実施することで、モデルの性能を大幅に向上させ、特定のタスクや[判読不能]達成することができます。
+
+スライド下部のフッター: 翻訳におけるLLMの活用　25

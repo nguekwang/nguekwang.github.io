@@ -372,7 +372,7 @@ genre: history
 
 # Italy
 
-詳細は [nations-spain-19c-italy-israel.md](../nations-spain-19c-italy-israel/) の「Italy」を参照。
+詳細は [nations-spain-19c-italy-israel.md](../nations-spain-habsburg/) の「Italy」を参照。
 
 # Netherlanden
 
@@ -692,7 +692,7 @@ layout: '@layout/Layout.astro'
 
 # Israel
 
-詳細は [nations-spain-19c-italy-israel.md](../nations-spain-19c-italy-israel/) の「Israel」を参照。
+詳細は [nations-spain-19c-italy-israel.md](../nations-spain-habsburg/) の「Israel」を参照。
 
 # Japan
 

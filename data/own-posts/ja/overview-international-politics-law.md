@@ -576,7 +576,7 @@ National security, or national defence, is the security and defence of a soverei
 
 # national security
 
-[disarmament ](../disarmament/)
+[disarmament ](../disarmament-kurosawa/)
 
 【参考文献】
 
