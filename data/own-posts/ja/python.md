@@ -944,7 +944,7 @@ for row in ws.iter_rows(min_row=1, max_col=3, max_row=2, values_only=True):
     ```
     
 
-> ![https://www.notion.so/icons/computer-chip_lightgray.svg](https://www.notion.so/icons/computer-chip_lightgray.svg) The left represents the name
+> `![https://www.notion.so/icons/computer-chip_lightgray.svg](https://www.notion.so/icons/computer-chip_lightgray.svg)` The left represents the name
 >
 > The right represents the ".add()" process.
 

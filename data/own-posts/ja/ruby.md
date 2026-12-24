@@ -5,7 +5,7 @@ genre: programming
 
 ## ruby
 
-![Image](https://github.com/user-attachments/assets/8dda570b-7e7d-4f45-949d-1af29912d11a)
+`![Image](https://github.com/user-attachments/assets/8dda570b-7e7d-4f45-949d-1af29912d11a)`
 - グローバル変数をメソッド内で変更して出力させるのは問題ないのか
 - 演算子一覧を把握する、JSとどう違うのか、という視点で。
 - 複数の変数に代入するにはどうすればいいのか

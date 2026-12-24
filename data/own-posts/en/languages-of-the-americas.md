@@ -529,7 +529,7 @@ w, ts, tʃ
 
 ##### Vowels
 
-> ![https://www.notion.so/icons/light-bulb_lightgray.svg](https://www.notion.so/icons/light-bulb_lightgray.svg) メキシコ諸語の母音体系は以下の3種類に大別される
+> `![https://www.notion.so/icons/light-bulb_lightgray.svg](https://www.notion.so/icons/light-bulb_lightgray.svg)` メキシコ諸語の母音体系は以下の3種類に大別される
 
 1. 5より少ない
     1. /i, u, a/
