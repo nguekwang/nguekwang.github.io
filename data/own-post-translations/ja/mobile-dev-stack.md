@@ -44,8 +44,7 @@ title: モバイルアプリ開発――技術スタックの概要
 
 # クロスプラットフォーム方式
 
-<details>
-<summary>React Native</summary>
+**React Native**
 
 **言語**：JavaScript／TypeScript
 
@@ -61,10 +60,8 @@ title: モバイルアプリ開発――技術スタックの概要
 **OTAアップデート**：OTA（無線）で更新できるのはJSバンドルのみであり（例：CodePush経由）、App Storeの審査を経ずに済む。ネイティブモジュールには引き続き完全なリリースが必要である。
 
 
-</details>
 
-<details>
-<summary>Flutter</summary>
+**Flutter**
 
 **言語**：Dart
 
@@ -74,10 +71,8 @@ title: モバイルアプリ開発――技術スタックの概要
 
 **トレードオフ**：レンダリング性能は高いが、プラットフォーム固有のSDKとの統合にはSwift／Kotlinでプラットフォームチャネルを記述する必要がある。
 
-</details>
 
-<details>
-<summary>Kotlin Multiplatform（KMP）</summary>
+**Kotlin Multiplatform（KMP）**
 
 **言語**：Kotlin
 
@@ -85,7 +80,6 @@ title: モバイルアプリ開発――技術スタックの概要
 
 **トレードオフ**：Flutter／RNよりもコード量は多くなるが、ネイティブUIの忠実性とプラットフォームAPIへのアクセスを完全に保持できる。
 
-</details>
 
 ---
 

@@ -190,7 +190,7 @@ Stability: Proper design is crucial to avoid unstable oscillations or race condi
 
 |||||
 |---|---|---|---|
-| **AND Gate** | A · B = Y | A B Y<br>0 0 0<br>0 1 0<br>1 0 0<br>1 1 1 | Intersection of A and B |
+| **AND Gate** | A · B = Y | A B Y / 0 0 0 / 0 1 0 / 1 0 0 / 1 1 1 | Intersection of A and B |
 | **NAND Gate** | A̅ · B̅ = Y | A B Y  0 0 1  0 1 1  1 0 1  1 1 0 | Complement of AND |
 | **OR Gate** | A + B = Y | A B Y  0 0 0  0 1 1  1 0 1  1 1 1 | Union of A and B |
 | **NOR Gate** | A̅ + B̅ = Y | A B Y  0 0 1  0 1 0  1 0 0  1 1 0 | Complement of OR |

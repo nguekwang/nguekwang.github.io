@@ -1664,14 +1664,9 @@ engine-strict=true
 npm <command> <option>
 ```
 
-<aside>
-
-
-You don’t have to memorize any commands. Just execute `npm --help`. The following sentence would be returned.
-
-However, we should grasp the overall picture.
-
-</aside>
+> You don’t have to memorize any commands. Just execute `npm --help`. The following sentence would be returned.
+>
+> However, we should grasp the overall picture.
 
 
 

@@ -739,18 +739,12 @@ tips: a.C. (antes cristo)
             
             カルタゴVSローマ
             
-            <aside>
-            🖥️ ローマの海外進出は-4cと遅い。
-            
-            </aside>
+            > 🖥️ ローマの海外進出は-4cと遅い。
             
         - `-227`フェニキア人Cartago Nova
     - Palabras prerromanas
         
-        <aside>
-        💡 ローマ化以前からの単語、語源不明。
-        
-        </aside>
+        > 💡 ローマ化以前からの単語、語源不明。
         
         接尾辞、人-z
         
@@ -800,10 +794,7 @@ tips: a.C. (antes cristo)
         
         ### celtismosケルト語の使用
         
-        <aside>
-        💡 実際にはラテン語経由。ラテン語にケルト語→スペイン語に入ってくる。
-        
-        </aside>
+        > 💡 実際にはラテン語経由。ラテン語にケルト語→スペイン語に入ってくる。
         
         LA: -CT- > -it- > -ch-
         
@@ -835,10 +826,7 @@ tips: a.C. (antes cristo)
         | zorro | 狐 |
         - 音韻面での影響
             
-            <aside>
-            💡 バスク語の音韻がスペイン語の音韻に影響を与えているという主張がなされるが、論争あり。
-            
-            </aside>
+            > 💡 バスク語の音韻がスペイン語の音韻に影響を与えているという主張がなされるが、論争あり。
             
             樹相互su(b)trato基層げんごに上層言語が付着、徽宗は上層に何らかの影響を与える
             
@@ -905,12 +893,9 @@ tips: a.C. (antes cristo)
         
         →LUSITANIA, BETICA
         
-        <aside>
-        🖥️ Etimología de Zaragoza
-        
-        CAESAR AUGUSTA
-        
-        </aside>
+        > 🖥️ Etimología de Zaragoza
+        >
+        > CAESAR AUGUSTA
         
         統一：ローマ法、ラテン語、キリスト教
         
@@ -963,10 +948,7 @@ tips: a.C. (antes cristo)
         
 - `1701~1900`근대 스페인어, Tiếng Tây Ban Nha  gần đại
     
-    <aside>
-    💡 el español moderno
-    
-    </aside>
+    > 💡 el español moderno
     
     - 정치역사
         
@@ -998,15 +980,13 @@ tips: a.C. (antes cristo)
         
         ### フランス語からの借用
         
-        <aside>
-        💡 18世紀のフランスの影響
-        
-        | 1635 | アカデミーフランセーズ（ブルボンの中央集権、文化の活性化） |
-        | --- | --- |
-        | 1712 | Biblioteca Nacional（国立図書館がスペインで設立される） |
-        | 1735 | Real Academia de la Historia |
-        | 1786 | Museo del Prado(abró en 1819) |
-        </aside>
+        > 💡 18世紀のフランスの影響
+        >
+        > | 1635 | アカデミーフランセーズ（ブルボンの中央集権、文化の活性化） |
+        > | --- | --- |
+        > | 1712 | Biblioteca Nacional（国立図書館がスペインで設立される） |
+        > | 1735 | Real Academia de la Historia |
+        > | 1786 | Museo del Prado(abró en 1819) |
         
         detalle, favorito, interesante, modista, rango, hotel, chalet, chaqueta, pantalón, sofá, financiero, bolsa, letra de cambio, comité, debate, parlamento
         
@@ -1026,19 +1006,13 @@ tips: a.C. (antes cristo)
         
         ### 英語からの借用
         
-        <aside>
-        💡 19c末~, イギリスから。アメリカからはない。
-        
-        </aside>
+        > 💡 19c末~, イギリスから。アメリカからはない。
         
         bistec, bote, cheque, club, dandi, snob, revólver, rufle, ron, rosbif, tranvía, túnel, vagón, yate
         
         ### 複合語
         
-        <aside>
-        💡 特に「動詞＋名詞」が増加
-        
-        </aside>
+        > 💡 特に「動詞＋名詞」が増加
         
         最古は15c.
         
@@ -1061,10 +1035,7 @@ tips: a.C. (antes cristo)
             3. hombre
         4. /ts/ /dz/対立解消、/θ/となりcedilla不要に
             
-            <aside>
-            💡 ce, ci, za, zo, zuに配分
-            
-            </aside>
+            > 💡 ce, ci, za, zo, zuに配分
             
             1. dizir > decir
             2. fuerça > fuerza
@@ -1090,10 +1061,7 @@ tips: a.C. (antes cristo)
         
         # 19c
         
-        <aside>
-        💡 RAE正書法改訂。1803Diccionario第3版, 1815Ortografía改訂版。
-        
-        </aside>
+        > 💡 RAE正書法改訂。1803Diccionario第3版, 1815Ortografía改訂版。
         
         1. ch, ll
             1. 1754年 一文字カウントとして
@@ -1127,17 +1095,11 @@ tips: a.C. (antes cristo)
             1. 現在の婉曲表現
 - `1901~`현대 스페인어, Tiếng Tây Ban Nha hiện đại
     
-    <aside>
-    💡 el español contemporáneo
-    
-    </aside>
+    > 💡 el español contemporáneo
     
     - 英語の影響
         
-        <aside>
-        💡 英の影響→米の影響
-        
-        </aside>
+        > 💡 英の影響→米の影響
         
         - スペイン語化した綴り
             
@@ -2870,53 +2832,41 @@ hebrew
                             
                             -go ではなく -jo
                             
-                            <aside>
-                            💡 **cogerとる**: 
-                            普通なら、-erを取って-oをつけたら1人称単数になる。
-                            しかし、ここでそれを行うと、cogo /kogo/となってしまう。
-                            そこで、常に/x/の音をもつjに綴りを変えることで、元々の音を維持する。
-                            **yo cojo**
-                            
-                            </aside>
+                            > 💡 **cogerとる**:
+                            > 普通なら、-erを取って-oをつけたら1人称単数になる。
+                            > しかし、ここでそれを行うと、cogo /kogo/となってしまう。
+                            > そこで、常に/x/の音をもつjに綴りを変えることで、元々の音を維持する。
+                            > **yo cojo**
                             
                         - -gir /xʲiɾ/
                             
                             -go ではなく -jo
                             
-                            <aside>
-                            💡 **exigir要求する**: 
-                            普通なら、-irを取って-oをつけたら1人称単数になる。
-                            しかし、ここでそれを行うと、exigo /eksigo/となってしまう。
-                            そこで、常に/x/の音をもつjに綴りを変えることで、元々の音を維持する。
-                            **yo exijo**
-                            
-                            </aside>
+                            > 💡 **exigir要求する**:
+                            > 普通なら、-irを取って-oをつけたら1人称単数になる。
+                            > しかし、ここでそれを行うと、exigo /eksigo/となってしまう。
+                            > そこで、常に/x/の音をもつjに綴りを変えることで、元々の音を維持する。
+                            > **yo exijo**
                             
                         - -cer /-θeɾ/
                             
                             -co ではなく -zo
                             
-                            <aside>
-                            💡 **mecer揺らす**
-                            普通なら、-erを取って-oをつけたら1人称単数になる。
-                            しかし、ここでそれを行うと、meco /meko/となってしまう。
-                            そこで、常に/θ/の音をもつzに綴りを変えることで、元々の音を維持する。
-                            **yo mezo**
-                            
-                            </aside>
+                            > 💡 **mecer揺らす**
+                            > 普通なら、-erを取って-oをつけたら1人称単数になる。
+                            > しかし、ここでそれを行うと、meco /meko/となってしまう。
+                            > そこで、常に/θ/の音をもつzに綴りを変えることで、元々の音を維持する。
+                            > **yo mezo**
                             
                         - -guir /-ɡʲiɾ/
                             
                             -guo ではなく -go
                             
-                            <aside>
-                            💡 **distinguir区別する**
-                            普通なら、-irを取って-oをつけたら1人称単数になる。
-                            しかし、ここでそれを行うと、distinguo /distʲingwo/となってしまう。
-                            そこで、/gwo/ではなく/go/にするため、-guoを-goにする。
-                            **yo distingo**
-                            
-                            </aside>
+                            > 💡 **distinguir区別する**
+                            > 普通なら、-irを取って-oをつけたら1人称単数になる。
+                            > しかし、ここでそれを行うと、distinguo /distʲingwo/となってしまう。
+                            > そこで、/gwo/ではなく/go/にするため、-guoを-goにする。
+                            > **yo distingo**
                             
                     - 母音のアクセント
                         
@@ -2949,10 +2899,7 @@ hebrew
             - 不規則変化
                 - 【完全不規則】全てが不規則なパターン
                     
-                    <aside>
-                    💡 3つある。そもそも語幹と語尾の境目すらはっきりわからない時もある。
-                    
-                    </aside>
+                    > 💡 3つある。そもそも語幹と語尾の境目すらはっきりわからない時もある。
                     
                     **serである**
                     
@@ -2983,11 +2930,8 @@ hebrew
                 
                 - 【不規則1】1単(yo)だけ不規則パターン
                     
-                    <aside>
-                    💡 dar以外は-er/-ir動詞。
-                    このことは、後で出てくる**接続法**現在の活用で大事！
-                    
-                    </aside>
+                    > 💡 dar以外は-er/-ir動詞。
+                    > このことは、後で出てくる**接続法**現在の活用で大事！
                     
                     - **dar与える**
                         
@@ -3268,10 +3212,7 @@ hebrew
                     
                     **serである, ir行く**
                     
-                    <aside>
-                    💡 serとirの点過去の活用は全く同じである。
-                    
-                    </aside>
+                    > 💡 serとirの点過去の活用は全く同じである。
                     
                     fui, fuimos
                     
@@ -3350,11 +3291,8 @@ hebrew
                     | veías | veíais |
                     | veía | veían |
                     
-                    <aside>
-                    💡 元々veerだった。それを規則形で活用したと考えれば良い。
-                    veer → -erを-íaにして、人称語尾をつけても、以下のようになる。
-                    
-                    </aside>
+                    > 💡 元々veerだった。それを規則形で活用したと考えれば良い。
+                    > veer → -erを-íaにして、人称語尾をつけても、以下のようになる。
                     
                     - 【参考】veerだと仮定した場合の変化形
                         
@@ -3367,11 +3305,8 @@ hebrew
                         | veías | veíais |
                         | veía | veían |
             
-            <aside>
-            💡 直説法線過去・直説法過去未来・接続法過去の活用のアクセント位置は、
-            人称語尾(-ø, -s, -ø, -mos, -is, -n)をとった形で固定される。
-            
-            </aside>
+            > 💡 直説法線過去・直説法過去未来・接続法過去の活用のアクセント位置は、
+            > 人称語尾(-ø, -s, -ø, -mos, -is, -n)をとった形で固定される。
             
             > ざっくり言うと英語の過去進行形。
             「〜していた」
@@ -3383,16 +3318,13 @@ hebrew
             
             【前提】これらの用法はあくまで代表的な物であり、他にも様々な意味がある。
             
-            <aside>
-            💡 **点過去の例**
-            昨日、僕は勉強した。
-            昼間、彼はゲームをした。
-            
-            **線過去の例**
-            地震が起きた時、僕は勉強していた。
-            私がそのニュースを聞いた時、彼はゲームをしていた。
-            
-            </aside>
+            > 💡 **点過去の例**
+            > 昨日、僕は勉強した。
+            > 昼間、彼はゲームをした。
+            >
+            > **線過去の例**
+            > 地震が起きた時、僕は勉強していた。
+            > 私がそのニュースを聞いた時、彼はゲームをしていた。
             
         
         ---
@@ -3410,10 +3342,7 @@ hebrew
             | -ás | -réis |
             | -á | -rán |
             
-            <aside>
-            💡 未来形と過去未来形は、語幹の作り方が一緒！
-            
-            </aside>
+            > 💡 未来形と過去未来形は、語幹の作り方が一緒！
             
             ### 不規則変化
             
@@ -3484,10 +3413,7 @@ hebrew
             
             [語幹の作り方]
             
-            <aside>
-            💡 未来形と過去未来形は、語幹の作り方が一緒！
-            
-            </aside>
+            > 💡 未来形と過去未来形は、語幹の作り方が一緒！
             
             基本は不定詞（原形）
             
@@ -3498,10 +3424,7 @@ hebrew
                 - -d-が入るパターン
             - 過去未来の語尾
                 
-                <aside>
-                💡 er動詞・ir動詞の線過去と同じ語尾！
-                
-                </aside>
+                > 💡 er動詞・ir動詞の線過去と同じ語尾！
                 
                 | -ía | -íamos |
                 | --- | --- |
@@ -3510,11 +3433,8 @@ hebrew
             
             ### 不規則変化はない。
             
-            <aside>
-            💡 直説法線過去・直説法過去未来・接続法過去の活用のアクセント位置は、
-            人称語尾(-ø, -s, -ø, -mos, -is, -n)をとった形で固定される。
-            
-            </aside>
+            > 💡 直説法線過去・直説法過去未来・接続法過去の活用のアクセント位置は、
+            > 人称語尾(-ø, -s, -ø, -mos, -is, -n)をとった形で固定される。
             
             > 過去から見た未来を表す。
             「（過去のある時点から見て）〜するだろう」
@@ -3589,11 +3509,8 @@ hebrew
                 | -se | -sen |
             - 不規則変化はない。
             
-            <aside>
-            💡 直説法線過去・直説法過去未来・接続法過去の活用のアクセント位置は、
-            人称語尾(-ø, -s, -ø, -mos, -is, -n)をとった形で固定される。
-            
-            </aside>
+            > 💡 直説法線過去・直説法過去未来・接続法過去の活用のアクセント位置は、
+            > 人称語尾(-ø, -s, -ø, -mos, -is, -n)をとった形で固定される。
             
     - 命令法
         
@@ -3625,13 +3542,10 @@ hebrew
 
 ### 分詞構文
 
-<aside>
-💡 独自の主語は基本置かない。
-同時に行ったことだけ。
-過去分詞の時は性数一致
-過去分詞の後ろに意味上の主語を置く。
-
-</aside>
+> 💡 独自の主語は基本置かない。
+> 同時に行ったことだけ。
+> 過去分詞の時は性数一致
+> 過去分詞の後ろに意味上の主語を置く。
 
 
 [Acuerdo tenso](#acuerdo-tenso)
@@ -3735,38 +3649,23 @@ pero
 
 La chica con la que sale Felipe es una amiga mía.
 
-<aside>
-💡 私の友達→特定できない→una amiga mía
-
-</aside>
+> 💡 私の友達→特定できない→una amiga mía
 
 El problema del medio ambiente es el tema al que se dedican ahora.
 
-<aside>
-💡 el medio ambiente, dedicarse a…
-
-</aside>
+> 💡 el medio ambiente, dedicarse a…
 
 No abrió la boca en la reunión, lo que nos extrañó a todos.
 
-<aside>
-💡 Abrir la boca, extrañar奇妙に感じさせる
-
-</aside>
+> 💡 Abrir la boca, extrañar奇妙に感じさせる
 
 Los que están en el escenario son mis alumnos.
 
-<aside>
-💡 escenario
-
-</aside>
+> 💡 escenario
 
 No sabes lo que pienso.
 
-<aside>
-💡 現在進行形はほとんど使わない。
-
-</aside>
+> 💡 現在進行形はほとんど使わない。
 
 ### (2)関係副詞
 
@@ -3774,10 +3673,7 @@ No sabes lo que pienso.
 
 A lo lejos se veían unas montañas cuyas cumbres estaban cubiertas de nieve 
 
-<aside>
-💡 a lo lejos, 関係詞節の中には動詞がいる, cubierto de nieva
-
-</aside>
+> 💡 a lo lejos, 関係詞節の中には動詞がいる, cubierto de nieva
 
 Nombraron presidente a Arturo de cuya capacidad no duda nadie.
 
@@ -3785,10 +3681,7 @@ Nombraron presidente a Arturo de cuya capacidad no duda nadie.
 
 +Nadie duda la capacidad de Arturo.
 
-<aside>
-💡 elegir→eligió語幹変化！capacidad, dudar, 後続の名詞に性数一致する！英語のVOCは、スペVC a Oになること多い。
-
-</aside>
+> 💡 elegir→eligió語幹変化！capacidad, dudar, 後続の名詞に性数一致する！英語のVOCは、スペVC a Oになること多い。
 
 `![image-1669559059739.jpg1912876630052940270.jpg](../../../../../../../../images/20-relativa-image-1669559059739-jpg1912876630052940270.jpg)`
 
@@ -3804,64 +3697,46 @@ Nombraron presidente a Arturo de cuya capacidad no duda nadie.
 
 Mañana no tengo nada que hacer.
 
-<aside>
-💡 nada que V‼️
-またミスった12/6
-
-</aside>
+> 💡 nada que V‼️
+> またミスった12/6
 
 No tiene lugar donde dormir esta noche.
 
-<aside>
-💡 英語と同じで、関係詞+不定詞→〜するべき○○
-
-</aside>
+> 💡 英語と同じで、関係詞+不定詞→〜するべき○○
 
 No tenemos a nadie con quien contar.
 
-<aside>
-💡 A nadie の A!!
-contar con  に頼る
-
-</aside>
+> 💡 A nadie の A!!
+> contar con  に頼る
 
 No sabe con quién hablar del problema.
 Sabéis cómo ir?
 No sé si llamarla ahora o no.
 
-<aside>
-💡 Hablar de
- MIS12/6
-疑問・si + 不定詞→すべきか
-MIS12/6
-
-</aside>
+> 💡 Hablar de
+>  MIS12/6
+> 疑問・si + 不定詞→すべきか
+> MIS12/6
 
 ## 20.3一番きつい
 
 `![image-1669559763001.jpg4319619118349243482.jpg](../../../../../../../../images/20-relativa-image-1669559763001-jpg4319619118349243482.jpg)`
 
-<aside>
-💡 me quiere másで「私を一番好きだ」になる？
-la que
-quien = el que?!12/6
-ロシア語みたく、前置詞＋名詞の塊は崩さない。
-a quien le dimosではなくa quien dimosらしい
-la que compré、la忘れそう
-el verano pasado.
-El poeta、ギリシャ語？
-por dondeか、dondeを副詞としても形容詞としても。
-llegarse?一般的な事実を表す？
+> 💡 me quiere másで「私を一番好きだ」になる？
+> la que
+> quien = el que?!12/6
+> ロシア語みたく、前置詞＋名詞の塊は崩さない。
+> a quien le dimosではなくa quien dimosらしい
+> la que compré、la忘れそう
+> el verano pasado.
+> El poeta、ギリシャ語？
+> por dondeか、dondeを副詞としても形容詞としても。
+> llegarse?一般的な事実を表す？
 
-</aside>
-
-<aside>
-💡 関係しの定冠詞の有無の基準をまとめる
-基本的に、
-1. 代名詞としての定冠詞
-2. 関係詞節が、最後に前置詞を含む時
-
-</aside>
+> 💡 関係しの定冠詞の有無の基準をまとめる
+> 基本的に、
+> 1. 代名詞としての定冠詞
+> 2. 関係詞節が、最後に前置詞を含む時
 
 `[](http://www.coelang.tufs.ac.jp/mt/es/gmod/contents/explanation/048.html)`
 
@@ -3899,10 +3774,7 @@ llegarse?一般的な事実を表す？
 
 le présent de l'indicatif⭐︎
 
-<aside>
-💡 **活用を覚える=「語幹の作りかた」と「語尾の作り方」を覚えること。**
-
-</aside>
+> 💡 **活用を覚える=「語幹の作りかた」と「語尾の作り方」を覚えること。**
 
 ## 直説法：事実をありのままに言う時に使う。
 
@@ -5889,18 +5761,15 @@ queの冗語的使用
 
 ## Arabismos
 
-<aside>
-🖥️ 語彙10世紀~11世紀、地名も含め4000語以上
-
-15世紀までアル・アンダルス方言の口語
-
-ラテン語以降最大の語彙供給源（中世まで）
-
-ロマンス語へは2系統、アル・アンダルス（口語的）、シチリア経由（文語的）
-
-あらゆる分野の語彙。
-
-</aside>
+> 🖥️ 語彙10世紀~11世紀、地名も含め4000語以上
+>
+> 15世紀までアル・アンダルス方言の口語
+>
+> ラテン語以降最大の語彙供給源（中世まで）
+>
+> ロマンス語へは2系統、アル・アンダルス（口語的）、シチリア経由（文語的）
+>
+> あらゆる分野の語彙。
 
 #### 農業と植物
 
@@ -6324,10 +6193,7 @@ Phonology
 
 #### Regular
 
-<aside>
-💡 全て、最終音節で決まる
-
-</aside>
+> 💡 全て、最終音節で決まる
 
 ```mermaid
 graph TD
@@ -6457,10 +6323,7 @@ tll,[ʎʎ]
     
     - -ndre, -ldre, -ler
         
-        <aside>
-        💡 “-endre” verbs with more than 2 stem-vowels conjugate with second e in the form of -én or -èn
-        
-        </aside>
+        > 💡 “-endre” verbs with more than 2 stem-vowels conjugate with second e in the form of -én or -èn
         
         - -endre
             - prendre
@@ -6707,11 +6570,9 @@ tll,[ʎʎ]
 
 - 【不規則1】1単(yo)だけ不規則パターン
     
-    <aside>
-    💡
-    
-    dar以外は-er/-ir動詞。
-    </aside>
+    > 💡
+    >
+    > dar以外は-er/-ir動詞。
 詳細は [spanish.md](../latin-and-romance-languages/) を参照。
 > 
 

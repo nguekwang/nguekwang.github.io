@@ -262,10 +262,7 @@ https://developer.mozilla.org/ja/docs/Web/JavaScript/Reference/Functions/Arrow_f
 
 #### JS
 
-<aside>
-⚖️ 関数の定義と呼び出し関数の位置は前後可能
-
-</aside>
+> ⚖️ 関数の定義と呼び出し関数の位置は前後可能
 
 ```jsx
 function AAA(x, y){
@@ -612,8 +609,8 @@ git pull --rebase
 ```
 ## `git log` のオプションを調べてみる
 ### 表示する情報を指定する
-コミットが集まったデータベースのテーブルがあると想像してください。<br>
-1レコードは1コミットに対応する。<br>
+コミットが集まったデータベースのテーブルがあると想像してください。\
+1レコードは1コミットに対応する。\
 それぞれのコミットは様々な情報を持っており、テーブルにおいてはカラムごとに異なる種類の情報が格納されている。
 #### カラムを限定する(それぞれのコミットに関して、表示する情報を指定する)
 ```sh
@@ -993,10 +990,10 @@ unmounted()（Vue 3 のみ）
 コンポーネントが完全に破棄された後に呼ばれる。
 イベントリスナーの解除などに使う。
 ライフサイクルフックの活用例
-<script> export default { data() { return { message: "Hello Vue!" }; }, created() { console.log("コンポーネントが作成されました"); }, mounted() { console.log("DOMにマウントされました"); }, beforeUpdate() { console.log("データが変更される直前です"); }, updated() { console.log("データの変更がDOMに反映されました"); }, beforeUnmount() { console.log("コンポーネントが削除される直前です"); }, unmounted() { console.log("コンポーネントが削除されました"); } }; </script> 
+`<script> export default { data() { return { message: "Hello Vue!" }; }, created() { console.log("コンポーネントが作成されました"); }, mounted() { console.log("DOMにマウントされました"); }, beforeUpdate() { console.log("データが変更される直前です"); }, updated() { console.log("データの変更がDOMに反映されました"); }, beforeUnmount() { console.log("コンポーネントが削除される直前です"); }, unmounted() { console.log("コンポーネントが削除されました"); } }; </script> `
 Vue 3 の Composition API でのライフサイクル
 Vue 3 の Composition API では、onMounted などの関数を setup() の中で使う。
-<script setup> import { ref, onMounted, onUnmounted } from "vue"; const message = ref("Hello Vue!"); onMounted(() => { console.log("コンポーネントがマウントされました"); }); onUnmounted(() => { console.log("コンポーネントが削除されました"); }); </script> 
+`<script setup> import { ref, onMounted, onUnmounted } from "vue"; const message = ref("Hello Vue!"); onMounted(() => { console.log("コンポーネントがマウントされました"); }); onUnmounted(() => { console.log("コンポーネントが削除されました"); }); </script> `
 まとめ
 Vueコンポーネントは、作成 → 描画 → 更新 → 削除 の流れで動作する。
 Vue 2 のオプションAPIでは created() や mounted() などのフックを使う。
@@ -1562,10 +1559,7 @@ console.log(aaa);
     身近なスコープの例として関数によるスコープを見ていきます。
     
 
-<aside>
-💡 関数の{ }の間で定義した変数は{ }の間だけでしか使えない、ということ。{ }の外で使ったら`ReferenceError`が出る。
-
-</aside>
+> 💡 関数の{ }の間で定義した変数は{ }の間だけでしか使えない、ということ。{ }の外で使ったら`ReferenceError`が出る。
 
 ```jsx
 function fn() {

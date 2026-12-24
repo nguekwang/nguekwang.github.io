@@ -452,14 +452,14 @@ The display property determines how an element participates in the page layout a
   - Takes full width available
   - Starts on a new line
   - Can set width/height
-  - Examples: <div>, <p>, <h1>
+  - Examples: `<div>`, `<p>`, `<h1>`
 
   Inline (display: inline)
   - Only takes up as much width as needed
   - Flows with text, no line breaks
   - Width/height have no effect
   - Vertical margin/padding don't push other elements away
-  - Examples: <span>, <a>, <strong>
+  - Examples: `<span>`, `<a>`, `<strong>`
 
   Inline-block (display: inline-block)
   - Flows inline like text

@@ -3,12 +3,7 @@ title: Exception handling
 genre: programming
 ---
 
-<aside>
-
-
-It is done to prevent the unfortunate situation where the entire system comes to a halt due to a trivial error.
-
-</aside>
+> It is done to prevent the unfortunate situation where the entire system comes to a halt due to a trivial error.
 
 ```jsx
 try {

@@ -767,15 +767,15 @@ https://refspecs.linuxfoundation.org/FHS_3.0/fhs/index.html
 
 | Year | Event | Purpose | Full root directory layout at that point |
 |------|-------|---------|------------------------------------------|
-| 1969 | Unix at Bell Labs; two-disk split creates `/` vs `/usr` | Fit the OS onto a small boot disk; overflow user files to a second larger disk | `/bin` `/dev` `/etc` `/lib`<br>`/tmp` `/usr` |
-| 1970s–80s | BSD extends `/usr`; `/home`, `/usr/local` appear | Expand the secondary hierarchy; move user homes out of `/usr` | `/bin` `/dev` `/etc` **`/home`**<br>`/lib` `/tmp` `/usr` |
+| 1969 | Unix at Bell Labs; two-disk split creates `/` vs `/usr` | Fit the OS onto a small boot disk; overflow user files to a second larger disk | `/bin` `/dev` `/etc` `/lib` `/tmp` `/usr` |
+| 1970s–80s | BSD extends `/usr`; `/home`, `/usr/local` appear | Expand the secondary hierarchy; move user homes out of `/usr` | `/bin` `/dev` `/etc` **`/home`** `/lib` `/tmp` `/usr` |
 | 1991 | Linux created; no standard layout | Each distro self-organized; no cross-distro compatibility | *(no standard — varied by distro)* |
-| 1993 | FSSTND: first Linux standard; `/var`, `/sbin`, `/proc` added | Unify Linux layouts across distributions to enable portable scripts | `/bin` **`/boot`** `/dev` `/etc`<br>`/home` `/lib` **`/proc`** **`/root`**<br>**`/sbin`** `/tmp` `/usr` **`/var`** |
+| 1993 | FSSTND: first Linux standard; `/var`, `/sbin`, `/proc` added | Unify Linux layouts across distributions to enable portable scripts | `/bin` **`/boot`** `/dev` `/etc` `/home` `/lib` **`/proc`** **`/root`** **`/sbin`** `/tmp` `/usr` **`/var`** |
 | 1994 | FHS 1.0: extended to all Unix-likes | Extend the standard beyond Linux to all Unix-like systems | <- same as 1993 |
-| 1997 | FHS 2.0: `/opt`, `/srv` added | Add dedicated slots for optional third-party packages and service data | `/bin` `/boot` `/dev` `/etc`<br>`/home` `/lib` **`/mnt`** **`/opt`**<br>`/proc` `/root` `/sbin` **`/srv`**<br>`/tmp` `/usr` `/var` |
+| 1997 | FHS 2.0: `/opt`, `/srv` added | Add dedicated slots for optional third-party packages and service data | `/bin` `/boot` `/dev` `/etc` `/home` `/lib` **`/mnt`** **`/opt`** `/proc` `/root` `/sbin` **`/srv`** `/tmp` `/usr` `/var` |
 | 2003 | Linux 2.6: `/sys` (sysfs) added | Expose kernel objects as a navigable virtual filesystem | + **`/sys`** |
 | 2011 | `/run` replaces `/var/run` for early-boot data | Provide a tmpfs-backed directory available before `/var` is mounted | + **`/run`** |
-| 2012+ | `/usr` merge adopted by major distros | Eliminate the historical `/bin` vs `/usr/bin` split — a hardware artifact with no modern rationale | `/bin→usr/bin` `/boot` `/dev`<br>`/etc` `/home` `/lib→usr/lib`<br>`/lib64→usr/lib64` `/mnt` `/opt`<br>`/proc` `/root` `/run`<br>`/sbin→usr/sbin` `/srv` `/sys`<br>`/tmp` `/usr` `/var` |
+| 2012+ | `/usr` merge adopted by major distros | Eliminate the historical `/bin` vs `/usr/bin` split — a hardware artifact with no modern rationale | `/bin→usr/bin` `/boot` `/dev` `/etc` `/home` `/lib→usr/lib` `/lib64→usr/lib64` `/mnt` `/opt` `/proc` `/root` `/run` `/sbin→usr/sbin` `/srv` `/sys` `/tmp` `/usr` `/var` |
 | 2015 | FHS 3.0 (current standard) | Minor clarifications; formally document `/run` | <- same as 2012+ |
 
 ## XDG と FHS の違い

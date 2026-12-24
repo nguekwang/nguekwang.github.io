@@ -31,22 +31,16 @@ In particular, **binary**, **octal**, and **hexadecimal** are used. Here, we wil
 **Decimal**
 **Binary**
 
-<aside>
-Arithmetic operations in an **$m$-bit** **$n$-base** number system
-
-Determine the number of **bits** and **the base**.
-
-</aside>
+> Arithmetic operations in an **$m$-bit** **$n$-base** number system
+>
+> Determine the number of **bits** and **the base**.
 
 Math%20da08a65024bb4d569d979fe5c13ffcd8/Screenshot_2024-08-19_at_6.07.46.png
 
 Binary operation
 
 ## Complement
-<aside>
-Represents negative numbers
-
-</aside>
+> Represents negative numbers
 
 ある数Aがある時、そのAに足して(1)0000…00000になる数字を補数という。
 
@@ -61,10 +55,7 @@ Represents negative numbers
     4. Overflow the most significant bit (add 1)
 
 ## Point number
-<aside>
-Represents numbers containing a decimal point
-
-</aside>
+> Represents numbers containing a decimal point
 
 ### Floating-point number
 
@@ -716,22 +707,16 @@ link to 命題論理
 
 - What is graph
     
-    <aside>
-     点集合 V、辺集合 E の順序対（ペア） G=(V,E) をグラフという。
-    
-    また、点集合 V の各要素 v1, v2, … のことを点、頂点、節点などと呼び、辺集合 E の各要素 e1, e2, … のことを辺、枝などと呼ぶ。
-    
-    </aside>
+    >  点集合 V、辺集合 E の順序対（ペア） G=(V,E) をグラフという。
+    >
+    > また、点集合 V の各要素 v1, v2, … のことを点、頂点、節点などと呼び、辺集合 E の各要素 e1, e2, … のことを辺、枝などと呼ぶ。
     
     > 順序対：数学で、ものに順序をつけて並べた組。ものがａ、ｂで、ａが先、ｂが後ならば、その順序対を（a,b）で表わす。
     > 
 
 # Tree
 
-<aside>
- Def: 閉路を持たない連結なグラフ
-
-</aside>
+>  Def: 閉路を持たない連結なグラフ
 
 〈性質〉
 
@@ -742,10 +727,7 @@ link to 命題論理
 
 # Forest
 
-<aside>
- Def: 閉路を持たないグラフ
-
-</aside>
+>  Def: 閉路を持たないグラフ
 
 〈性質〉
 
@@ -753,10 +735,7 @@ link to 命題論理
 
 # Rooted tree
 
-<aside>
- Def: あるノードを根にした木
-
-</aside>
+>  Def: あるノードを根にした木
 
 - Depth
     

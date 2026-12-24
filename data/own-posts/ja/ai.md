@@ -385,12 +385,7 @@ Name,Tags
 
 - Terminology
     
-    <aside>
-    
-    
-    There are many ways how `input` and `output` are called
-    
-    </aside>
+    > There are many ways how `input` and `output` are called
     
     |  | Input | Output |
     | --- | --- | --- |
@@ -408,10 +403,7 @@ The features of the input data correspond to each dimension of the vector.
     
     
 
-<aside>
- 教師あり学習では、回帰と分類が行われる。
-
-</aside>
+>  教師あり学習では、回帰と分類が行われる。
 
 # Regression
 
@@ -727,10 +719,7 @@ Modest hardware (8–16 GB):
 
 ### 1984~ AI研究の熱が再び
 
-<aside>
- アルゴリズム系の道具立ての拡大や投資の増加による。
-
-</aside>
+>  アルゴリズム系の道具立ての拡大や投資の増加による。
 
 Deep learningはこのブームの時に既に生まれていた。Expert systems（ある専門分野の知識を完全に学習させ、素人が質問したら答えてくれる）等も開発された。
 
@@ -827,12 +816,9 @@ Deep learningはこのブームの時に既に生まれていた。Expert system
 
 ## AI models 2
 
-<aside>
- 言語モデル（系列変換モデル）は兎に角、生成確率を計算するだけ！
-
-言語モデルはLM(N-gram LMとNeural LM)やSeq2seqに大分され、その中でも沢山ある。しかし結局は全て、$P(y_{t}|Y_{0:t-1})$をどうモデル化するかの違いである。
-
-</aside>
+>  言語モデル（系列変換モデル）は兎に角、生成確率を計算するだけ！
+>
+> 言語モデルはLM(N-gram LMとNeural LM)やSeq2seqに大分され、その中でも沢山ある。しかし結局は全て、$P(y_{t}|Y_{0:t-1})$をどうモデル化するかの違いである。
 
 # Formulation
 
@@ -864,10 +850,7 @@ $P(y_{t}|Y_{0:t-1})\approx P(y_{t}|\boldsymbol{Y}_{t-n+1:t-1})$
 
 - 1. Language Model
     
-    <aside>
-     Model the probability of generating text or words
-    
-    </aside>
+    >  Model the probability of generating text or words
     
     
     ### Neural LM
@@ -877,10 +860,7 @@ $P(y_{t}|Y_{0:t-1})\approx P(y_{t}|\boldsymbol{Y}_{t-n+1:t-1})$
     
     ### Sequence
     
-    <aside>
-     系列変換モデルは、言語モデルに「入力文」という条件が付いた条件付き言語モデルといえる。つまり、系列変換モデルは言語モデルから独立した何か特別なものではなく、言語モデルの延長線上にある。
-    
-    </aside>
+    >  系列変換モデルは、言語モデルに「入力文」という条件が付いた条件付き言語モデルといえる。つまり、系列変換モデルは言語モデルから独立した何か特別なものではなく、言語モデルの延長線上にある。
 
 ---
 

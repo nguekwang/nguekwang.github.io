@@ -543,11 +543,8 @@ The meaningfulness of grammar only becomes evident in a conceptualist semantics 
             1. 具体物自体が持つまとまり性に促され、conceptualizationのsubjectは人まとまりの塊そのものを捉えるcognitive processを実行することになる。
             2. 元々まとまり性をintrinsically持たず、それ自体としてはまとまり性を欠くもの。これによって纏まり性を持つとは考えづらいものでもまとまり性を持つものとして把握できる。e.g. a team
             
-            <aside>
-            💡 1. 石の一部を動かせば全体が動く。
-            2. 石が占めている空間をはっきり指定することができる。
-            
-            </aside>
+            > 💡 1. 石の一部を動かせば全体が動く。
+            > 2. 石が占めている空間をはっきり指定することができる。
             
             名詞の指示対象であるものを我々が行っている方法で把握するには、その***物を関係から切り離す(捨象する)***ことができなければならない。
             
@@ -641,12 +638,9 @@ Grammatical meanings and lexical meanings
 
 Grammatical meanings (like lexical meanings) consist in conceptial content construed in a certain manner.
 
-<aside>
-💡 construe: 構文解析する
-envisage: と想像する
-conceptual import: 概念的意味
-
-</aside>
+> 💡 construe: 構文解析する
+> envisage: と想像する
+> conceptual import: 概念的意味
 
 Talmy(1988b)
 
@@ -815,10 +809,7 @@ all four axes figure to some degree in every unit and every expression but a par
     そこから切り離すことはできない。(Langacker, 2016, translated by Tanaka)
     
 
-<aside>
-💡 delimit: 明確に区別する
-
-</aside>
+> 💡 delimit: 明確に区別する
 
 #### Problems
 
@@ -830,20 +821,14 @@ usage event, 言語が用いられる実際の事例におけるそのようなc
 
 It is essential not to think in terms of discrete structures in separate boxes.
 
-<aside>
-💡 apprehend
-anticipate(ante+capere)
-
-</aside>
+> 💡 apprehend
+> anticipate(ante+capere)
 
 - There is no strict boundary between what appears in the window and what does not, nor between what is linguistic and what is not.(Langacker, 2016)
     
     There is rather a gradation in terms of salience and centrality.
     
-    <aside>
-    💡
-    
-    </aside>
+    > 💡
     
     Indeed, everything in Figure 5 is involved to some extent in the characterization of every expression, including the ground, the broader context, and a vast array of background knowledge. Moreover, the current usage event is apprehended in relation to prior events as well as those anticipated in the subsequent discourse.
     
@@ -910,11 +895,8 @@ This is so even for a simple descriptive element like table, which merely names 
 
 And like any interaction, it is ***an intersubjective process where each interlocutor simulates the other’s experience***. It is aimed at achieving ***coordinated mental reference***[, whereby the interlocutors focus attention on the same conceived entity – the expression’s profile – within the same overall scope of awareness]. As shown in Figure 8, an expression’s meaning thus includes **both the onstage content and the offstage speaker-hearer interaction(舞台上のコンテンツと、舞台袖での話し手と聞き手のやりとり)**.
 
-<aside>
-💡 coordinated mental reference（心的指示の調整）
-interlocutor（話し手・聞き手）
-
-</aside>
+> 💡 coordinated mental reference（心的指示の調整）
+> interlocutor（話し手・聞き手）
 
 
 - (a) dress
@@ -1177,77 +1159,69 @@ $$
 * `[JavaScript](/b/lang/f/js)`
 * `[Python](/b/lang/py)`
 
-<details>
-    <summary>例題</summary>
-    <p>Here's the translated content from the image and the Mermaid.js syntax to represent the diagrams:
-    ### Translated Content for Notion
-    **Practice Problem**
-    In a certain programming language, an identifier starts with an English letter and is followed by any sequence of alphanumeric characters. When defined using BNF (Backus-Naur Form), which of the following can be included in "a"?
-    ```bnf
-    <digit> ::= 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9
-    <letter> ::= A | B | C | ... | X | Y | Z | a | b | c | ... | x | y | z
-    <identifier> ::= a
-    ```
-    Options:
-    - アイ (A) `<letter> <digit> | <identifier><letter> | <identifier><digit>`
-    - イ (I) `<letter> <digit> | <letter><identifier> | <identifier><digit>`
-    - ウ (U) `<letter> <identifier><digit> | <identifier><letter>`
-    - エ (E) `<letter> <identifier><digit> | <identifier><letter>`
-    Source: Information Technology Examination (Spring 2017, Question 4)
-    **Explanation:**
-    Let's go through the options step-by-step to confirm the conditions. 
-    First, as "It starts with an English letter," any options that have `<digit>` alone as a replacement rule can be eliminated. So, option アイ (A) is excluded.
-    - Invalid options:
-    - `<letter> <digit> | <identifier><letter> | <identifier><digit>`
-    - `<letter> <digit> | <letter><identifier> | <identifier><digit>`
-    Second, the condition is "followed by any sequence of alphanumeric characters." In the options, there is no `<digit>` following `<identifier>`. This means it does not fulfill the "followed by any sequence of alphanumeric characters" condition and is therefore invalid.
-    - Invalid option:
-    - `<letter> | <identifier><digit>`
-    Looking at option エ (E), it starts with an English letter and is defined to allow either digits or letters to follow. Therefore, this option is correct.
-    - Correct option:
-    - `<letter> <identifier><digit> | <identifier><letter>`
-    **Diagram in Mermaid.js Syntax**
-    For the diagram representation:
-    ```mermaid
+**例題**
+
+Here's the translated content from the image and the Mermaid.js syntax to represent the diagrams:
+### Translated Content for Notion
+**Practice Problem**
+In a certain programming language, an identifier starts with an English letter and is followed by any sequence of alphanumeric characters. When defined using BNF (Backus-Naur Form), which of the following can be included in "a"?
+```bnf
+<digit> ::= 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9
+<letter> ::= A | B | C | ... | X | Y | Z | a | b | c | ... | x | y | z
+<identifier> ::= a
+```
+Options:
+- アイ (A) `<letter> <digit> | <identifier><letter> | <identifier><digit>`
+- イ (I) `<letter> <digit> | <letter><identifier> | <identifier><digit>`
+- ウ (U) `<letter> <identifier><digit> | <identifier><letter>`
+- エ (E) `<letter> <identifier><digit> | <identifier><letter>`
+Source: Information Technology Examination (Spring 2017, Question 4)
+**Explanation:**
+Let's go through the options step-by-step to confirm the conditions. 
+First, as "It starts with an English letter," any options that have `<digit>` alone as a replacement rule can be eliminated. So, option アイ (A) is excluded.
+- Invalid options:
+- `<letter> <digit> | <identifier><letter> | <identifier><digit>`
+- `<letter> <digit> | <letter><identifier> | <identifier><digit>`
+Second, the condition is "followed by any sequence of alphanumeric characters." In the options, there is no `<digit>` following `<identifier>`. This means it does not fulfill the "followed by any sequence of alphanumeric characters" condition and is therefore invalid.
+- Invalid option:
+- `<letter> | <identifier><digit>`
+Looking at option エ (E), it starts with an English letter and is defined to allow either digits or letters to follow. Therefore, this option is correct.
+- Correct option:
+- `<letter> <identifier><digit> | <identifier><letter>`
+**Diagram in Mermaid.js Syntax**
+For the diagram representation:
+```mermaid
 graph TD
 A[<letter>] --> B[<digit>]
 A --> C[<identifier><letter>]
 A --> D[<identifier><digit>]
 E[Correct Answer] --> F[<letter> <identifier><digit> | <identifier><letter>]
 ```
-</p>
-</details>
 
-<details>
-    <summary>
-    </summary>
-    <p>
-    To make a computer execute tasks, we write commands in programming languages (for more details, see p.348). As stated above, formal languages can be represented in this way. Let’s look at a simple example to see how formal languages are constructed. Suppose there is a rule that sentences are composed of the following structure:
-    <Sentence> → <Subject> <Object> <Verb>
-    Then, let's assume that the subject, object, and verb are defined as shown below. The "|" symbol means "or".
-    ```
-    <Subject> → I | You | He | She
-    <Object> → Luggage | Money | Whales | Computer
-    <Verb> → Buy | Transport | Eat | Use
-    ```
-    By combining the defined <Subject>, <Object>, and <Verb> elements in a structure, we can create various sentences, much like a montage. This is a simple example of a formal language. By designing rules like these in detail, you can create a specific language.
-    </p>
-    $$
-    N=\{Sentence, Subject, Object, Predicate\}
-    $$
-    $$
-    T=\{私は、あなたは、彼は、彼女は、荷物を、鯨を、PCを、買う、運ぶ、食べる、使う \}
-    $$
-    $$
-    P={
-        S→<Sentence>, <Sentence>, <Predicate>
-        <Subject>
-        <Object>
-        <Object>
-        <Predicate>
-    }
-    $$
-</details>
+To make a computer execute tasks, we write commands in programming languages (for more details, see p.348). As stated above, formal languages can be represented in this way. Let’s look at a simple example to see how formal languages are constructed. Suppose there is a rule that sentences are composed of the following structure:
+<Sentence> → <Subject> <Object> <Verb>
+Then, let's assume that the subject, object, and verb are defined as shown below. The "|" symbol means "or".
+```
+<Subject> → I | You | He | She
+<Object> → Luggage | Money | Whales | Computer
+<Verb> → Buy | Transport | Eat | Use
+```
+By combining the defined <Subject>, <Object>, and <Verb> elements in a structure, we can create various sentences, much like a montage. This is a simple example of a formal language. By designing rules like these in detail, you can create a specific language.
+$$
+N=\{Sentence, Subject, Object, Predicate\}
+$$
+$$
+T=\{私は、あなたは、彼は、彼女は、荷物を、鯨を、PCを、買う、運ぶ、食べる、使う \}
+$$
+$$
+P={
+    S→<Sentence>, <Sentence>, <Predicate>
+    <Subject>
+    <Object>
+    <Object>
+    <Predicate>
+}
+$$
 
 ## linguistics
 
@@ -3127,6 +3101,7 @@ The student with short hair was older than the one with long hair.
 
 #### 自然言語
 そして生成AIの進化によって、もはや自分達が普段話す言語（**自然言語**）で命令を送ることができるようになってきています。[英語圏でバズったXの投稿](https://x.com/karpathy/status/1617979122625712128)では、
-> *The hottest new programming language is English<br>今最もアツいプログラミング言語は英語だ*
+> *The hottest new programming language is English\
+> 今最もアツいプログラミング言語は英語だ*
 
 と言われています。

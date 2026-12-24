@@ -76,11 +76,8 @@ genre: society
                 
                 定義の話をするときに、条件の話（〇〇だった「国家」である）なのか、機能の話（「国家」は〇〇という性質がある）なのか。
                 
-                <aside>
-                 条件：保持するべき特徴
-                機能；果たしている役割
-                
-                </aside>
+                >  条件：保持するべき特徴
+                > 機能；果たしている役割
                 
             - 誰が国家だと承認するのか、という
             - 国ができるプロセスの話
@@ -168,12 +165,9 @@ genre: society
                 
     - 3 Markisism
         
-        <aside>
-         マルクス主義
-        
-        マルクスという思想家に影響を受け、発展させてきた見方。
-        
-        </aside>
+        >  マルクス主義
+        >
+        > マルクスという思想家に影響を受け、発展させてきた見方。
         
         - 政治・経済の本質を支配と従属で捉える
         - 構造的なパワーに注目
@@ -186,11 +180,8 @@ genre: society
             
         - レーニン
             
-            <aside>
-             レーニン：国際経済システムと政治の関係性
-            -> ロシア革命（1917年3月11月）
-            
-            </aside>
+            >  レーニン：国際経済システムと政治の関係性
+            > -> ロシア革命（1917年3月11月）
             
         - トロツキー
             
@@ -308,14 +299,11 @@ WWI以前の国際政治は、ほぼ勢力均衡で説明される。
     あるいは同盟、すなわち脅威に対して他国と協力するか
     
 
-<aside>
-軍事大国=覇権国の出現を阻止することで
-**個別国家の生存をはかり**
-大国の軍事力に対抗できる軍事力を備えた同盟によって
-**戦争回避を目指す**
-政策
-
-</aside>
+> 軍事大国=覇権国の出現を阻止することで
+> **個別国家の生存をはかり**
+> 大国の軍事力に対抗できる軍事力を備えた同盟によって
+> **戦争回避を目指す**
+> 政策
 
 ## 細かい定義
 
@@ -597,10 +585,7 @@ National security, or national defence, is the security and defence of a soverei
 
 〇〇法って何でもある。空港法とかあるし…おもろそう。言語と同じ様に、全てを串刺しにする感じがいい。歴史の中で洗練されてきた感が良い。しかも、法律を解釈することで政治的意味がわかったりしそう。
 
-<aside>
-I like the feeling that law is a system of knowledge that mankind has created throughout the history.
-
-</aside>
+> I like the feeling that law is a system of knowledge that mankind has created throughout the history.
 
 ### Legal system
 

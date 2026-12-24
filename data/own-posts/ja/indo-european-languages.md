@@ -506,12 +506,9 @@ genre: languages
         
         話し手が、ある語を話題として紹介し、その語について何らかの説明を与えようとする
         
-        <aside>
-        💡
-        
-        無強勢īでトピック化された語は、多くの場合、その後に続く文中で指示代名詞によって受けられる。
-        
-        </aside>
+        > 💡
+        >
+        > 無強勢īでトピック化された語は、多くの場合、その後に続く文中で指示代名詞によって受けられる。
         
     - ちょっとした〜
     - 〜につき
@@ -532,10 +529,7 @@ genre: languages
     
 - 屈折
     
-    <aside>
-    💡 アクセントは複数接尾辞につく。
-    
-    </aside>
+    > 💡 アクセントは複数接尾辞につく。
     
     - -hā
         
@@ -573,12 +567,9 @@ genre: languages
                     
                 - -母音
                     
-                    <aside>
-                    💡 発音: グライド-y-を挟んだ-yeをつける。
-                    
-                    表記: 母音によって異なる（以下参照）。
-                    
-                    </aside>
+                    > 💡 発音: グライド-y-を挟んだ-yeをつける。
+                    >
+                    > 表記: 母音によって異なる（以下参照）。
                     
                     ### -ā, -ū
                     
@@ -590,10 +581,7 @@ genre: languages
                     
                     ハムザかی(最近はیが好まれる)
                     
-                    <aside>
-                    💡 サイレントではない-ه（hの発音）の場合はregularで、表記上の変更はない。
-                    
-                    </aside>
+                    > 💡 サイレントではない-ه（hの発音）の場合はregularで、表記上の変更はない。
                     
                     ---
                     
@@ -613,10 +601,7 @@ genre: languages
                 
                 - noun + noun, noun + pronoun
                     
-                    <aside>
-                    💡
-                    
-                    </aside>
+                    > 💡
                     
                 - adjective + adjective
                 - noun + adjective, pronoun + adjective
@@ -811,10 +796,7 @@ genre: languages
     
     [mī-(مى is written separately, but 繋げてもOK)] + [**present** stem] + [personal ending], na-(→nemī-), mī, ne
     
-    <aside>
-    💡 語幹が母音で始まる時は、mīの後に/y/が発音される。語幹が母音(especially /ā, ū/)で終わる時は、/y/が発音されるだけでなく実際にیも書かれる。
-    
-    </aside>
+    > 💡 語幹が母音で始まる時は、mīの後に/y/が発音される。語幹が母音(especially /ā, ū/)で終わる時は、/y/が発音されるだけでなく実際にیも書かれる。
     
 
 #### Past
@@ -831,10 +813,7 @@ genre: languages
     
     بود، بودند
     
-    <aside>
-    💡 PAST stemがī以外の母音で始まる動詞では、na-とPAST stemの間に渡り音/y/を表すىを挿入。
-    
-    </aside>
+    > 💡 PAST stemがī以外の母音で始まる動詞では、na-とPAST stemの間に渡り音/y/を表すىを挿入。
     
     1. **describe the action and state in the past**
     2. 確定した（と話し手が感じている）動作や状態に用いることもある。

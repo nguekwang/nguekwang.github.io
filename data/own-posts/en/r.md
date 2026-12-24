@@ -336,13 +336,11 @@ A relation has a join dependency when it can be losslessly decomposed into three
 
 A relation that has not been normalized at all — it may contain repeating groups, nested structures, or multi-valued cells with no defined primary key.
 
-<details>
-<summary>Breaking it down</summary>
+**Breaking it down**
 
 Think of a spreadsheet where one cell holds a comma-separated list of phone numbers, or where columns like `Phone1`, `Phone2`, `Phone3` repeat the same kind of data side by side. There is no consistent structure, and no reliable way to identify a single row. UNF is simply the raw, unprocessed state — the starting point before any cleanup begins.
 
 
-</details>
 
 
 ### 1NF — First Normal Form
@@ -350,13 +348,11 @@ Think of a spreadsheet where one cell holds a comma-separated list of phone numb
 
 Every cell holds exactly one atomic value, and the table has a well-defined primary key.
 
-<details>
-<summary>Breaking it down</summary>
+**Breaking it down**
 
 If a `Tags` column stores `"red, blue, green"` in one cell, that is a 1NF violation — you cannot query or join against individual tags reliably. The fix is to split those values into separate rows. Similarly, repeating column groups like `Phone1`, `Phone2`, `Phone3` must be collapsed into a child table. Once every cell is indivisible and every row is uniquely identifiable, the relation is in 1NF.
 
 
-</details>
 
 
 ### 2NF — Second Normal Form
@@ -364,13 +360,11 @@ If a `Tags` column stores `"red, blue, green"` in one cell, that is a 1NF violat
 
 Every non-key attribute depends on the whole primary key, not just part of it.
 
-<details>
-<summary>Breaking it down</summary>
+**Breaking it down**
 
 2NF only bites when the primary key is composite (made of two or more columns). Suppose the key is `(OrderID, ProductID)` and one column stores `CustomerName`. If `CustomerName` is determined by `OrderID` alone — regardless of which product — it does not belong in this table. Move it to an `Orders` table keyed by `OrderID` alone. If your primary key is a single column, 2NF is automatically satisfied.
 
 
-</details>
 
 
 ### 3NF — Third Normal Form
@@ -378,13 +372,11 @@ Every non-key attribute depends on the whole primary key, not just part of it.
 
 No non-key attribute is determined by another non-key attribute.
 
-<details>
-<summary>Breaking it down</summary>
+**Breaking it down**
 
 Imagine `EmployeeID → DepartmentID → DepartmentName`. Here `DepartmentName` is not directly tied to `EmployeeID` — it is only reachable through `DepartmentID`, which is itself a non-key column. That chain is a transitive dependency, and 3NF forbids it. The fix is to pull `DepartmentID → DepartmentName` into its own `Departments` table. Each non-key fact should hang directly off the key, with no intermediate hops.
 
 
-</details>
 
 
 ### BCNF — Boyce–Codd Normal Form
@@ -392,13 +384,11 @@ Imagine `EmployeeID → DepartmentID → DepartmentName`. Here `DepartmentName` 
 
 For every non-trivial functional dependency X -> Y, X must be a superkey — no exceptions.
 
-<details>
-<summary>Breaking it down</summary>
+**Breaking it down**
 
 3NF has a small loophole: it allows a non-superkey to determine a prime attribute (a column that belongs to some candidate key). BCNF closes that loophole entirely. A classic example: in `(Student, Course, Instructor)`, if each instructor teaches only one course then `Instructor → Course` holds — but `Instructor` is not a superkey. BCNF is violated. The trade-off is that decomposing to BCNF can make it impossible to enforce some constraints within a single table, which is why 3NF is sometimes preferred in practice.
 
 
-</details>
 
 
 ### 4NF — Fourth Normal Form
@@ -406,13 +396,11 @@ For every non-trivial functional dependency X -> Y, X must be a superkey — no 
 
 No non-trivial multivalued dependency exists unless its determinant is a superkey.
 
-<details>
-<summary>Breaking it down</summary>
+**Breaking it down**
 
 A multivalued dependency (X ->> Y) means the set of Y-values for a given X is completely independent of every other attribute. Consider `(Employee, Skill, Language)` where an employee can have any combination of skills and languages, with neither list depending on the other. Storing all `(Skill, Language)` pairs per employee creates redundant rows even though no functional dependency is broken. 4NF says: split independent multi-valued facts into separate tables — `(Employee, Skill)` and `(Employee, Language)`.
 
 
-</details>
 
 
 ### 5NF — Fifth Normal Form
@@ -420,13 +408,11 @@ A multivalued dependency (X ->> Y) means the set of Y-values for a given X is co
 
 Every join dependency in the relation is implied by its candidate keys.
 
-<details>
-<summary>Breaking it down</summary>
+**Breaking it down**
 
 5NF addresses situations where a table can be losslessly split into three or more smaller tables and then perfectly reconstructed by joining them back — and that decomposition is not forced by the keys alone. The textbook example is a `(Supplier, Part, Project)` table governed by a three-way business rule: a supplier provides a part for a project only if each binary combination (supplier–part, supplier–project, part–project) independently holds. Violating 5NF means redundant rows sneak in through this ternary constraint. In practice, 5NF violations are rare and hard to spot without deep domain knowledge.
 
 
-</details>
 
 
 ## Key Taxonomy

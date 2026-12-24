@@ -100,16 +100,11 @@ title: MDN JavaScript
     - [ECMAScript 言語仕様](https://tc39.es/ecma262/)（ECMA-262）
     - [ECMAScript 国際化 API 仕様](https://tc39.es/ecma402/)（ECMA-402）
     
-    <aside>
-    <img src="/icons/calculator_lightgray.svg" alt="/icons/calculator_lightgray.svg" width="40px" />
-    
-    いずれかのブラウザーが機能を実装した時点で、我々はそれを文書化するよう努めている。
-    
-    つまり、[ECMAScript の新機能の提案](https://github.com/tc39/proposals)の一部がすでにブラウザーに実装されている場合、MDN の記事の文書や例でそれらの新機能の一部が使用されることがある。
-    
-    多くの場合、これは[ステージ](https://tc39.es/process-document/) 3 から 4 の間に起こり、通常は仕様が正式に公開される前である。
-    
-    </aside>
+    > いずれかのブラウザーが機能を実装した時点で、我々はそれを文書化するよう努めている。
+    >
+    > つまり、[ECMAScript の新機能の提案](https://github.com/tc39/proposals)の一部がすでにブラウザーに実装されている場合、MDN の記事の文書や例でそれらの新機能の一部が使用されることがある。
+    >
+    > 多くの場合、これは[ステージ](https://tc39.es/process-document/) 3 から 4 の間に起こり、通常は仕様が正式に公開される前である。
     
 - JavaScript を [Java プログラミング言語](https://en.wikipedia.org/wiki/Java_(programming_language))と混同しないこと
     

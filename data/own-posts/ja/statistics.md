@@ -930,14 +930,11 @@ Simpson’s paradox
 
 ### 指数
 
-<aside>
- ある値を基準にして、他の値を基準値に対する**比**で表したもの
-
-異なる時点・地点での数量の比較を
-
-数字は人間が生み出したが、客観的で共通認識を作れて良い
-
-</aside>
+>  ある値を基準にして、他の値を基準値に対する**比**で表したもの
+>
+> 異なる時点・地点での数量の比較を
+>
+> 数字は人間が生み出したが、客観的で共通認識を作れて良い
 
 https://ai-trend.jp/basic-study/basic/distribution/
 
@@ -954,10 +951,7 @@ https://ai-trend.jp/basic-study/basic/distribution/
     試行回数を無限に増やせば正規分布に近くなるという性質。
     
 
-<aside>
- 飛ばしてるけど必ずやりたいこと:確率密度関数の導出
-
-</aside>
+>  飛ばしてるけど必ずやりたいこと:確率密度関数の導出
 
 degree_of_freedom: 自由に値を取れるデータの数のこと。サンプルサイズnの標本の自由度はnであり、基本的にはサンプルサイズがそのまま自由度となります。
 
@@ -1290,12 +1284,7 @@ $$
 - 空のセルは無視される。
 - 文字列は0と見做される。
     
-    <aside>
-    
-    
-    この機能のために正しい結果を得られなくなる可能性がある。
-    
-    </aside>
+    > この機能のために正しい結果を得られなくなる可能性がある。
     
 - 論理値は以下のように見做される。
     - `TRUE` が1
@@ -1311,12 +1300,9 @@ $$
 `VAR()`
 `VARA()` | 引数の数値を正規母集団と見做して**不偏分散**（母集団の分散の推定値）を求める。 |  |  |  |
 
-<aside>
- The `.P` in `VAR.P()` stands for "Population", which means the function calculates the variance for the entire population.
-
-The `.S` in `VAR.S()` stands for "Sample", which means the function calculates the variance for a sample of the population.
-
-</aside>
+>  The `.P` in `VAR.P()` stands for "Population", which means the function calculates the variance for the entire population.
+>
+> The `.S` in `VAR.S()` stands for "Sample", which means the function calculates the variance for a sample of the population.
 
 ## 2.3 標準偏差
 
@@ -1333,10 +1319,7 @@ The `.S` in `VAR.S()` stands for "Sample", which means the function calculates t
 - 空のセルは無視される。
 - 文字列は0と見做される。
     
-    <aside>
-    この機能のために正しい結果を得られなくなる可能性がある。
-    
-    </aside>
+    > この機能のために正しい結果を得られなくなる可能性がある。
     
 - 論理値は以下のように見做される。
     - `TRUE` が1
@@ -1576,13 +1559,11 @@ Cons: Pie chart 同士を比較することは困難
 
 ## Estimation
 
-<aside>
-Population parameter $\theta$
-
-- population mean $\mu$
-- population variance $\sigma^{2}$
-- population proportion $p$
-</aside>
+> Population parameter $\theta$
+>
+> - population mean $\mu$
+> - population variance $\sigma^{2}$
+> - population proportion $p$
 
 を求める方法は以下2通り。
 
@@ -2054,10 +2035,7 @@ $a\leq X \leq b$ |
 1. $p_{k}\geq0$ 
 2. $\sum ^{n}_{1}p_{k}=1$(This indicates that this is a PMF(Probability Mass Function))
 
-<aside>
-全ての$k$に関して、$p_{k}\leq 1$
-
-</aside>
+> 全ての$k$に関して、$p_{k}\leq 1$
 
 ## Continuous
 
@@ -2072,10 +2050,7 @@ $a\leq X \leq b$ |
         \end{cases}$
         
 
-<aside>
-全ての$a, b$に関して、$\int\limits_{a}^{b}$$f(x)dx\leq1$
-
-</aside>
+> 全ての$a, b$に関して、$\int\limits_{a}^{b}$$f(x)dx\leq1$
 
 - CDF(Cumulative Distribution Function)
     
@@ -2254,14 +2229,11 @@ $$
 -\frac{\sqrt{2}}{\sqrt{n}}\begin{pmatrix}n+\frac{1}{2}\end{pmatrix}<x\le\frac{\sqrt{2}}{\sqrt{n}}\begin{pmatrix}n+\frac{1}{2}\end{pmatrix}
 $$
 
-<aside>
-**Standardization**
-
-$x$軸に関して、平均を引いて標準偏差で割ることで、データを標準正規分布に従わせる操作。
-
-これにより、二項分布の平均が0、分散が1となるように変換され、正規分布と比較しやすくなります。
-
-</aside>
+> **Standardization**
+>
+> $x$軸に関して、平均を引いて標準偏差で割ることで、データを標準正規分布に従わせる操作。
+>
+> これにより、二項分布の平均が0、分散が1となるように変換され、正規分布と比較しやすくなります。
 
 ## $E(X)$$k$の全ての値から$n$を引く
 

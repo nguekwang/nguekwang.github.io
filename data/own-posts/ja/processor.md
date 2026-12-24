@@ -936,10 +936,7 @@ MLC(multiple-level-cell)
 TLC(triple-level-cell)
 
 
-<aside>
- highly integratable->USB_memory, SSD, memory for cellphone
-
-</aside>
+>  highly integratable->USB_memory, SSD, memory for cellphone
 
 **nor(every_byte)**
 
@@ -953,10 +950,7 @@ degree_of_integration: low
 
 
 
-<aside>
- high_reliability->firmware
-
-</aside>
+>  high_reliability->firmware
 
 NAND and NOR Types
 There are two main types of flash memory: NAND Flash Memory and NOR Flash Memory. The basic characteristics of each are as follows:

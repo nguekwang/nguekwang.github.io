@@ -45,8 +45,7 @@ This page provides a structured overview of the technology stack used in mobile 
 
 # Cross-Platform Approaches
 
-<details>
-<summary>React Native</summary>
+**React Native**
 
 **Language:** JavaScript / TypeScript
 
@@ -62,10 +61,8 @@ This page provides a structured overview of the technology stack used in mobile 
 **OTA updates:** Only the JS bundle can be updated over-the-air (e.g. via CodePush), bypassing App Store review. Native modules still require a full release.
 
 
-</details>
 
-<details>
-<summary>Flutter</summary>
+**Flutter**
 
 **Language:** Dart
 
@@ -75,10 +72,8 @@ This page provides a structured overview of the technology stack used in mobile 
 
 **Trade-off:** High rendering performance, but integration with platform-specific SDKs requires writing platform channels in Swift/Kotlin.
 
-</details>
 
-<details>
-<summary>Kotlin Multiplatform (KMP)</summary>
+**Kotlin Multiplatform (KMP)**
 
 **Language:** Kotlin
 
@@ -86,7 +81,6 @@ This page provides a structured overview of the technology stack used in mobile 
 
 **Trade-off:** More code than Flutter/RN, but preserves full native UI fidelity and platform API access.
 
-</details>
 
 ---
 

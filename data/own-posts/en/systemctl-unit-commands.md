@@ -1328,7 +1328,7 @@ systemctl list-unit-files --state=
 ## systemctl: options
 
 ## オプション
-<!-- TODO: integrate into "OPTIONS" section -->
+TODO: integrate into "OPTIONS" section
 ## `systemctl` — common queries
 ```bash
 # List all unit files and their enable state
@@ -1357,7 +1357,7 @@ systemctl list-units --type=service --state=active
 ### `--type` values
 
 `service`, `socket`, `target`, `device`, `mount`, `automount`, `swap`, `timer`, `path`, `slice`, `scope`
-<!-- 最悪、全削除 -->
+最悪、全削除
 
      -t, --type=
          The  argument  is  a  comma-separated list of unit types such as service and socket.

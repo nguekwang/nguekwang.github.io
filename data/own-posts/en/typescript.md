@@ -53,10 +53,7 @@ Reading the above article, you’ll realize the importance of static typing.
 
 - Functions
     
-    <aside>
-     in ts, i/o type can be specified.
-    
-    </aside>
+    >  in ts, i/o type can be specified.
     
     **input(parameter)**
     
@@ -76,10 +73,7 @@ Reading the above article, you’ll realize the importance of static typing.
     }
     ```
     
-    <aside>
-    you usually don’t need a return type annotation because TypeScript will infer the function’s return type based on its `return` statements.
-    
-    </aside>
+    > you usually don’t need a return type annotation because TypeScript will infer the function’s return type based on its `return` statements.
     
     ### そもそもjsの関数の種類がよくわかってない
     

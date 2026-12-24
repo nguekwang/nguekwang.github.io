@@ -49,4 +49,4 @@ customElements.define("my-component", MyComponent);
 ```
 
 自分でHTML要素を作る
-Vanilla JS（<script type="module">または<script>を使用する場合）では、HTML内におけるカスタム要素に対する<script>の配置順序が重要となる。
+Vanilla JS（`<script type="module">`または`<script>`を使用する場合）では、HTML内におけるカスタム要素に対する`<script>`の配置順序が重要となる。

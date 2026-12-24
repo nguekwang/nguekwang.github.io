@@ -396,7 +396,6 @@ It features
   - install and uninstall scripts
   - the ability to sync your local machine with a remote repository to automatically upgrade packages.
     - Pacman packages are a zipped tar format.
-</details>
 - 1.1.c. Servers
   - **build server**
   - **PGP server**

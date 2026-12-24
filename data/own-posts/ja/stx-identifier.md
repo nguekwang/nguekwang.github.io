@@ -353,7 +353,7 @@ layout: '@layout/Layout.astro'
         
         実引数と仮引数の数が違った時の挙動
         
-        <detials><summary>JS and Python</summary>
+        **JS and Python**
         
           There are differences between JavaScript (JS) and Python in how they handle arguments and defaults. Here are some key differences highlighted by your images:
             1. Default Argument Values:
@@ -371,7 +371,6 @@ layout: '@layout/Layout.astro'
             In summary, both languages allow for default argument values, but Python's named arguments provide more flexibility in argument ordering. When dealing with many arguments, both languages offer solutions, but JavaScript usually employs objects or rest parameters to group arguments, while Python has its own packing/unpacking mechanism.
             Let me know if you need more detailed comparisons or code examples!
         
-        </details>
 
         `![1000011823.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/d36be01f-c315-4c3e-890b-9b2043984cc4/6230aac3-4699-4241-af43-7732756fe875/1000011823.png)`
         
@@ -384,30 +383,25 @@ layout: '@layout/Layout.astro'
     
     [JS vs Python](https://www.notion.so/JS-vs-Python-113496eb7c9080cebf20d72d94e26777?pvs=21)
     
-    <aside>
-    
-    
-    変数として関数のスコープ内で使える。しかし、スキップできない上に数が多くなると順番間違いによるバグに繋がる。
-    
-    [Object as parameter](https://www.notion.so/Object-as-parameter-113496eb7c90800fb770d481c630e245?pvs=21)
-    
-    仮引数: 関数定義時に指定する
-    
-    実引数: 実行時に指定する
-    
-    - Default parameter
-        
-        実引数が `undefined`の時にデフォルトパラメーターが使われる。
-        
-        実引数が `null`の場合はデフォルトパラメータによる設定が行われない。
-        
-        ```jsx
-        function myFunction(”input” = “defaultParameter”){
-        	// Processing
-        };
-        ```
-        
-    </aside>
+    > 変数として関数のスコープ内で使える。しかし、スキップできない上に数が多くなると順番間違いによるバグに繋がる。
+    >
+    > [Object as parameter](https://www.notion.so/Object-as-parameter-113496eb7c90800fb770d481c630e245?pvs=21)
+    >
+    > 仮引数: 関数定義時に指定する
+    >
+    > 実引数: 実行時に指定する
+    >
+    > - Default parameter
+    >
+    >     実引数が `undefined`の時にデフォルトパラメーターが使われる。
+    >
+    >     実引数が `null`の場合はデフォルトパラメータによる設定が行われない。
+    >
+    >     ```jsx
+    >     function myFunction(”input” = “defaultParameter”){
+    >     	// Processing
+    >     };
+    >     ```
     
 - **processing**
 - **output** `return myOutput;`[optional]
@@ -431,33 +425,23 @@ layout: '@layout/Layout.astro'
         the same as variable/constant
         
     
-    <aside>
-    
-    
-    `return`文が実行されると、関数の処理がその時点で終了する。if文の中で処理を強制的に終わらせたりする際にもL使われる。
-    
-    `return`によって出力が関数から返されても、必ずしも実行文で出力を受け取る必要はない。
-    
-    ```jsx
-    function add(a, b) {
-        return a + b;
-    }
-    
-    add(5, 3);          // The value 8 is returned, but it's not used anywhere
-    result = add(5, 3)  // The value 8 is returned, and it's used as `result`
-    ```
-    
-    </aside>
+    > `return`文が実行されると、関数の処理がその時点で終了する。if文の中で処理を強制的に終わらせたりする際にもL使われる。
+    >
+    > `return`によって出力が関数から返されても、必ずしも実行文で出力を受け取る必要はない。
+    >
+    > ```jsx
+    > function add(a, b) {
+    >     return a + b;
+    > }
+    >
+    > add(5, 3);          // The value 8 is returned, but it's not used anywhere
+    > result = add(5, 3)  // The value 8 is returned, and it's used as `result`
+    > ```
     
 
 ## Name of functions
 
-<aside>
-
-
-Functions without name cannot be called, which means they cannot be (1)**used repeatedly** nor (2)**as recursive function.**
-
-</aside>
+> Functions without name cannot be called, which means they cannot be (1)**used repeatedly** nor (2)**as recursive function.**
 
 Both types of functions can be included as a property of an object.
 
@@ -511,14 +495,9 @@ function(input){
 
 ### Function Declaration(Named function)
 
-<aside>
-
-
-重複しても、機能が書き換えられるだけでエラーにならない。ただ、`package.json` で `“type”: “module”;`としておけばエラーを吐かせるようにできる。
-
-関数の処理内容を定義する前に実行できる。
-
-</aside>
+> 重複しても、機能が書き換えられるだけでエラーにならない。ただ、`package.json` で `“type”: “module”;`としておけばエラーを吐かせるようにできる。
+>
+> 関数の処理内容を定義する前に実行できる。
 
 ```jsx
 function myFunction(myInput){
@@ -531,14 +510,9 @@ function myFunction(myInput){
 
 右辺はAnonymous functionsである。ただ、変数や定数のように定義することで呼び出せるようになる。
 
-<aside>
-
-
-重複するとエラーになる。`const`で同じ関数を定義することになるから。
-
-関数の処理内容を定義する前に実行しようとするとエラーになる。`const`で設定されていない識別子を呼び出したらエラーになるから。
-
-</aside>
+> 重複するとエラーになる。`const`で同じ関数を定義することになるから。
+>
+> 関数の処理内容を定義する前に実行しようとするとエラーになる。`const`で設定されていない識別子を呼び出したらエラーになるから。
 
 ```jsx
 const myFunction = function(myInput){

@@ -179,10 +179,7 @@ virtual box つかうことがあるかもじゃけ、しっておいて。
 
 # Virtualization of OS
 
-<aside>
- virtualization of OS: use of SW to build a virtual layer over the HW so that the sys-HW work more effectively
-
-</aside>
+>  virtualization of OS: use of SW to build a virtual layer over the HW so that the sys-HW work more effectively
 
 
 hyper-V

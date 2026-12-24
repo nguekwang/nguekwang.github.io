@@ -329,79 +329,96 @@ zsh: mac defalut
 
 ssh
 
-<h1 id="shell">Shell</h1>
-<ul>
-<li>アップロードでファイルを作る</li>
-</ul>
-<h1 id="meta">Meta</h1>
-<h1 id="execution">Execution</h1>
-<p>execution arg</p>
-<p><code>"${@}"</code> represents all the arguments passed to the script
-or functions as separate quoted strings.</p>
-<p><code>"${*:1}"</code> behaves similarly but is more common for
-working with arrays, where <code>*</code> treats the arguments as a
-single string.</p>
-<p>`“$</p>
-<h1 id="control">Control</h1>
-<h2 id="loop">Loop</h2>
-<div class="sourceCode" id="cb1"><pre
-class="sourceCode bash"><code class="sourceCode bash"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="cf">for</span> <span class="ex">[VARIABLE]</span> in <span class="pp">[</span><span class="ss">LIST</span><span class="pp">]</span><span class="kw">;</span> <span class="cf">do</span></span>
-<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a>    <span class="co"># processing</span></span>
-<span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a><span class="cf">done</span></span></code></pre></div>
-<div class="sourceCode" id="cb2"><pre
-class="sourceCode bash"><code class="sourceCode bash"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a><span class="cf">while</span> <span class="ex">[CONDITION]</span><span class="kw">;</span> <span class="cf">do</span></span>
-<span id="cb2-2"><a href="#cb2-2" aria-hidden="true" tabindex="-1"></a>    <span class="co"># processing</span></span>
-<span id="cb2-3"><a href="#cb2-3" aria-hidden="true" tabindex="-1"></a><span class="cf">done</span></span></code></pre></div>
-<h1 id="content">Content</h1>
-<h2 id="noun">Noun</h2>
-<h3 id="variable">variable</h3>
-<div class="sourceCode" id="cb3"><pre
-class="sourceCode bash"><code class="sourceCode bash"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a><span class="bu">declare</span> <span class="at">-a</span> </span></code></pre></div>
-<div class="sourceCode" id="cb4"><pre
-class="sourceCode bash"><code class="sourceCode bash"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a><span class="bu">declare</span></span></code></pre></div>
-<h2 id="verb">Verb</h2>
-<ul>
-<li><p>log-in method</p>
-<ul>
-<li>local</li>
-<li>SSH
-<ul>
-<li>v1(fragile)
-<ul>
-<li>Rsa</li>
-</ul></li>
-<li>v2
-<ul>
-<li>rsa</li>
-<li>dsa</li>
-</ul></li>
-</ul></li>
-</ul>
-<p><code>ssh-keygen</code></p>
-<p>を実行すると、~/.sshディレクトリが作成される。</p>
-<p>rsaにはidentify id_rsa</p>
-<p>dsaにはid_dsa</p>
-<p>こうかいかぎ .pub というファイル</p>
-<ul>
-<li>ftp, sftp</li>
-<li>rdp</li>
-<li>vnc</li>
-<li>web-based</li>
-<li>kerberos</li>
-</ul></li>
-</ul>
-<p>シェルは， OS
-の機能を呼び出したり別のアプリケーションを呼び出したりするためのコマンド言語インタプリタです。</p>
-<p><strong>#!/bin/sh</strong></p>
-<p>sh(Bourne Shell)</p>
-<blockquote>
-<p>bash(we use most frequently) ksそh</p>
-</blockquote>
-<p>csh今は無き</p>
-<p>tcsh</p>
-<p>fish</p>
-<p>zsh: mac defalut</p>
-<p>ssh</p>
+# Shell
+
+- アップロードでファイルを作る
+
+# Meta
+
+# Execution
+
+execution arg
+
+`"${@}"` represents all the arguments passed to the script or functions as separate quoted strings.
+
+`"${*:1}"` behaves similarly but is more common for working with arrays, where `*` treats the arguments as a single string.
+
+`“$
+
+# Control
+
+## Loop
+
+```bash
+for [VARIABLE] in [LIST]; do
+    # processing
+done
+```
+
+```bash
+while [CONDITION]; do
+    # processing
+done
+```
+
+# Content
+
+## Noun
+
+### variable
+
+```bash
+declare -a 
+```
+
+```bash
+declare
+```
+
+## Verb
+
+- log-in method
+  - local
+  - SSH
+    - v1(fragile)
+      - Rsa
+    - v2
+      - rsa
+      - dsa
+
+  `ssh-keygen`
+
+  を実行すると、~/.sshディレクトリが作成される。
+
+  rsaにはidentify id_rsa
+
+  dsaにはid_dsa
+
+  こうかいかぎ .pub というファイル
+
+  - ftp, sftp
+  - rdp
+  - vnc
+  - web-based
+  - kerberos
+
+シェルは， OS の機能を呼び出したり別のアプリケーションを呼び出したりするためのコマンド言語インタプリタです。
+
+**#!/bin/sh**
+
+sh(Bourne Shell)
+
+> bash(we use most frequently) ksそh
+
+csh今は無き
+
+tcsh
+
+fish
+
+zsh: mac defalut
+
+ssh
 
 # shell
 

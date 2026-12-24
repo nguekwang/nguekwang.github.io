@@ -5,7 +5,7 @@ genre: programming
 
 ## ruby
 
-<img width="2388" height="1668" alt="Image" src="https://github.com/user-attachments/assets/8dda570b-7e7d-4f45-949d-1af29912d11a" />
+`![Image](https://github.com/user-attachments/assets/8dda570b-7e7d-4f45-949d-1af29912d11a)`
 - グローバル変数をメソッド内で変更して出力させるのは問題ないのか
 - 演算子一覧を把握する、JSとどう違うのか、という視点で。
 - 複数の変数に代入するにはどうすればいいのか
@@ -383,17 +383,13 @@ array.map { |element| block }
 クラスの中で呼び出すことができます。制約によってはクラスの外から呼び出すことができる。
 これらのインスタンスメソッドはオブジェクトのインスタンス変数つまりオブジェクトのステートにアクセスできる。
 
-</details>
 
 ---
 
 ### メソッドを呼びだそう
 メソッドは、以下の書き方で呼び出すことができます。
  
-<details>
-<summary>
-本文
-</summary>
+**本文**
 
 > メソッドはオブジェクトにメッセージを送ることで呼び出される。メッセージは、メソッドの名前に加えて、メソッドに必要なパラメータを添えたものだ。(因みに、メソッド呼び出しをメッセージという形式で表現するアイデアは、スモールトークからきている)。
 オブジェクトがメッセージを受け取ったら、次に対応するクラスを調べる。
@@ -402,16 +398,12 @@ array.map { |element| block }
 これらのインスタンスメソッドは、代わりにインスタンス変数にアクセスすることができます。
 つまり、オブジェクトのステートアクセスできるってわけです。
 
-</details>
 
 ---
 
 メソッド呼び出しの例
 
-<details>
-<summary>
-本文
-</summary>
+**本文**
 
 > メソッドとメッセージの作業は複雑に聞こえるかもしれません。しかし、実際にはとても自然なことです。いくつかメソッド呼び出しを見てみましょう。例のコードの矢印は対応する表現によって返される値を表しています。
 
@@ -427,16 +419,11 @@ array.map { |element| block }
 3行目では、数値を、その絶対値を計算させています。
 最後にサムに歌を演奏するようお願いしています。
 
-</details>
 
 ---
 他の言語(Java, C)との、メソッド呼び出しの違いを説明しています。関数に数値を入れてアウトプットを求める他の言語と比べ、Rubyでは常にオブジェクトを中心にメソッドが呼び出されていることが分かります。
 
-<details>
-<summary>
-本文
-
-</summary>
+**本文**
 
 > It's worth noting here a major difference between Ruby and most other languages. In (say) Java, you'd find the absolute value of some number by calling a separate function and passing in that number. You might write 
 
@@ -453,31 +440,23 @@ number=number.abs
 
 > The same applies to all Ruby objects: in C you'd write `strlen(name)`, while in Ruby it's `name.length`, and so on. This is part of what we mean when we say that Ruby is a genuine OO language.
 
-</details>
 
 ---
 
 ## 2. Rubyの基礎文法
 ここから基本的なRubyの構文について学べるそうです。
 
-<details>
-<summary>
-本文
-</summary>
+**本文**
 
 > ## Some Basic Ruby
 
-</details>
 
 ---
 
 だらだら読むのは面倒だろう、という理由で、とりあえず必要な事項だけ軽くさらってくれるみたいです。詳細は18章でやってくれるそうです。
 まずは、文字列どうしをくっつけるメソッドを例に、Rubyの特徴を追うこととしましょう。
 
-<details>
-<summary>
-本文
-</summary>
+**本文**
 
 > Not many people like to read heaps of boring syntax rules when they're picking up a new language. So we're going to cheat. In this section we'll hit some of the highlights, the stuff you'll just have to know if you're going to write Ruby programs. Later, in Chapter 18, which begins on page 199, we'll go into all the gory details.
 Let's start off with a simple Ruby program. We'll write a method that returns a string, adding to that string a person's name. We'll then invoke that method a couple of times.
@@ -494,7 +473,6 @@ puts sayGoodnight("Mary-Ellen")
 ```
 > First, some general observations. Ruby syntax is clean. You don't need semicolons at the ends of statements as long as you put each statement on a separate line. Ruby comments start with a `#` character and run to the end of the line. Code layout is pretty much up to you; indentation is not significant.
 
-</details>
 
 
 ```text
@@ -508,7 +486,6 @@ puts(sayGoodnight("John-Boy"))
 > This example also shows some Ruby string objects. There are many ways to create a string object, but probably the most common is to use string literals: sequences of characters between single or double quotation marks. The difference between the two forms is the amount of processing Ruby does on the string while constructing the literal. In the single-quoted case, Ruby does very little. With a few exceptions, what you type into the string literal becomes the string's value.
 > In the double-quoted case, Ruby does more work. First, it looks for substitutions---sequences that start with a backslash character---and replaces them with some binary value. The most common of these is "\n", which is replaced with a newline character. When a string containing a newline is output, the "\n" forces a line break.
 
-</details>
 
 ---
 
@@ -516,10 +493,7 @@ puts(sayGoodnight("John-Boy"))
 
 Samples of different names are given in Table 2.1 on page 10.
 
-<details>
-<summary>
-本文
-</summary>
+**本文**
 
 > We promised that this section would be brief. We've got just one more topic to cover: Ruby names. For brevity, we'll be using some terms (such as class variable) that we aren't going to define here. However, by talking about the rules now, you'll be ahead of the game when we actually come to discuss instance variables and the like later.
 
@@ -529,7 +503,6 @@ Samples of different names are given in Table 2.1 on page 10.
 
 `![Screenshot 2024-12-24 at 5.07.23 AM.png](https://qiita-image-store.s3.ap-northeast-1.amazonaws.com/0/3629535/5d3c3854-9cab-6dfc-04c7-83bd079ec5c3.png)`
 
-</details>
 
 #### c. 集合(集合とハッシュ)
 |言語|集合|ハッシュ|
@@ -599,10 +572,7 @@ histogram['key1'] = histogram['key1'] + 1
 histogram['key1'] # 1
 ```
 
-<details>
-<summary>
-本文
-</summary>
+**本文**
 
 > Ruby's arrays and hashes are indexed collections. Both store collections of objects, accessible using a key. With arrays, the key is an integer, whereas hashes support any object as a key. Both arrays and hashes grow as needed to hold new elements. It's more efficient to access array elements, but hashes provide more flexibility. Any particular array or hash can hold objects of differing types; you can have an array containing an integer, a string, and a floating point number, as we'll see in a minute.
 > You can create and initialize a new array using an array literal---a set of elements between square brackets. Given an array object, you can access individual elements by supplying an index between square brackets, as the next example shows.
@@ -674,7 +644,6 @@ histogram['key1'] = histogram['key1'] + 1
 
 > Array and hash objects have lots of useful methods: see the discussion starting on page 33, and the reference sections starting on pages 278 and 317, for details.
 
-</details>
 
 ---
 ## 3. Rubyの制御構文
@@ -705,7 +674,7 @@ printf
 ```
 `print`を引数なしで呼び出すと、`$_`の値が出力される。
 
-<details><summary>本文</summary>
+**本文**
 
 > # Reading and 'Riting
 > Ruby comes with a comprehensive I/O library. However, in most of the examples in this book we'll stick to a few simple methods. We've already come across two methods that do output. puts writes each of its arguments, adding a newline after each. print also writes its arguments, but with no newline. Both can be used to write to any I/O object, but by default they write to the console.
@@ -737,20 +706,17 @@ ARGF.each { |line|  print line  if line =~ /Ruby/ }
 ```
 > This uses the predefined object `ARGF`, which represents the input stream that can be read by a program.
 
-</details>
 
 ## 終わり!
 最後の一言が書いてあります。
 次の章からは**クラス**/**オブジェクト**など、上位概念を扱うようです。
 
-<details>
-<summary>本文</summary>
+**本文**
 
 > ## Onward and Upward
 > 以上です。いくつかのRubyの基本的機能の爆速紹介を終えました。オブジェクト、メソッド、文字列、コンテナ、正規表現をざっと見てきました。単純な制御構文を眺め、かなりいけてる繰り返し構文も体験しました。願わくは、本章があなたにとって本書の残りが理解するに十分なammunitionを与えたことを望みます。
 さあ、次へ進む時です。そしてよりハイレベルな場所へ。次は、クラス、オブジェクトを見ていきます。これまた、Rubyにおいてどちらも最上位の構造体です。 そしてRubyという言語全体において、非常に重要な土台となります。
 
-</details>
 
 ---
 
@@ -786,10 +752,7 @@ end
 square = square*square while square < 1000
 ```
 
-<details>
-<summary>
-本文
-</summary>
+**本文**
 
 > Ruby has all the usual control structures, such as `if` statements and `while` loops. Java, C, and Perl programmers may well get caught by the lack of braces around the bodies of these statements. Instead, Ruby uses the keyword `end` to signify the end of a body.
 ```ruby
@@ -842,7 +805,6 @@ square = square*square  while square < 1000
 
 > These statement modifiers should seem familiar to Perl programmers.
 
-</details>
 
 ---
 
@@ -900,7 +862,7 @@ a.each { |animal| puts animal }  # iterate over the contents
 *****3456abcde
 ```
 
-<details><summary>本文</summary>
+**本文**
 
 > This section briefly describes one of Ruby's particular strengths. We're about to look at code blocks: chunks of code that you can associate with method invocations, almost as if they were parameters. This is an incredibly powerful feature. You can use code blocks to implement callbacks (but they're simpler than Java's anonymous inner classes), to pass around chunks of code (but they're more flexible than C's function pointers), and to implement iterators.
 Code blocks are just chunks of code between braces or do...end.
@@ -979,7 +941,6 @@ cat -- dog -- horse --
 ```
 > Here we ask the number 5 to call a block five times, then ask the number 3 to call a block, passing in successive values until it reaches 6. Finally, the range of characters from "a" to "e" invokes a block using the method each.
 
-</details>
 
 ## ctl thread
 
@@ -1537,22 +1498,18 @@ Copy code
 
 正規表現とは、文字列を検索したり条件文にする時に、詳細な条件をつけられるものです。
 
-<details>
-<summary>
-冒頭でのお気持ち表明
-</summary>
+**冒頭でのお気持ち表明**
 
 Perl, Python, awkなどのスクリプト言語などにしかなく、著者はそれを*恥ずべきことだ*と言っている。
 テキスト処理をするのに非常に優れたツールであり、
 それだけで本がまるまる一冊かけてしまう(cf. "*Mastering Regular Expressions*")くらいに、正規表現は奥深い。
 ここでは深入りできないが、エッセンスを詰め込むつもりだ。詳細まで含めたものはこの本の後で設けるらしい。
 
-</details>
 
 * パターンを`/`と`/`の間に挟んだらよい。
 * Rubyにおいては、正規表現もオブジェクトのひとつ。
 
-<br><br>
+
 
 **どれかの文字列に一致する**
 ```ruby
@@ -1609,11 +1566,8 @@ line.sub(/Perl/, 'Ruby') # replace first 'Perl' with 'Ruby'
 line.gsub(/Python/, 'Ruby') # replace every 'Python' with 'Ruby'
 ```
 
-<details>
 
-<summary>
-本文
-</summary>
+**本文**
 
 > ## Regular Expressions
 > Most of Ruby's built-in types will be familiar to all programmers. A majority of languages have strings, integers, floats, arrays, and so on. However, until Ruby came along, regular expression support was generally built into only the so-called scripting languages, such as Perl, Python, and awk. This is a shame: regular expressions, although cryptic, are a powerful tool for working with text.
@@ -1655,7 +1609,6 @@ line.gsub(/Python/, 'Ruby') # replace every 'Python' with 'Ruby'
 
 > We'll have a lot more to say about regular expressions as we go through the book.
 
-</details>
 
 ---
 
@@ -1757,9 +1710,9 @@ Here’s an organized version of the text, dividing it into sections for better 
 3. インスタンス自体
 
 ### 1. 導入
-<!-- これまでの例を見て、Rubyがオブジェクト指向言語だという主張について疑問に思っているかもしれません。さて、この章ではその主張をどのように証明するかについて説明します。Rubyでクラスとオブジェクトを作成する方法や、Rubyが多くのオブジェクト指向言語よりも強力である点について見ていきます。その過程で、次の億ドル製品「インターネット対応ジャズ＆ブルーグラスジュークボックス」の一部を実装していきます。 -->
+これまでの例を見て、Rubyがオブジェクト指向言語だという主張について疑問に思っているかもしれません。さて、この章ではその主張をどのように証明するかについて説明します。Rubyでクラスとオブジェクトを作成する方法や、Rubyが多くのオブジェクト指向言語よりも強力である点について見ていきます。その過程で、次の億ドル製品「インターネット対応ジャズ＆ブルーグラスジュークボックス」の一部を実装していきます。
 
-<!-- 数ヶ月にわたる作業の結果、我々の高給取りの研究開発チームは、ジュークボックスには曲が必要だと結論しました。そこで、まずは「曲」を表すRubyのクラスを作成するのが良い考えだとわかりました。実際の曲には名前、アーティスト、再生時間があるので、プログラム内の曲オブジェクトにもそれらを持たせる必要があります。 -->
+数ヶ月にわたる作業の結果、我々の高給取りの研究開発チームは、ジュークボックスには曲が必要だと結論しました。そこで、まずは「曲」を表すRubyのクラスを作成するのが良い考えだとわかりました。実際の曲には名前、アーティスト、再生時間があるので、プログラム内の曲オブジェクトにもそれらを持たせる必要があります。
 
 まずは基本的なクラスSongを作成し、単一のメソッドinitializeだけを含めてみます。
 ```ruby
@@ -1779,21 +1732,21 @@ end
 
 これにより、オブジェクト(インスタンス)の状態(ステート, 変数などのこと)を設定するためのコードを書くことができます。
 
-<!-- Songクラスの場合、`initializ`eメソッドは3つのパラメータを受け取ります。 -->
+Songクラスの場合、`initializ`eメソッドは3つのパラメータを受け取ります。
 
 `.new()`の引数はメソッド内でローカル変数のように扱われ、ローカル変数の命名規則(小文字で始まる)に従う
 
 各オブジェクトはそれぞれ独自の曲を表しているので、Songオブジェクトごとに名前、アーティスト、再生時間を保持する必要があります。これには、オブジェクト内でインスタンス変数としてこれらの値を保存します。Rubyではインスタンス変数は名前の前に「@」を付けるだけで表現できます。
-<!-- 例えば、パラメータnameはインスタンス変数@nameに、artistは@artistに、durationは@durationにそれぞれ割り当てられます。 -->
+例えば、パラメータnameはインスタンス変数@nameに、artistは@artistに、durationは@durationにそれぞれ割り当てられます。
 
-<!-- では、この新しいクラスをテストしてみましょう。 -->
+では、この新しいクラスをテストしてみましょう。
 クラスの中身を見る方法
 ```ruby
 aSong = Song.new("Bicylops", "Fleck", 260)
 aSong.inspect  # => "#<Song:0x401b4924 @duration=260, @artist=\"Fleck\", @name=\"Bicylops\">"
 ```
 
-<!-- うまくいったようです。 -->
+うまくいったようです。
 デフォルトで、`inspect`メッセージは任意のオブジェクトに送信でき, オブジェクトのIDとインスタンス変数が表示されます。
 インスタンス変数が正しく設定されていることがわかります。
 
@@ -1828,19 +1781,19 @@ aSong.to_s  # => "Song: Bicylops--Fleck (260)"
 ```
 素晴らしい、進展があります。
 
-<!-- しかし、ここで少し微妙な点を見落としました。 -->
+しかし、ここで少し微妙な点を見落としました。
 
-<!-- Rubyがすべてのオブジェクトにto_sをサポートしていると述べましたが、その仕組みについては説明していませんでした。 -->
+Rubyがすべてのオブジェクトにto_sをサポートしていると述べましたが、その仕組みについては説明していませんでした。
 その答えは、継承、サブクラス化、そしてRubyがオブジェクトにメッセージを送る際にどのメソッドを実行するかをどのように決定するかに関係しています。
-<!-- これは次のセクションで扱う内容です。 -->
+これは次のセクションで扱う内容です。
 
 ### 2. 継承とメッセージ
 継承を使うと、別のクラスを基にして、新しいクラスを作成することができます。
-<!-- 例えば、私たちのジュークボックスには「曲」という概念があり、これをSongクラスで表現しています。 -->
-<!-- そこにマーケティング担当者がやってきて、カラオケ機能を追加するように言われました。 -->
-<!-- カラオケの曲は、他の曲とほとんどp同じですが（歌声は入っていませんが、それは問題ではありません）、歌詞とタイミング情報を持っています。 -->
-<!-- ジュークボックスがカラオケ曲を再生するとき、歌詞は曲の進行に合わせてジュークボックスの画面に流れる必要があります。 -->
-<!-- この問題に対処するためには、新しいクラスKaraokeSongを定義します。KaraokeSongはSongとほとんど同じですが、歌詞トラックを追加します。 -->
+例えば、私たちのジュークボックスには「曲」という概念があり、これをSongクラスで表現しています。
+そこにマーケティング担当者がやってきて、カラオケ機能を追加するように言われました。
+カラオケの曲は、他の曲とほとんどp同じですが（歌声は入っていませんが、それは問題ではありません）、歌詞とタイミング情報を持っています。
+ジュークボックスがカラオケ曲を再生するとき、歌詞は曲の進行に合わせてジュークボックスの画面に流れる必要があります。
+この問題に対処するためには、新しいクラスKaraokeSongを定義します。KaraokeSongはSongとほとんど同じですが、歌詞トラックを追加します。
 `Song`クラスから派生して`KaraokeSong`というサブクラスを作る例
 ```ruby
 class KaraokeSong < Song
@@ -2286,7 +2239,9 @@ prog.rb:4:in `=': can't modify frozen string (TypeError)
 カテゴリーとは、例えば「料理」「掃除」などだと考えてください。
 
 ### 1.1. クラスの構造
-**クラス**の中には**ステート**と**メソッド**があります。<br>料理で喩えます。**ステート**は「野菜」「肉」などの食材で、**メソッド**は「焼く」「茹でる」などの具体的な調理方法のことです。<br>掃除で喩えます。**ステート**は「壁」「床」などの対象で、**メソッド**は「雑巾掛け」「掃除機をかける」などの掃除方法のことです。
+**クラス**の中には**ステート**と**メソッド**があります。\
+料理で喩えます。**ステート**は「野菜」「肉」などの食材で、**メソッド**は「焼く」「茹でる」などの具体的な調理方法のことです。\
+掃除で喩えます。**ステート**は「壁」「床」などの対象で、**メソッド**は「雑巾掛け」「掃除機をかける」などの掃除方法のことです。
 
 ステートは名詞、メソッドは動詞
 

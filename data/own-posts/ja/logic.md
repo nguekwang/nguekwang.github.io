@@ -3,8 +3,7 @@ title: Logic
 genre: math
 ---
 
-<details>
-<summary>3 aspects of logic</summary>
+**3 aspects of logic**
 
 論証の正しさについての学
 
@@ -15,7 +14,6 @@ genre: math
 形式的真理の学
 
 
-</details>
 
 
 論理学の目標は「論証の正しさとは何か」を明確にすること

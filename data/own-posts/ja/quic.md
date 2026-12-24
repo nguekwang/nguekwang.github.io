@@ -36,9 +36,6 @@ UDP(port_numberでapplication識別、checksumでデータ破損チェック)+QU
     IP_adressが変わった時にconectionが維持される。
     
 
-<aside>
- 【UDPを使う理由】
-実際のインターネット上で実験しながら拡張が必要。
-NATやファイアウォールが使われているので、
-
-</aside>
+>  【UDPを使う理由】
+> 実際のインターネット上で実験しながら拡張が必要。
+> NATやファイアウォールが使われているので、

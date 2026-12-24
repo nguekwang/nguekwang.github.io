@@ -1327,7 +1327,7 @@ systemctl list-unit-files --state=
 ## systemctl：オプション
 
 ## オプション
-<!-- TODO: integrate into "OPTIONS" section -->
+TODO：「OPTIONS」セクションに統合する
 ## `systemctl`：よく使うクエリ
 ```bash
 # List all unit files and their enable state
@@ -1356,7 +1356,7 @@ systemctl list-units --type=service --state=active
 ### `--type` の値
 
 `service`, `socket`, `target`, `device`, `mount`, `automount`, `swap`, `timer`, `path`, `slice`, `scope`
-<!-- 最悪、全削除 -->
+最悪、全削除
 
      -t, --type=
          The  argument  is  a  comma-separated list of unit types such as service and socket.

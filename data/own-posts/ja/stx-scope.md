@@ -20,8 +20,8 @@ Ordinally…
 |---|---|---|---|---|
 | `let` | Script Scope | Function Scope | Block Scope | Module Scope |
 | `const` | Script Scope | Function Scope | Block Scope | Module Scope |
-| `var` | Global Scope | Function Scope | Placed in the scope outside the block<sup>\*1</sup> | Module Scope |
-| Function Declaration | Global Scope | Function Scope | Placed in the scope outside the block<sup>\*2</sup> | Module Scope |
+| `var` | Global Scope | Function Scope | Placed in the scope outside the block\*1 | Module Scope |
+| Function Declaration | Global Scope | Function Scope | Placed in the scope outside the block\*2 | Module Scope |
 
 \*1 For example, if the scope one level outside the `if` statement is a function scope, the variable is placed in the function scope.
 
