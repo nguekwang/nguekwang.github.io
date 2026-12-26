@@ -1,6 +1,6 @@
 {#- The blog, /<lang>/blog/: every post in this language, grouped by genre (blog_genres in data/site.yaml,
    each post's genre in its front matter), newest first within a genre. At the top, links to each genre.
-   Posts: data/posts/<code>/, data/own-posts/<code>/; built by build_blog() in tools/build.py. Layout: subpage.html.j2. -#}
+   Posts: data/blog/<code>/; built by build_blog() in tools/build.py. Layout: subpage.html.j2. -#}
 {% extends "subpage.html.j2" %}
 {% block content %}  <h1 class="page-h">{{ t.blog_h }}</h1>
   <ul class="toc">{% for g in genres %}

@@ -10,8 +10,8 @@
 model: claude-opus-5-5
 effort: high
 
-# Languages every English post in data/own-posts/en/ (the owner's notes, otherwise in one language
-# only) is machine-translated into, as data/own-post-translations/<code>/<slug>.md (the owner's choice).
+# Languages every English post in data/blog/en/ without `translate: all` (the owner's notes) is
+# machine-translated into, as data/blog/<code>/<slug>.md (the owner's choice).
 own_post_languages:
   - ja
 
