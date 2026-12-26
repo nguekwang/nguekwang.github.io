@@ -1,5 +1,6 @@
 ---
 title: 式と演算子
+genre: programming
 ---
 
 本章では、JavaScript言語のすべての演算子、式及びキーワードについて記述する。

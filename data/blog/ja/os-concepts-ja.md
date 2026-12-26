@@ -686,4 +686,4 @@ Arch Linux のキー割り当て・キーリマップ(setxkbmap, xmodmap, udev/h
 
 ## assembly
 
-アセンブリ言語の一覧と分類は [assembly-languages.md](../../../en/blog/assembly-language/) に分割した。
+アセンブリ言語の一覧と分類は [assembly-languages.md](../assembly-language/) に分割した。

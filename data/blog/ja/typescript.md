@@ -1,5 +1,6 @@
 ---
 title: TypeScript
+genre: programming
 ---
 
 [型構文を備えたJavaScript。](https://www.typescriptlang.org/)

@@ -1,5 +1,6 @@
 ---
 title: 条件分岐
+genre: programming
 ---
 
 # 1 真の条件に対してのみ処理を定義する

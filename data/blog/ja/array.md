@@ -1,5 +1,6 @@
 ---
 title: Array[コレクション]
+genre: programming
 ---
 
 実行可能：いいえ

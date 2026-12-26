@@ -1,5 +1,6 @@
 ---
 title: 記数法の底
+genre: computers
 ---
 
 | 基

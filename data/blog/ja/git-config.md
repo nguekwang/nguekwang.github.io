@@ -1,5 +1,6 @@
 ---
 title: .gitconfigの形式
+genre: dev-tools
 ---
 
 ## ファイルの場所

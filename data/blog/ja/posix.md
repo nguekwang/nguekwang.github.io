@@ -564,7 +564,7 @@ These files allow for extensive customization of the Zsh environment and behavio
 ## environment variable
 
 
-`/etc` ディレクトリの中身(System Identity & Locale, アカウント、ネットワーク、ブート ...)の一覧は [etc-directory.md](../../../en/blog/etc-directory/) に分割した。
+`/etc` ディレクトリの中身(System Identity & Locale, アカウント、ネットワーク、ブート ...)の一覧は [etc-directory.md](../etc-directory/) に分割した。
 
 
 ### Color automizer
@@ -585,7 +585,7 @@ These files allow for extensive customization of the Zsh environment and behavio
 
 # linux
 
-Linux ディストリビューション・インストール(ISO の書き込み、ミラー、ventoy)は [lpov.md](../../../en/blog/lpov/)、OS の種類(Android, DOS, iOS, Mac OS, Linux ディストリビューション)は [os-typology.md](../os-concepts-ja/) を参照。
+Linux ディストリビューション・インストール(ISO の書き込み、ミラー、ventoy)は [lpov.md](../lpov/)、OS の種類(Android, DOS, iOS, Mac OS, Linux ディストリビューション)は [os-typology.md](../os-concepts-ja/) を参照。
 
 
 ## Shell 0e991a32a31e4cc49dbbaa7b43553d5e

@@ -429,7 +429,7 @@ Get to know standard built-in objects [`Array`](https://developer.mozilla.org/en
     
     [developer.mozilla.org/en-US/docs/Web/JavaScript/Event_loop](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Event_loop)
 
-MDN Learn JavaScript ページの抜粋(Prerequisites, Modules, Solving common JavaScript problems, See also)は [documentation.md](../../../en/blog/documentation/) を参照。
+MDN Learn JavaScript ページの抜粋(Prerequisites, Modules, Solving common JavaScript problems, See also)は [documentation.md](../documentation/) を参照。
 
 ### [Internationalization API](https://developer.mozilla.org/en-US/docs/Web/JavaScript/JavaScript_technologies_overview#internationalization_api)
 
