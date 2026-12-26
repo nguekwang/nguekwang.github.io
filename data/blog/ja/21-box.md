@@ -59,8 +59,8 @@ genre: web
 **やめてほしい覚え方**: 内側から**コンテンツ**->**パディング**->**ボーダー**...」と丸暗記すること。
 **本質的な覚え方**:
 - まず、**コンテンツ**という長方形がある
-- 次に、それを囲む**ボーダー**がある
-- コンテンツとボーダーの間の空間が**パディング**、ボーダーの外側の空間が**マージン**である
+- 次に、その縁を**border**（境界）と呼ぶ
+- コンテンツとボーダーの間の空間が**padding**、ボーダーの外側の空間が**margin**である
 
 以上の覚え方を踏まえ、本稿では以下のような順番で説明していきます。
 1. コンテンツ
@@ -87,7 +87,7 @@ genre: web
 ```
 
 ## デフォルトの幅と高さを設定する
-```css:style.css
+```css
 .box {
     width: ;
     height: ;
@@ -106,7 +106,7 @@ genre: web
 
 基本的に、最大値には**相対単位**を、最小値には**絶対単位**を用いることが一般的です。
 
-```css:style.css
+```css
 .box {
     /* 横 */
     max-width: ;
@@ -135,11 +135,11 @@ genre: web
 │ └──────────────────────────────────────┘ │
 └──────────────────────────────────────────┘
 ```
-ボーダーに関しては、(**2.1.**)スタイル(**2.2.**)太さ(**2.3.**)色の３つの要素を設定できます。
-これら三つは、2.1~2.3
+ボーダーに関しては、style(**2.1.**), width(**2.2.**), color(**2.3.**)の3つの要素を設定できます。
+また、それを一括で設定することもできます(**2.4.**)。
 
 ## 2.1 ボーダーのスタイルのみを設定する
-```css:style.css
+```css
 .box {
     /* 辺ごとに分けて設定する */
     border-top-style: ;
@@ -152,7 +152,7 @@ genre: web
 }
 ```
 ## 2.2 ボーダーの太さのみを設定する
-```css:style.css
+```css
 .box {
     /* 辺ごとに分けて設定をする */
     border-top-width: ;
@@ -165,7 +165,7 @@ genre: web
 }
 ```
 ## 2.3 ボーダーの色のみを設定する
-```css:style.css
+```css
 .box {
     /* 辺ごとに異なる設定をする */
     border-top-color: ;
@@ -178,7 +178,7 @@ genre: web
 }
 ```
 ## 2.４ スタイル・太さ・色を一括で設定する
-```css:style.css
+```css
 .box {
     /* 辺ごとに分けて設定をする */
     border-top: STYLE WIDTH COLOR;
@@ -193,7 +193,7 @@ genre: web
 ## 2 【番外編】 角丸を設定する
 ボーダーは長方形ですが、角に丸みを持たせることもできます。
 丸みの半径を指定することで丸みの程度をカスタマイズできます。
-```css:style.css
+```css
 .box {
     /* 点ごとに分けて設定する */
     border-top-left-radius: ;
@@ -226,7 +226,7 @@ https://zenn.dev/yunaimatsu/articles/43adb58779c5c2
 │ └──────────────────────────────────────┘ │
 └──────────────────────────────────────────┘
 ```
-```css:style.css
+```css
 .box {
     /* 辺ごとに分けて設定する */
     padding-top: ;
@@ -256,7 +256,7 @@ https://zenn.dev/yunaimatsu/articles/43adb58779c5c2
 │ └──────────────────────────────────────┘ │
 └──────────────────────────────────────────┘
 ```
-```css:style.css
+```css
 .box {
     /* 辺ごとに分けて設定する */
     margin-top: ;
@@ -269,13 +269,13 @@ https://zenn.dev/yunaimatsu/articles/43adb58779c5c2
 }
 ```
 # ボックスモデルとスクロール
-```css:style.css
+```css
 scroll-behavior
 scroll-snap-type
 scroll-snap-align
 ```
 
-```css:style.css
+```css
 sroll-margin: ;
 -top: ;
 -right: ;
@@ -283,7 +283,7 @@ sroll-margin: ;
 -left: ;
 ```
 
-```css:style.css
+```css
 scroll-padding: ;
 -top: ;
 -right: ;
@@ -293,7 +293,7 @@ scroll-padding: ;
 
 # ボックスモデルの例外処理
 ## 要素同士の重なり・混合
-```css:style.css
+```css
 p {
     opacity: 0;
     opacity: NUM(0~1);
@@ -361,12 +361,12 @@ p {
 }
 ```
 ## 要素のはみ出し
-```css:style.css
+```css
 text-overflow
 ```
 
 ## 強制カラーモード
-```css:style.css
+```css
 p {
     forced-color-adjust: auto;
     forced-color-adjust: none;
@@ -375,7 +375,7 @@ p {
 ```
 
 ### 1 Box itself
-```css:style.css
+```css
 * {
     width: ;
     height: ;
@@ -390,7 +390,7 @@ p {
 ### 2 Padding
 パディングの大きさの設定の仕方は2通り。
 1. 四辺ごとに設定する
-```css:style.css
+```css
 * {
     padding-top: ;
     padding-right: ;
@@ -400,7 +400,7 @@ p {
 ```
 
 2. 四辺纏めて設定する
-```css:style.css
+```css
 * {
     margin: TOP RIGHT BOTTOM LEFT;
     }
@@ -409,7 +409,7 @@ p {
 ### 4 Margin
 マージンの大きさの設定の仕方は2通り。
 1. 四辺ごとに設定する
-```css:style.css
+```css
 * {
     padding-top: ;
     padding-right: ;
@@ -419,7 +419,7 @@ p {
 ```
 
 2. 四辺纏めて設定する
-```css:style.css
+```css
 * {
     padding: TOP RIGHT BOTTOM LEFT;
     }
@@ -502,7 +502,7 @@ The display property determines how an element participates in the page layout a
 ## Border Image
 
 まずはSYNOPSISです。一つずつわかりやすく解説していきます。
-```css:style.css
+```css
 .box {
     border-image-source: url([SRC]);
     border-image-width: [SIZE];
