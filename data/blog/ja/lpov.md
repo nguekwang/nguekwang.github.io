@@ -1,5 +1,6 @@
 ---
 title: 概要
+genre: linux
 ---
 
 ## `/usr`「Unix Sytem Resources」

@@ -1,5 +1,6 @@
 ---
 title: キーボード操作型ブラウザ
+genre: linux
 ---
 
 ## qutebrowserの入手可能性

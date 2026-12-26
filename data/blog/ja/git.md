@@ -209,10 +209,10 @@ git show <commit-id>
 
 ## Parts
 
-- [git-config.md](../../../en/blog/git-config/): `.gitconfig` の書式、場所、主要セクション、値の型、CLI クイックリファレンス
+- [git-config.md](../git-config/): `.gitconfig` の書式、場所、主要セクション、値の型、CLI クイックリファレンス
 - [git-dot-git.md](../git/): `.git` ディレクトリを読み解く記事と中身の一覧
-- [git-man.md](../../../en/blog/git-man/): git(1) man page(SYNOPSIS, OPTIONS, GIT COMMANDS, GUIDES, 識別子・用語)
-- [git-man-environment.md](../../../en/blog/git-man/): git(1) man page の ENVIRONMENT VARIABLES 以降(DISCUSSION, SECURITY, FURTHER DOCUMENTATION, SEE ALSO)
+- [git-man.md](../git-man/): git(1) man page(SYNOPSIS, OPTIONS, GIT COMMANDS, GUIDES, 識別子・用語)
+- [git-man-environment.md](../git-man/): git(1) man page の ENVIRONMENT VARIABLES 以降(DISCUSSION, SECURITY, FURTHER DOCUMENTATION, SEE ALSO)
 
 ## Additional notes (from Notion export)
 

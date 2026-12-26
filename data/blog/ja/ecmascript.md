@@ -1,5 +1,6 @@
 ---
 title: ECMAScript
+genre: programming
 ---
 
 ECMAScriptは、JavaScript言語の標準化された中核部分である。いかなるホスト環境にも依存せず、構文、型システム及び組み込みオブジェクトを定義する。ブラウザは`../web-api/`にあるWeb APIを、サーバは`es-tools/node-js/`にあるNode.jsのAPIを追加する。このディレクトリは言語そのものを扱う。

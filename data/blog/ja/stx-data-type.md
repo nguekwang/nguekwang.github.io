@@ -1,5 +1,6 @@
 ---
 title: 初期化
+genre: programming
 ---
 
 ```jsx

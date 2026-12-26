@@ -1,5 +1,6 @@
 ---
 title: espanso
+genre: linux
 ---
 
 ## main

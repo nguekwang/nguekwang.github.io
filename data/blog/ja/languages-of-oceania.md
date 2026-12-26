@@ -1,5 +1,6 @@
 ---
 title: オセアニアの言語
+genre: languages
 ---
 
 ## オセアニア

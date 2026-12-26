@@ -1,5 +1,6 @@
 ---
 title: git(1) マニュアルページ
+genre: dev-tools
 ---
 
 ----
