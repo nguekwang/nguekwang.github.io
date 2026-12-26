@@ -1,4 +1,7 @@
-
+---
+title: Webの歴史
+genre: web
+---
 
 ## 黎明期
 
