@@ -8,12 +8,12 @@ The source is data/i18n/en.yaml. A "unit" is one text value, or one whole list (
       Translate every unit whose English differs from en.yaml at git REF, and every unit that is
       missing from a language, into each machine-translated language (mt_notice is not empty).
       Units that did not change are left exactly as they are. Writes data/i18n/<code>.yaml.
-      Also translates every blog post (data/posts/en/<slug>.md) that changed since REF, or that a
-      language lacks, into every other language, the owner-written ones included (the owner's
-      choice for posts), and removes translations whose English post is gone. Does the same for
-      the English posts in data/own-posts/en/, into the languages of own_post_languages, as
-      data/own-post-translations/<code>/<slug>.md. A post that fails is left out and reported;
-      the next run tries it again, and build.py --check fails until it exists.
+      Also translates every English blog post (data/blog/en/<slug>.md) that changed since REF,
+      or that a language lacks, into the languages build.translation_languages() names (every
+      other language for a post with `translate: all`, the owner-written ones included; the
+      languages of own_post_languages for the owner's notes), as data/blog/<code>/<slug>.md, and
+      removes translations whose English post is gone. A post that fails is left out and
+      reported; the next run tries it again, and build.py --check fails until it exists.
       Uses the Claude Agent SDK; in CI it signs in with CLAUDE_CODE_OAUTH_TOKEN.
   python3 tools/translate.py --base REF --dry-run
       Only list what would be translated.
@@ -39,14 +39,13 @@ import yaml
 from build import (
     DATA,
     FRONT_MATTER,
-    OWN_POST_TRANSLATIONS,
-    OWN_POSTS,
-    POSTS,
     REFERENCE,
     ROOT,
     compare,
-    own_post_languages,
+    post_path,
+    read_blog,
     read_post,
+    translation_languages,
 )
 
 PLACEHOLDER = re.compile(r"\{\w+\}")
@@ -305,30 +304,36 @@ MARKDOWN_SHAPE = re.compile(r"^(#+ |[-*] |\d+\. |\||```)", re.MULTILINE)
 
 
 def post_sets(site):
-    """(English folder, folder of the translations, languages) for each kind of translated post."""
+    """[(slug, English file, (title, body), languages)] for each English post that is translated."""
+    sources, _, _ = read_blog(site["languages"])
     return [
-        (os.path.join(POSTS, REFERENCE), POSTS, [c for c in site["languages"] if c != REFERENCE]),
-        (os.path.join(OWN_POSTS, REFERENCE), OWN_POST_TRANSLATIONS, own_post_languages()),
+        (slug, post_path(code, slug), (meta["title"], body), codes)
+        for slug, (code, meta, body) in sources.items()
+        if (codes := translation_languages(site["languages"], code, meta))
     ]
 
 
-def english_posts(source):
-    """{slug: (title, body)} of every English post in the folder source."""
-    posts = {}
-    for name in sorted(os.listdir(source)) if os.path.isdir(source) else []:
-        slug = os.path.splitext(name)[0]
-        meta, body = read_post(os.path.join(source, name))
-        posts[slug] = (meta["title"], body)
-    return posts
+def moved_since(ref):
+    """{path now: path at git ref} of every file git sees as moved since ref."""
+    out = subprocess.run(
+        ["git", "diff", "-M", "--name-status", "--diff-filter=R", ref],
+        cwd=ROOT,
+        capture_output=True,
+        text=True,
+        check=True,
+    ).stdout
+    return {parts[2]: parts[1] for parts in (line.split("\t") for line in out.splitlines())}
 
 
-def english_post_at(ref, path):
+def english_post_at(ref, path, moved):
     """(title, body) of the English post at git ref, or None if it did not exist then.
 
-    Only the title and the body are translated, so a change to other front matter (genre) does
-    not count as a change.
+    Only the title and the body are translated, so a change to other front matter (genre,
+    translate) does not count as a change, and neither does moving the file (moved, from
+    moved_since()).
     """
     rel = os.path.relpath(path, ROOT)
+    rel = moved.get(rel, rel)
     out = subprocess.run(["git", "show", f"{ref}:{rel}"], cwd=ROOT, capture_output=True, text=True)
     m = FRONT_MATTER.match(out.stdout) if out.returncode == 0 else None
     return ((yaml.safe_load(m.group(1)) or {}).get("title"), m.group(2)) if m else None
@@ -337,14 +342,13 @@ def english_post_at(ref, path):
 def post_todo(ref, sets):
     """[(English file, translation file, code, slug)] to translate: changed since ref, or missing."""
     jobs = []
-    for source, target, codes in sets:
-        for slug, post in english_posts(source).items():
-            path = os.path.join(source, slug + ".md")
-            changed = post != english_post_at(ref, path)
-            for code in codes:
-                out = os.path.join(target, code, slug + ".md")
-                if changed or not os.path.exists(out):
-                    jobs.append((path, out, code, slug))
+    moved = moved_since(ref)
+    for slug, path, post, codes in sets:
+        changed = post != english_post_at(ref, path, moved)
+        for code in codes:
+            out = post_path(code, slug)
+            if changed or not os.path.exists(out):
+                jobs.append((path, out, code, slug))
     return jobs
 
 
@@ -401,35 +405,31 @@ def write_post(path, answer):
         f.write(f"---\n{front}---\n\n{answer['body'].strip()}\n")
 
 
-def prune_posts(sets):
-    """Remove translations whose English post no longer exists."""
-    for source, target, codes in sets:
-        slugs = set(english_posts(source))
-        for code in codes:
-            folder = os.path.join(target, code)
-            for name in os.listdir(folder) if os.path.isdir(folder) else []:
-                if os.path.splitext(name)[0] not in slugs:
-                    os.remove(os.path.join(folder, name))
-                    print(
-                        f"removed {os.path.relpath(os.path.join(folder, name), ROOT)} (no English post)"
-                    )
+def prune_posts(site, sets):
+    """Remove translations whose English post no longer exists or is not translated into them."""
+    wanted = {slug: codes for slug, _, _, codes in sets}
+    _, translations, _ = read_blog(site["languages"])
+    for slug, have in translations.items():
+        for code in have:
+            if code not in wanted.get(slug, []):
+                os.remove(post_path(code, slug))
+                print(f"removed {os.path.relpath(post_path(code, slug), ROOT)} (no English post)")
 
 
 def check_post_terms(cfg, en, sets):
     terms = protected(cfg, en)
     errors = []
-    for source, target, codes in sets:
-        for slug, (title, body) in english_posts(source).items():
-            for code in codes:
-                path = os.path.join(target, code, slug + ".md")
-                if not os.path.exists(path):
-                    continue
-                meta, text = read_post(path)
-                lost = missing_terms(terms, [title, body], [meta.get("title"), text])
-                if lost:
-                    errors.append(
-                        f"{os.path.relpath(path, ROOT)}: must keep {', '.join(lost)} as written in English"
-                    )
+    for slug, _, (title, body), codes in sets:
+        for code in codes:
+            path = post_path(code, slug)
+            if not os.path.exists(path):
+                continue
+            meta, text = read_post(path)
+            lost = missing_terms(terms, [title, body], [meta.get("title"), text])
+            if lost:
+                errors.append(
+                    f"{os.path.relpath(path, ROOT)}: must keep {', '.join(lost)} as written in English"
+                )
     return errors
 
 
@@ -521,8 +521,8 @@ def main():
     own = set(cfg.get("own_keys") or [])
     codes = machine_translated(site, texts)
 
-    # Blog posts are machine-translated into every other language, and the owner's English notes
-    # into the languages of own_post_languages (the owner's choices).
+    # English blog posts with `translate: all` are machine-translated into every other language,
+    # and the owner's English notes into the languages of own_post_languages (the owner's choices).
     sets = post_sets(site)
 
     if args.check:
@@ -558,7 +558,7 @@ def main():
     jobs = todo(en, base_en, texts, codes, own)
     posts = post_todo(args.base, sets)
     if not args.dry_run:
-        prune_posts(sets)
+        prune_posts(site, sets)
     if not jobs and not posts:
         print("nothing to translate")
         return

@@ -1,5 +1,5 @@
 {#- One blog post, /<lang>/blog/<slug>/, in this language.
-   Posts: data/posts/<code>/; built by build_blog() in tools/build.py. Layout: subpage.html.j2. -#}
+   Posts: data/blog/<code>/; built by build_blog() in tools/build.py. Layout: subpage.html.j2. -#}
 {% extends "subpage.html.j2" %}
 {% block back %}<p class="back"><a href="../">{{ t.blog_back }}</a></p>{% endblock %}
 {% block content %}{% for p in posts %}  <article>

@@ -1,6 +1,7 @@
 ---
 title: How were languages delimited?
 genre: languages
+translate: all
 ---
 
 Language families, branches and groups sort languages by what they share. A family gathers the languages that come from a common proto-language, a branch those that come from a common intermediate proto-language, and a group those with strong similarities and ties. But where one language ends and another begins cannot be drawn sharply.

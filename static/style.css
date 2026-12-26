@@ -481,7 +481,7 @@ dl.langs li {
   }
 }
 
-/* Blog posts (data/posts/, data/own-posts/, templates/post.html.j2). A wide table or code block
+/* Blog posts (data/blog/, templates/post.html.j2). A wide table or code block
    scrolls sideways inside its own box (.table-wrap, written by markdown() in tools/build.py, and
    pre), never the whole page. Code keeps its own line breaks, so it scrolls instead of wrapping. */
 /* Headings inside a post sit below the post title (.page-h, the large size): levels 1 and 2 use

@@ -1,7 +1,6 @@
 ---
 paths:
-  - "data/posts/**"
-  - "data/own-posts/**"
+  - "data/blog/**"
 ---
 
 # Post templates

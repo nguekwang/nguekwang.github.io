@@ -8,9 +8,8 @@ All page text lives in YAML under data/:
   data/publications.yaml  publications and theses (titles as written; labels from data/i18n)
   data/institutions.yaml  per institution and language: official name or our translation
   data/ai_tools.yaml      services that read a project's GitHub repository, and each project's repository
-  data/posts/<code>/<slug>.md  blog posts: YAML front matter (title) and a Markdown body, English first
-  data/own-posts/<code>/<slug>.md  blog posts written in one language only, shown in that language only
-  data/own-post-translations/<code>/<slug>.md  translations of the English ones of those posts
+  data/blog/<code>/<slug>.md  blog posts: YAML front matter and a Markdown body; the file with a
+                          genre is the source, the same name in another language its translation
 HTML structure lives in templates/. This script only joins the two.
 
 Usage:
@@ -83,16 +82,14 @@ AI_TOOLS_SLUG = "ai-tools"
 GITHUB_REPO = re.compile(r"[A-Za-z0-9-]+/[A-Za-z0-9._-]+")
 # Blog: the list of posts at /<lang>/<BLOG_SLUG>/, each post at /<lang>/<BLOG_SLUG>/<slug>/.
 BLOG_SLUG = "blog"
-POSTS = os.path.join(DATA, "posts")
-# Posts that exist in one language only (the owner's notes, kept as written): the owner's choice.
-OWN_POSTS = os.path.join(DATA, "own-posts")
-# Machine translations of the English posts in OWN_POSTS, into the languages that
-# own_post_languages() names: the owner's choice.
-OWN_POST_TRANSLATIONS = os.path.join(DATA, "own-post-translations")
+# Every post, one folder per language: data/blog/<code>/<slug>.md (read_blog()).
+BLOG = os.path.join(DATA, "blog")
 POST_SLUG = re.compile(r"[a-z0-9]+(?:-[a-z0-9]+)*")
-# Front matter of a post's source (data/posts/en/, data/own-posts/): its title and its genre, one of
-# blog_genres in data/site.yaml. A translation (data/posts/<code>/) holds only its title.
+# Front matter of a post's source: its title and its genre, one of blog_genres in data/site.yaml,
+# and `translate: all` on an English post that every language shows (translation_languages()).
+# A translation holds only its title.
 SOURCE_POST_FIELDS = {"title", "genre"}
+TRANSLATE_ALL = "all"
 POST_FIELDS = {"title"}
 # Front matter between two "---" lines at the top of a post.
 FRONT_MATTER = re.compile(r"\A---\n(.*?)\n---\n(.*)\Z", re.DOTALL)
@@ -471,76 +468,138 @@ def read_post(path):
     return (yaml.safe_load(m.group(1)) or {}, m.group(2)) if m else None
 
 
-def load_posts(codes, genres):
-    """Return (posts, errors) from data/posts/<code>/<slug>.md, newest first.
+def post_path(code, slug):
+    """data/blog/<code>/<slug>.md: a post in one language."""
+    return os.path.join(BLOG, code, slug + ".md")
 
-    English (data/posts/en/) is the source of every post; each other language has its own
-    translation of every English post, with the same slug, like the language files in data/i18n/.
-    A post's date is the date its English file was first committed, and its genre (one of
-    `genres`) is written in the English file.
+
+def where_post(code, slug):
+    return os.path.relpath(post_path(code, slug), ROOT)
+
+
+def read_blog(codes):
+    """Return (sources, translations, errors) from every file data/blog/<code>/<slug>.md.
+
+    A file whose front matter has a genre is the post's source, written in its folder's language:
+    sources is {slug: (code, front matter, body)}. Every other file is a machine translation of the
+    source with the same name: translations is {slug: {code: (front matter, body)}}. A slug has one
+    source, so a post's address never depends on the language.
     """
-    posts, errors = [], []
-    source = os.path.join(POSTS, REFERENCE)
-    slugs = sorted(os.listdir(source)) if os.path.isdir(source) else []
-    for name in slugs:
-        slug, ext = os.path.splitext(name)
-        if ext != ".md" or not POST_SLUG.fullmatch(slug):
-            errors.append(
-                f"data/posts/{REFERENCE}/{name}: a post is a kebab-case name ending in .md"
-            )
+    sources, translations, errors = {}, {}, []
+    for code in sorted(os.listdir(BLOG)) if os.path.isdir(BLOG) else []:
+        if code not in codes:
+            errors.append(f"data/blog/{code}/: not a language of the site")
             continue
+        for name in sorted(os.listdir(os.path.join(BLOG, code))):
+            slug, ext = os.path.splitext(name)
+            if ext != ".md" or not POST_SLUG.fullmatch(slug):
+                errors.append(f"data/blog/{code}/{name}: a post is a kebab-case name ending in .md")
+                continue
+            parsed = read_post(post_path(code, slug))
+            if not parsed:
+                errors.append(
+                    f"{where_post(code, slug)}: starts with front matter between two --- lines"
+                )
+                continue
+            meta, body = parsed
+            if "genre" not in meta:
+                translations.setdefault(slug, {})[code] = (meta, body)
+            elif slug in sources:
+                errors.append(
+                    f"{where_post(code, slug)}: data/blog/{sources[slug][0]}/{name} is already"
+                    " the source of this post (only the source has a genre)"
+                )
+            else:
+                sources[slug] = (code, meta, body)
+    return sources, translations, errors
+
+
+def translation_languages(codes, code, meta):
+    """Languages the source of a post, written in `code`, is machine-translated into.
+
+    English is the source of every translation. An English post with `translate: all` goes into
+    every other language; the other English posts (the owner's notes) into the languages of
+    own_post_languages(); posts in other languages are not translated (the owner's choices).
+    """
+    if code != REFERENCE:
+        return []
+    if meta.get("translate") == TRANSLATE_ALL:
+        return [c for c in codes if c != REFERENCE]
+    return own_post_languages()
+
+
+def load_posts(codes, genres):
+    """Return (posts, errors) from data/blog/<code>/<slug>.md, newest first.
+
+    Each post is shown in the language of its source and in each language it is translated into
+    (translation_languages()); every one of those translations must exist. A post's date is the
+    date its source was first committed, and its genre (one of `genres`) is written in the source.
+    """
+    sources, translations, errors = read_blog(codes)
+    for code in own_post_languages():
+        if code not in codes or code == REFERENCE:
+            errors.append(
+                f"data/translation.yaml own_post_languages: {code} is not a language to translate into"
+            )
+    posts = []
+    for slug, (code, meta, body) in sources.items():
+        where = where_post(code, slug)
+        fields = set(meta) - {"translate"}
+        if fields != SOURCE_POST_FIELDS:
+            errors.append(f"{where}: front matter holds exactly {sorted(SOURCE_POST_FIELDS)}")
+        if "translate" in meta and (code != REFERENCE or meta["translate"] != TRANSLATE_ALL):
+            errors.append(
+                f"{where}: translate is only for an English post, as `translate: {TRANSLATE_ALL}`"
+            )
+        genre, genre_errors = post_genre(where, meta, genres)
+        errors += genre_errors
         post = {
             "slug": slug,
-            "date": first_commit_date(os.path.join("data", "posts", REFERENCE, name)),
-            "genre": None,
+            "date": first_commit_date(os.path.relpath(post_path(code, slug), ROOT)),
+            "genre": genre,
             "langs": {},
         }
-        for code in codes:
-            where = f"data/posts/{code}/{name}"
-            path = os.path.join(POSTS, code, name)
-            if not os.path.exists(path):
-                errors.append(f"{where}: missing (every language has every English post)")
+        lang, lang_errors = post_lang(where, meta, body)
+        errors += lang_errors
+        post["langs"][code] = lang
+        have = translations.get(slug, {})
+        for target in translation_languages(codes, code, meta):
+            if target not in codes or target == code:
                 continue
-            source = code == REFERENCE
-            lang, meta, lang_errors = read_post_lang(
-                where, path, SOURCE_POST_FIELDS if source else POST_FIELDS
-            )
+            if target not in have:
+                errors.append(f"{where_post(target, slug)}: missing (a translation of {where})")
+                continue
+            t_meta, t_body = have[target]
+            t_where = where_post(target, slug)
+            if set(t_meta) != POST_FIELDS:
+                errors.append(f"{t_where}: front matter holds exactly {sorted(POST_FIELDS)}")
+            lang, lang_errors = post_lang(t_where, t_meta, t_body)
             errors += lang_errors
-            if source and meta:
-                post["genre"], genre_errors = post_genre(where, meta, genres)
-                errors += genre_errors
-            if lang:
-                post["langs"][code] = lang
+            post["langs"][target] = lang
         posts.append(post)
-    for code in codes:
-        folder = os.path.join(POSTS, code)
-        for name in sorted(os.listdir(folder)) if os.path.isdir(folder) else []:
-            if name not in slugs:
-                errors.append(f"data/posts/{code}/{name}: no English post with this name")
-    own, own_errors = load_own_posts(codes, genres, {p["slug"] for p in posts})
-    posts += own
-    errors += own_errors
+    shown = {p["slug"]: p["langs"] for p in posts}
+    for slug, have in translations.items():
+        for code in have:
+            if code not in shown.get(slug, {}):
+                errors.append(
+                    f"{where_post(code, slug)}: no source post (a file with a genre) translated"
+                    " into this language"
+                )
     # Newest first; posts not committed yet (no date) come first, as the newest.
     posts.sort(key=lambda p: p["date"] or datetime.date.max, reverse=True)
     return posts, errors
 
 
-def read_post_lang(where, path, fields):
-    """Return ({title, body}, front matter, errors) of one post file in one language."""
-    parsed = read_post(path)
-    if not parsed:
-        return None, None, [f"{where}: starts with front matter between two --- lines"]
-    meta, body = parsed
+def post_lang(where, meta, body):
+    """Return ({title, body}, errors) of one post file in one language."""
     errors = []
-    if set(meta) != fields:
-        errors.append(f"{where}: front matter holds exactly {sorted(fields)}")
     if not meta.get("title") or not body.strip():
         errors.append(f"{where}: the title or the body is empty")
-    return {"title": meta.get("title"), "body": Markup(render_markdown(body))}, meta, errors
+    return {"title": meta.get("title"), "body": Markup(render_markdown(body))}, errors
 
 
 def own_post_languages():
-    """Languages every English post in data/own-posts/ is machine-translated into."""
+    """Languages every English post without `translate: all` is machine-translated into."""
     return (load("translation.yaml") or {}).get("own_post_languages") or []
 
 
@@ -550,81 +609,6 @@ def post_genre(where, meta, genres):
     if genre not in genres:
         return None, [f"{where}: genre is one of blog_genres in data/site.yaml, not {genre!r}"]
     return genre, []
-
-
-def load_own_posts(codes, genres, taken):
-    """Return (posts, errors) from data/own-posts/<code>/<slug>.md.
-
-    Each of these posts is written in one language and is shown on that language's blog. An English
-    one is also shown in each language of own_post_languages(), from its translation at
-    data/own-post-translations/<code>/<slug>.md.
-    Its slug must differ from every other post's, so a post's address never depends on the language.
-    A post's date is the date its file was first committed.
-    """
-    posts, errors = [], []
-    seen = set(taken)
-    for code in sorted(os.listdir(OWN_POSTS)) if os.path.isdir(OWN_POSTS) else []:
-        if code not in codes:
-            errors.append(f"data/own-posts/{code}/: not a language of the site")
-            continue
-        for name in sorted(os.listdir(os.path.join(OWN_POSTS, code))):
-            where = f"data/own-posts/{code}/{name}"
-            slug, ext = os.path.splitext(name)
-            if ext != ".md" or not POST_SLUG.fullmatch(slug):
-                errors.append(f"{where}: a post is a kebab-case name ending in .md")
-                continue
-            if slug in seen:
-                errors.append(f"{where}: another post has the same name")
-                continue
-            seen.add(slug)
-            lang, meta, lang_errors = read_post_lang(
-                where, os.path.join(OWN_POSTS, code, name), SOURCE_POST_FIELDS
-            )
-            errors += lang_errors
-            if lang:
-                genre, genre_errors = post_genre(where, meta, genres)
-                errors += genre_errors
-                date = first_commit_date(os.path.join("data", "own-posts", code, name))
-                posts.append({"slug": slug, "date": date, "genre": genre, "langs": {code: lang}})
-    errors += add_own_post_translations(codes, posts)
-    return posts, errors
-
-
-def add_own_post_translations(codes, posts):
-    """Add each English own post's translations to its "langs"; return the errors."""
-    errors = []
-    english = {p["slug"]: p for p in posts if REFERENCE in p["langs"]}
-    targets = own_post_languages()
-    for code in targets:
-        if code not in codes or code == REFERENCE:
-            errors.append(
-                f"data/translation.yaml own_post_languages: {code} is not a language to translate into"
-            )
-            continue
-        for slug, post in english.items():
-            where = f"data/own-post-translations/{code}/{slug}.md"
-            path = os.path.join(OWN_POST_TRANSLATIONS, code, slug + ".md")
-            if not os.path.exists(path):
-                errors.append(
-                    f"{where}: missing (every English own post is translated into {code})"
-                )
-                continue
-            lang, _, lang_errors = read_post_lang(where, path, POST_FIELDS)
-            errors += lang_errors
-            if lang:
-                post["langs"][code] = lang
-    folders = (
-        sorted(os.listdir(OWN_POST_TRANSLATIONS)) if os.path.isdir(OWN_POST_TRANSLATIONS) else []
-    )
-    for code in folders:
-        for name in sorted(os.listdir(os.path.join(OWN_POST_TRANSLATIONS, code))):
-            slug, ext = os.path.splitext(name)
-            if code not in targets or ext != ".md" or slug not in english:
-                errors.append(
-                    f"data/own-post-translations/{code}/{name}: no English own post with this name"
-                    f" to translate into a language of own_post_languages"
-                )
-    return errors
 
 
 def post_date(site, code, date):
