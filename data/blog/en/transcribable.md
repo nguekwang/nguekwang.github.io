@@ -49,7 +49,7 @@ This directory holds Markdown transcriptions of the image files in `notes/images
 - [news-2022-new-york-times-and-clippings.md](../news-2022-new-york-times-and-clippings/): 新聞記事 2022 (The New York Times と切り抜き、画像の書き起こし)
 - [physics-chemistry.md](../chemistry/): 物理と化学 (画像の書き起こし)
 - [productivity-tools-keyboard-mac.md](../productivity-tools-keyboard-mac/): キーボード操作と作業効率化ツール (画像の書き起こし)
-- [programming-javascript-python.md](../programming-javascript-python/): プログラミング: JavaScript・Python・開発ツール (画像の書き起こし)
+- [web-programming-javascript-python.md](../web-programming-javascript-python/): プログラミング: JavaScript・Python・開発ツール (画像の書き起こし)
 - [psychiatry.md](../psychiatry/): 世界の思想: 精神医学における「異常者」の生成 スライド1-4
 - `[romanian-verbs-indicative.md](romanian-verbs-indicative.md)`: ルーマニア語 動詞の活用: 直説法 (画像の書き起こし)
 - `[romanian-verbs-moods-forms-pronouns.md](romanian-verbs-moods-forms-pronouns.md)`: ルーマニア語 接続法・条件法・命令法・準動詞・再帰動詞・代名詞 (画像の書き起こし)

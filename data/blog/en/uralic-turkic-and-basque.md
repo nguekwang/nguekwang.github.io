@@ -5,15 +5,11 @@ genre: languages
 
 ## basque
 
-## Basque
-
 はいbai
 
 いいえez
 
 - map
-    
-    
 
 A B [copula]
 

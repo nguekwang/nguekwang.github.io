@@ -3,6 +3,10 @@ title: SQL
 genre: data
 ---
 
+# Goal
+
+
+
 ### SQL（Structured Query Language）
 
 SQLは四つの下位言語に分けられ、それぞれが固有の役割を担う。
@@ -71,9 +75,7 @@ CREATE TABLE users (
 CREATE INDEX idx_users_email ON users (email);
 ```
 
-
 **例：CREATE VIEW**
-
 
 ```sql
 CREATE VIEW active_users AS
@@ -85,12 +87,9 @@ WHERE status = 'active';
 
 ## 読み取り
 
-
 DDLの読み取り操作は、データベースオブジェクトの構造を調べる。
 
-
 **コマンド**
-
 
 | コマンド | 説明 |
 |---|---|
@@ -111,11 +110,9 @@ DDLの読み取り操作は、データベースオブジェクトの構造を�
 
 **例：DESCRIBE**
 
-
 ```sql
 DESCRIBE users;
 ```
-
 
 **例：INFORMATION_SCHEMA**
 

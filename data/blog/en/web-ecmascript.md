@@ -6,7 +6,7 @@ genre: programming
 ECMAScriptは、JavaScript言語の標準化された中核部分である。
 いかなるホスト環境にも依存せず、構文、型システム及び組み込みオブジェクトを定義する。
 
-ブラウザは`../web-api/`にあるWeb APIを、サーバは`es-tools/node-js/`にあるNode.jsのAPIを追加する。このディレクトリは言語そのものを扱う。
+ブラウザは`../web-web-api/`にあるWeb APIを、サーバは`es-tools/web-node-js/`にあるNode.jsのAPIを追加する。このディレクトリは言語そのものを扱う。
 
 ## トピック
 
@@ -38,7 +38,7 @@ ECMAScriptは、JavaScript言語の標準化された中核部分である。
 | `orthographic-rules.md` | 正書法の規則 |
 | `pkg-module.md`、`pkg-importion.md` | モジュール、インポート及びエクスポート |
 | `es-api.md` | 3つのAPI体系：ECMAScript、Web及びNode.js |
-| `typescript.md` | TypeScript：型付きのスーパーセット |
+| `web-typescript.md` | TypeScript：型付きのスーパーセット |
 
 ## 注記
 
@@ -143,6 +143,6 @@ Ambient Light Sensor API - 光センサのデータ
 | `history.md` | JavaScriptの歴史 |
 | `documentation.md` | MDNのJavaScriptサイトの構成、JavaScriptのランディングページ、チュートリアル |
 | `mdn-js-reference.md` | MDNリファレンスの抜粋：式と演算子、標準組み込みオブジェクト |
-| `doc-mozilla.md` | JavaScriptとは何か、どのように実行されるか、JavaScript及びECMAScriptという用語（注記付き） |
+| `web-doc-mozilla.md` | JavaScriptとは何か、どのように実行されるか、JavaScript及びECMAScriptという用語（注記付き） |
 | `doc-mozilla-learning-path.md` | MDNが推奨する学習パス、リファレンス及びJavaScript技術の概要（DOM API、実装、シェル、ツール） |
 | `dev-web/` | JavaScriptの上に構築されたWebフレームワーク |

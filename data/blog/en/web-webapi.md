@@ -3,7 +3,7 @@ title: Web API
 genre: web
 ---
 
-Web APIとは、ブラウザがJavaScriptに公開するインターフェースであり、スクリプトはこれを通じてページ、ネットワーク、デバイス及びブラウザのストレージにアクセスできる。`../ecmascript/`にある言語コアは、単独ではこれらのいずれにも触れることができない。Web APIは言語とプラットフォームとの橋渡しをするものであり、それゆえ言語の内部ではなく独立したカテゴリーに置かれている。
+Web APIとは、ブラウザがJavaScriptに公開するインターフェースであり、スクリプトはこれを通じてページ、ネットワーク、デバイス及びブラウザのストレージにアクセスできる。`../web-ecmascript/`にある言語コアは、単独ではこれらのいずれにも触れることができない。Web APIは言語とプラットフォームとの橋渡しをするものであり、それゆえ言語の内部ではなく独立したカテゴリーに置かれている。
 
 ## 3つのAPIサーフェス
 
@@ -15,7 +15,7 @@ Web APIとは、ブラウザがJavaScriptに公開するインターフェース
 | Web API | WHATWG / W3C | ブラウザのみ |
 | Node.js API | Node.js | サーバーのみ |
 
-ここで扱うのはWeb APIサーフェスのみである。ECMAScript APIは`../ecmascript/`で、Node.js APIは`../ecmascript/es-tools/node-js/`で扱う。
+ここで扱うのはWeb APIサーフェスのみである。ECMAScript APIは`../web-ecmascript/`で、Node.js APIは`../web-ecmascript/es-tools/web-node-js/`で扱う。
 
 ## Web APIのファミリー
 

@@ -3,8 +3,7 @@ title: 記数法の底
 genre: computers
 ---
 
-| 基
-数 | 綴り | IPA |
+| 基数 | 綴り | IPA |
 | --- | --- | --- |
 | 1 | Unary | /ˈjuːnəri/ |
 | 2 | Binary | /ˈbaɪnəri/ |

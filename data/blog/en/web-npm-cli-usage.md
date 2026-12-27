@@ -1233,7 +1233,7 @@ npm環境を確認する
     - [npm whoami](https://docs.npmjs.com/cli/v10/commands/npm-whoami)
 - [npx](https://docs.npmjs.com/cli/v10/commands/npx)
 
-`npm -l`の出力（全コマンドの使い方）は[npm-cli-usage.md](../npm-cli-usage/)、`npm help config` / `npm help 7 config` / `npm --help`の出力は[npm-help-config.md](../npm-cli-usage/)を参照。
+`npm -l`の出力（全コマンドの使い方）は[web-npm-cli-usage.md](../web-npm-cli-usage/)、`npm help config` / `npm help 7 config` / `npm --help`の出力は[npm-help-config.md](../web-npm-cli-usage/)を参照。
 
 パッケージ管理のためのコマンド
 1. 初期化
@@ -1968,7 +1968,7 @@ Node.jsの開発では、多くの**パッケージ**を使用する。パッケ
 | ファイル | トピック |
 | --- | --- |
 | `pkg-management.md` | カテゴリ別のnpmコマンド、アルファベット順のすべてのコマンド、パッケージ管理のワークフロー（init、install、update ...） |
-| `npm-cli-usage.md` | `npm -l`の出力：すべてのnpmコマンドの使い方 |
+| `web-npm-cli-usage.md` | `npm -l`の出力：すべてのnpmコマンドの使い方 |
 | `npm-help-config.md` | `npm help config` / `npm help 7 config` / `npm --help`の出力 |
-| `package-json.md` | package.json：サンプル、公開時のフィールド |
+| `web-package-json.md` | package.json：サンプル、公開時のフィールド |
 | `package-json-execution.md` | package.json：実行時のフィールド（scripts、dependencies、engines ...） |

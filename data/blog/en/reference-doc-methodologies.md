@@ -48,7 +48,7 @@ OSSリポジトリ全体の構造を説明するための方法論である。�
 
 ### 模範例：まず既存の例を読む
 
-新たに作成する前に、構造、文体及び粒度を合わせるため、既存の整った例を読む。（当初の例は、OSの基盤->制御->支援という軸で整理された`data-lake/linux/docs/LINUX_REPO_DIRECTORY.md`と、階層化アーキテクチャの軸で整理された`data-lake/browser/engines/chromium/CHROMIUM_REPO_DIRECTORY.md`である。これらは本リポジトリではなく、別の個人リポジトリに置かれていた。）
+新たに作成する前に、構造、文体及び粒度を合わせるため、既存の整った例を読む。（当初の例は、OSの基盤->制御->支援という軸で整理された`data-lake/linux/docs/LINUX_REPO_DIRECTORY.md`と、階層化アーキテクチャの軸で整理された`data-lake/web-browser/engines/chromium/CHROMIUM_REPO_DIRECTORY.md`である。これらは本リポジトリではなく、別の個人リポジトリに置かれていた。）
 
 ### 出力構造（この順序で記載する）
 

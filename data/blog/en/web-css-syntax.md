@@ -20,7 +20,7 @@ p {
 }
 ```
 
-2. @ rules
+## 2. @ rules
 
 @media (max-width: 600px) { ... }
 @import "style.css";

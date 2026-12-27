@@ -55,12 +55,8 @@ Mermaid renders diagrams from text in a fenced code block tagged `mermaid`. It i
 }%%
 ```
 
-
 ## Frameworks Note
 
----
-layout: '@layout/Layout.astro'
----
 # スクラッチはやめよう
 スクラッチ開発は、コスパが悪すぎるのでやめましょう。フレームワークを敬遠する人がよく言う「重くなる」「CSRだとUXが悪化する」は全くの嘘で、フレームワークでデフォルトで再現できること（レスポンシブやミニマムサイズ）を0からCSSやJS/TSで書くとその方が何百倍も重く、可読性の低いプロジェクトになります。
 # PostCSS

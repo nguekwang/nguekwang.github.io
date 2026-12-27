@@ -126,7 +126,7 @@ the [ECMAScript Internationalization API specification](https://tc39.es/ecma402/
 
 # 何から学べばいいか、公式からのおすすめ
 
-公式(MDN)が勧める学習の順序、レファレンス、JavaScript technologies overview(Internationalization API, DOM APIs, JavaScript implementations, Shells, Tools & resources)は [doc-mozilla-learning-path.md](../doc-mozilla/) に分割した。
+公式(MDN)が勧める学習の順序、レファレンス、JavaScript technologies overview(Internationalization API, DOM APIs, JavaScript implementations, Shells, Tools & resources)は [doc-mozilla-learning-path.md](../web-doc-mozilla/) に分割した。
 
 # 何を持って「詳細な全体像」と呼んでいるのか
 ## 出典
@@ -546,7 +546,7 @@ Helpful tools for writing and debugging your JavaScript code.
 
 ## doc-mozilla-learning-path の補足
 
-[doc-mozilla-learning-path](../doc-mozilla/) の書きかけの部分を補う記事である。元の記事は書いたときのまま残している。元の記事の「関数自体を変数として定義することができる」は【未完了】のままで、関数ファクトリの説明が空になっている。
+[doc-mozilla-learning-path](../web-doc-mozilla/) の書きかけの部分を補う記事である。元の記事は書いたときのまま残している。元の記事の「関数自体を変数として定義することができる」は【未完了】のままで、関数ファクトリの説明が空になっている。
 
 ## 第一級関数
 

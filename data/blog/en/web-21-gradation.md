@@ -4,7 +4,7 @@ genre: web
 ---
 
 ## 直線のグラデーション
-![linear-gradient の図](../../../blog-images/21-gradation/linear-gradient.png)
+![linear-gradient の図](../../../blog-images/web-21-gradation/linear-gradient.png)
 *linear-gradient.png · Mozilla Contributors · CC BY-SA 2.5 · [MDN Web Docs](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Values/gradient/linear-gradient)*
 
 ### グラデーションの方向
@@ -54,10 +54,10 @@ genre: web
 | `形状 NUM+UNIT ...` | 長さで指定する |
 | `形状 NUM% ...` | 割合で指定する |
 次に、それらのコードを実際のグラデーションと比較しながら見てみよう。
-![closest-side](../../../blog-images/21-gradation/closest-side.png)*closest-side*
-![farthest-side](../../../blog-images/21-gradation/farthest-side.png)*farthest-side*
-![closest-corner](../../../blog-images/21-gradation/closest-corner.png)*closest-corner*
-![farthest-corner](../../../blog-images/21-gradation/farthest-corner.png)*farthest-corner*
+![closest-side](../../../blog-images/web-21-gradation/closest-side.png)*closest-side*
+![farthest-side](../../../blog-images/web-21-gradation/farthest-side.png)*farthest-side*
+![closest-corner](../../../blog-images/web-21-gradation/closest-corner.png)*closest-corner*
+![farthest-corner](../../../blog-images/web-21-gradation/farthest-corner.png)*farthest-corner*
 
 中心の位置は、`radial-gradient` 関数の引数に `at` を付けて書く。
 
@@ -74,7 +74,7 @@ genre: web
 | `形状 サイズ at center ...` | 中心 |
 | `形状 サイズ NUM+UNIT, 色 場所, 色 場所` | 水平・垂直方向の半径を空白文字で区切って、単位付きで書く |
 | `形状 サイズ NUM%, 色 場所, 色 場所` | 水平・垂直方向の半径を空白文字で区切って書く。値は親ボックスの幅と高さに対する割合 |
-![at で中心の位置を変えた円形グラデーション](../../../blog-images/21-gradation/at-position.png)
+![at で中心の位置を変えた円形グラデーション](../../../blog-images/web-21-gradation/at-position.png)
 
 繰り返すグラデーションには `repeating-linear-gradient` 関数と `repeating-radial-gradient` 関数を使う。
 # issues

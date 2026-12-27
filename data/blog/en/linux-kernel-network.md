@@ -3333,7 +3333,7 @@ DNS は、ホスト名から IP アドレスを検索するシステムである
 | SRV | 33 | サーバーの選択 |
 | * | 255 | すべてのレコードの要求 |
 
-### http の未掲載分(silver-lake/tech/net/app/`[http.md](http://http.md/)` から移行。他の行は既にこのページにある)
+### http の未掲載分(silver-lake/tech/net/app/`[web-http.md](http://http.md/)` から移行。他の行は既にこのページにある)
 - what is "redirect"?
 HTTPリクエストは、一般的に、HTTPメソッド(GET、POST、PUT、DELETEなど)と、要求するリソース(URI)などの情報を含みます。
 HTTPレスポンスは、一般的に、ステータスコード(200 OK、404 Not Foundなど)と、要求されたリソースのコンテンツを含みます。
