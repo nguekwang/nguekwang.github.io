@@ -13,9 +13,9 @@ All page text lives here as YAML. HTML structure is in `templates/`.
 - `data/publications.yaml`: publications and theses (see below).
 - `data/institutions.yaml`: institution names per language (official or translated).
 - `data/privacy.yaml`: allow list for `tools/privacy_check.py` (see `build-and-ci.md`).
-- `data/translation.yaml`: machine translation settings: model, the languages the owner's English notes are translated into (`own_post_languages`), keys each language writes itself (`own_keys`), and terms kept as written in English (`protected_terms`) (see `writing-style.md`).
+- `data/translation.yaml`: machine translation settings: model, keys each language writes itself (`own_keys`), and terms kept as written in English (`protected_terms`) (see `writing-style.md`).
 - `data/ai_tools.yaml`: services that read a project's GitHub repository, and each project's public repository (see `projects.md`).
-- `data/blog/<code>/<genre>/<slug>.md`: blog posts, one folder per language and in it one folder per genre, sources and machine translations side by side (see below).
+- `data/blog_redirects.yaml`: the blog's address since it moved to the `compendia` repository, the languages whose profile page links to it, and the redirects from its old addresses here.
 
 ## Every language has the same items
 
@@ -46,13 +46,3 @@ All page text lives here as YAML. HTML structure is in `templates/`.
 - A line reads `<title> (<English title>) (<year>) (<type>, <status>)`, as the owner asked, with no label in front; for example `言語間の類似度の定量的な算出（A Quantitative Analysis of Cross-Linguistic Similarity）（2026）（卒業論文、非公開）`.
 - The brackets, comma and spacing come from `pub_title_en`, `pub_note` and `list_sep` in each language file, written as that language's modern official documents write them. The year uses the language's digits (`digits.md`).
 - A new `type` or `status` needs a translation under `pub_types` or `pub_status` in every language file in the same change; `python3 tools/build.py --check` fails otherwise.
-
-## Blog posts
-
-- Every post is one file per language at `data/blog/<code>/<genre>/<slug>.md`, in the folder of its genre (the owner's choice, so the files are grouped by genre), with a kebab-case slug, YAML front matter between two `---` lines, and a CommonMark body with tables. Raw HTML is turned off (`markdown()` in `tools/build.py`), so a post cannot bring inline style or script. A new language needs only a new folder.
-- The file whose front matter has `genre` is the post's source, written in its folder's language; a file with the same name in the same genre folder of another language is its machine translation, holding only `title`. A slug has one source (`python3 tools/build.py --check` fails otherwise), so a post's address never depends on the language.
-- English is the source of every translation (`translation_languages()` in `tools/build.py`, the owner's choices): an English post with `translate: all` in its front matter is translated into every other language, Japanese and Spanish included; every other English post (the owner's notes) into each language of `own_post_languages` in `data/translation.yaml` (Japanese); a post in another language (the owner's notes, published as written) is not translated. `.github/workflows/translate.yml` writes the translations; do not translate posts by hand. `python3 tools/build.py --check` fails when a translation is missing or has no source translated into its language.
-- `genre` is one of `blog_genres` in `data/site.yaml`; each genre's name is under `blog_genres` in every language file. A translation's genre is its source's. `python3 tools/build.py --check` fails on a source without a known genre, on a source outside the folder of its genre, on a translation outside the genre folder of its source, and on a file directly in a language folder. To change a post's genre, change `genre` and move the file to the new genre's folder; `tools/translate.py` moves its translations (the address stays `/<lang>/blog/<slug>/`). A new genre needs its id in `blog_genres` and its name in every language file in the same change.
-- Each language's blog page (`/<lang>/blog/`) starts with links to each genre that has posts in that language, in the order of `blog_genres`, then one small heading (`h3`) per genre with its posts under it, newest first; each post is at `/<lang>/blog/<slug>/`. A post's date is the date its source was first committed (from git with `--follow`, so moving a file keeps it; never written by hand).
-- A post is shown only in the language of its source and the languages it is translated into, and its page's language menu, hreflang links and sitemap entry name only those languages. A post that is not translated into every language is the one exception to "every language shows the same thing" (the owner's choice, for the owner's study notes).
-- Without any post in a language there is no blog in that language: no blog pages and no link to it on that language's profile page (no empty section).
