@@ -1,2 +1,2 @@
-# Extra packages for tools/screenshots.py (used by .github/workflows/screenshots.yml).
+# `tools/screenshots.py` `.github/workflows/screenshots.yml`
 playwright==1.66.1
