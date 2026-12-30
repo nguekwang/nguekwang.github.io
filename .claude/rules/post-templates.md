@@ -5,7 +5,7 @@ paths:
 
 # Post templates
 
-How a new blog post is built. The file format (front matter holding only `title` and `genre`, CommonMark body, where the file goes) is in `data.md`. Write every new post in English first, like every other English post.
+How a new blog post is built. The file format (front matter holding only `title` and `genre`, CommonMark body, where the file goes) is in `data.md`. Write every new post in English, like every other post; posts are not translated (see `data.md`).
 
 A post is one of two kinds:
 

@@ -1,5 +1,5 @@
 # Machine translation of changed English text (tools/translate.py, settings in data/translation.yaml).
-# When a pull request from this repository changes data/i18n/en.yaml or an English blog post, Claude translates only the
+# When a pull request from this repository changes data/i18n/en.yaml, Claude translates only the
 # changed parts into every machine-translated language, and this workflow adds the result to the
 # same pull request as one commit. The owner reviews it with the rest of the pull request.
 #
@@ -9,17 +9,12 @@
 #   the base is the latest commit made by this workflow, or the pull request's base.
 # - A commit pushed with GITHUB_TOKEN does not start other workflows, so this job runs the data
 #   checks itself before pushing. The preview and screenshots follow the next push to the branch.
-# - Owner-written languages (mt_notice empty: en, ja, es) are never changed here, except blog posts:
-#   an English post (data/blog/en/) with `translate: all` is translated into every other language,
-#   and every other English post (the owner's notes) into the languages of own_post_languages in
-#   data/translation.yaml, as data/blog/<code>/<genre>/ (the owner's choices).
-# - A post that fails is reported and left out; the others are committed, and the next run tries the
-#   failed one again. Pushing to the branch while this runs cancels it, and every post it had not yet
-#   committed is translated again on the next run.
+# - Owner-written languages (mt_notice empty: en, ja, es) are never changed here.
+# - Blog posts (data/blog/) are not translated (the owner's choice, 2026-12-30).
 name: translate
 on:
   pull_request:
-    paths: [data/i18n/en.yaml, data/translation.yaml, "data/blog/en/**"]
+    paths: [data/i18n/en.yaml, data/translation.yaml]
 permissions:
   contents: read
 concurrency:
@@ -68,12 +63,12 @@ jobs:
           python3 tools/privacy_check.py
       - name: Commit and push the translations
         run: |
-          if [ -z "$(git status --porcelain -- data/i18n data/blog)" ]; then
+          if [ -z "$(git status --porcelain -- data/i18n)" ]; then
             echo "No translation changes."
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/i18n data/blog
+          git add data/i18n
           git commit -m "$COMMIT_MESSAGE"
           git push origin "HEAD:refs/heads/$HEAD_REF"
