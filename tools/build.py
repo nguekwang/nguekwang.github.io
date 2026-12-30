@@ -8,8 +8,9 @@ All page text lives in YAML under data/:
   data/publications.yaml  publications and theses (titles as written; labels from data/i18n)
   data/institutions.yaml  per institution and language: official name or our translation
   data/ai_tools.yaml      services that read a project's GitHub repository, and each project's repository
-  data/blog/<code>/<genre>/<slug>.md  blog posts: YAML front matter and a Markdown body, one
-                          file per post in its own language (not translated), in the folder of its genre
+  data/blog/<code>/<genre>/[<folder>/...]<slug>.md  blog posts: YAML front matter and a Markdown
+                          body, one file per post in its own language (not translated), in the folder
+                          of its genre or in folders under it, nested as deep as the owner likes
 HTML structure lives in templates/. This script only joins the two.
 
 Usage:
@@ -82,8 +83,8 @@ AI_TOOLS_SLUG = "ai-tools"
 GITHUB_REPO = re.compile(r"[A-Za-z0-9-]+/[A-Za-z0-9._-]+")
 # Blog: the list of posts at /<lang>/<BLOG_SLUG>/, each post at /<lang>/<BLOG_SLUG>/<slug>/.
 BLOG_SLUG = "blog"
-# Every post, one folder per language and in it one folder per genre:
-# data/blog/<code>/<genre>/<slug>.md (read_blog()).
+# Every post, one folder per language, in it one folder per genre, and under that any folders:
+# data/blog/<code>/<genre>/[<folder>/...]<slug>.md (read_blog()).
 BLOG = os.path.join(DATA, "blog")
 POST_SLUG = re.compile(r"[a-z0-9]+(?:-[a-z0-9]+)*")
 # Front matter of a post: its title and its genre, one of blog_genres in data/site.yaml.
@@ -466,79 +467,94 @@ def read_post(path):
     return (yaml.safe_load(m.group(1)) or {}, m.group(2)) if m else None
 
 
-def post_path(code, genre, slug):
-    """data/blog/<code>/<genre>/<slug>.md: a post in one language, in the folder of its genre."""
-    return os.path.join(BLOG, code, genre, slug + ".md")
+def post_path(code, folder, slug):
+    """data/blog/<code>/<folder>/<slug>.md: a post in one language. folder is the post's genre,
+    optionally followed by any number of the owner's own sub-folders (e.g. linux/kernel/memory)."""
+    return os.path.join(BLOG, code, *folder.split("/"), slug + ".md")
 
 
-def where_post(code, genre, slug):
-    return os.path.relpath(post_path(code, genre, slug), ROOT)
+def where_post(code, folder, slug):
+    return os.path.relpath(post_path(code, folder, slug), ROOT)
 
 
 def read_blog(codes):
-    """Return (posts, errors) from every file data/blog/<code>/<genre>/<slug>.md.
+    """Return (posts, errors) from every file data/blog/<code>/<genre>/[<folder>/...]<slug>.md.
 
     posts is {slug: (code, folder, front matter, body)}: each post is one file, written in its
-    folder's language and shown in that language only (posts are not translated). A slug is used
-    once across all languages, so a post's address never depends on the language or the genre. The
-    folder is the genre's id; load_posts() checks that it is the post's genre.
+    language folder's language and shown in that language only (posts are not translated). folder is
+    the path below the language folder, "/"-separated: its first part is the genre's id
+    (load_posts() checks that it is the post's genre), and the folders under it nest as deep as the
+    owner likes, with kebab-case names. A slug is used once across all languages and folders, so a
+    post's address (/<code>/blog/<slug>/) never depends on the language, the genre or the folders.
     """
     posts, errors = {}, []
+
+    def walk(code, folder):
+        here = os.path.join(BLOG, code, *folder.split("/"))
+        for name in sorted(os.listdir(here)):
+            path = os.path.join(here, name)
+            if os.path.isdir(path):
+                if not POST_SLUG.fullmatch(name):
+                    errors.append(
+                        f"data/blog/{code}/{folder}/{name}: a folder of posts has a kebab-case name"
+                    )
+                    continue
+                walk(code, f"{folder}/{name}")
+                continue
+            slug, ext = os.path.splitext(name)
+            if ext != ".md" or not POST_SLUG.fullmatch(slug):
+                errors.append(
+                    f"data/blog/{code}/{folder}/{name}: a post is a kebab-case name ending in .md"
+                )
+                continue
+            parsed = read_post(path)
+            if not parsed:
+                errors.append(
+                    f"{where_post(code, folder, slug)}: starts with front matter between two ---"
+                    " lines"
+                )
+                continue
+            if slug in posts:
+                have = posts[slug]
+                errors.append(
+                    f"{where_post(code, folder, slug)}: {where_post(have[0], have[1], slug)}"
+                    " has the same name (a slug is used once in every language and folder)"
+                )
+                continue
+            posts[slug] = (code, folder, *parsed)
+
     for code in sorted(os.listdir(BLOG)) if os.path.isdir(BLOG) else []:
         if code not in codes:
             errors.append(f"data/blog/{code}/: not a language of the site")
             continue
-        for folder in sorted(os.listdir(os.path.join(BLOG, code))):
-            if not os.path.isdir(os.path.join(BLOG, code, folder)) or not POST_SLUG.fullmatch(
-                folder
-            ):
+        for genre in sorted(os.listdir(os.path.join(BLOG, code))):
+            if not os.path.isdir(os.path.join(BLOG, code, genre)) or not POST_SLUG.fullmatch(genre):
                 errors.append(
-                    f"data/blog/{code}/{folder}: a post is data/blog/{code}/<genre>/<slug>.md,"
-                    " in the folder of its genre"
+                    f"data/blog/{code}/{genre}: a post is data/blog/{code}/<genre>/<slug>.md,"
+                    " in the folder of its genre (or in folders under it)"
                 )
                 continue
-            for name in sorted(os.listdir(os.path.join(BLOG, code, folder))):
-                slug, ext = os.path.splitext(name)
-                if ext != ".md" or not POST_SLUG.fullmatch(slug):
-                    errors.append(
-                        f"data/blog/{code}/{folder}/{name}: a post is a kebab-case name ending in .md"
-                    )
-                    continue
-                parsed = read_post(post_path(code, folder, slug))
-                if not parsed:
-                    errors.append(
-                        f"{where_post(code, folder, slug)}: starts with front matter between two ---"
-                        " lines"
-                    )
-                    continue
-                if slug in posts:
-                    have = posts[slug]
-                    errors.append(
-                        f"{where_post(code, folder, slug)}: {where_post(have[0], have[1], slug)}"
-                        " has the same name (a slug is used once in every language)"
-                    )
-                    continue
-                posts[slug] = (code, folder, *parsed)
+            walk(code, genre)
     return posts, errors
 
 
 def load_posts(codes, genres):
-    """Return (posts, errors) from data/blog/<code>/<genre>/<slug>.md, newest first.
+    """Return (posts, errors) from data/blog/<code>/<genre>/[<folder>/...]<slug>.md, newest first.
 
     Each post is shown in the language of its file only (posts are not translated). A post's date
     is the date its file was first committed, and its genre (one of `genres`) is written in the
-    file, which sits in the folder of that genre.
+    file, which sits in the folder of that genre or in a folder under it.
     """
     files, errors = read_blog(codes)
     posts = []
-    # By file name, so posts of the same date keep one order whatever their genre folders.
+    # By file name, so posts of the same date keep one order whatever their folders.
     for slug, (code, folder, meta, body) in sorted(files.items(), key=lambda s: s[0] + ".md"):
         where = where_post(code, folder, slug)
         if set(meta) != POST_FIELDS:
             errors.append(f"{where}: front matter holds exactly {sorted(POST_FIELDS)}")
         genre, genre_errors = post_genre(where, meta, genres)
         errors += genre_errors
-        if genre and folder != genre:
+        if genre and folder.split("/")[0] != genre:
             errors.append(f"{where}: is in the folder of its genre, data/blog/{code}/{genre}/")
         lang, lang_errors = post_lang(where, meta, body)
         errors += lang_errors
