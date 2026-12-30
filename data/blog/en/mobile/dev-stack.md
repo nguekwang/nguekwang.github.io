@@ -10,12 +10,11 @@ genre: programming
 # Overview
 
 * Native development vs Cross-platform development
-*
-
 
 ## Native development
 
 iOSとAndroidそれぞれのネイティブ方式の技術スタックを紹介する。
+Development stack 
 
 ### iOS
 
