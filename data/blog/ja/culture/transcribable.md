@@ -1,0 +1,58 @@
+---
+title: transcribable
+---
+
+このディレクトリには、`notes/images`にある画像ファイルのMarkdownによる書き起こしを収める。
+
+- 当初は元画像1点につき1つの書き起こしを作成していた。ファイル名は、`files-and-repository`スキルに従い、元画像のベース名をケバブケースにしたものである。
+- 2026年11月30日に、書き起こしを主題または出典ごとにまとめ、1グループにつき1ファイルとした。各書き起こしは、主題別ファイルでは`## <title> (<original>.md)`、書籍のファイル内では`# <title> (<original>.md)`の形で、見出しに元のファイル名を保持している。このため、旧ファイル名で引き続き検索できる。60 KBを超えるファイルは分割した。`gengogaku-1-img.md`と`exp-liberal-arts.md`は、現在は分割後の各部分の索引となっている。同じページまたは同じ新聞の2つの書き起こしに共通する箇所は1か所のみ残し、もう一方の箇所には1行の注記を置いた。
+- 各書き起こしは、タイトル、元画像を示す`> Source:`行、書き起こし本文の順で始まる。
+- 書き起こしは`image-pdf-transcription`スキルに従って行う。内容はすべて書き起こし、要約はしない。表記は`prose-style`スキルおよび`language-conventions`スキルに従って統一する。
+- 書き起こしは元ページの言語で記述する。文字を含まない画像には、書き起こしの代わりに1行の説明を付す。
+- `17e133ee52f.ae16f49d6a7158e4.3gp`と`17f35ebd448.89a574b1f0c9ec4a.3gp`は動画ファイルであり、書き起こしはない。
+
+## ファイル一覧
+
+- [ai-nlp-slides.md](../ai/): AI・自然言語処理 (画像の書き起こし)
+- [computer-hardware-and-network.md](../logical-circuit/): コンピュータのハードウェアとネットワーク (画像の書き起こし)
+- [computing-number-representation-automata.md](../computing-number-representation-automata/): 数値表現・論理設計・オートマトン (画像の書き起こし)
+- [disarmament-kurosawa.md](../disarmament-kurosawa/): 軍縮 (黒沢満「軍縮」、日本と国際法の100年 第10巻、画像の書き起こし)
+- `[english-vocabulary-lookups.md](english-vocabulary-lookups.md)`: 英語の語彙・辞書検索 (画像の書き起こし)
+- [exp-liberal-arts-1-don-juan-lorca.md](../exp-liberal-arts-1-don-juan-lorca/): イギリスと海外領土の地図
+- [exp-liberal-arts-2-lorca-cortazar-velazquez.md](../exp-liberal-arts-2-lorca-cortazar-velazquez/): 公演チラシ: 血の婚礼 Bodas de Sangre (京都府民ホール ALTI)
+- [exp-liberal-arts-3-buero-vallejo-garcia-marquez.md](../exp-liberal-arts-3-buero-vallejo-garcia-marquez/): 「ラス・メニーナス」の自画像部分 (絵画、文字なし)
+- [exp-liberal-arts.md](../exp-liberal-arts/): [EXP]Liberal Arts の画像の書き起こし (索引)
+- `[french-and-latin-grammar.md](french-and-latin-grammar.md)`: フランス語とラテン語の文法 (画像の書き起こし)
+- `[gengogaku-1-01-contents-bopp-rask-humboldt.md](gengogaku-1-01-contents-bopp-rask-humboldt.md)`: 言語学I 目次 (p.xii)
+- `[gengogaku-1-02-schleicher-to-gillieron.md](gengogaku-1-02-schleicher-to-gillieron.md)`: 6. Schleicher (1861-62): 印欧諸語の系統樹説 (言語学I p.14)
+- `[gengogaku-1-03-finck-to-meillet-cohen.md](gengogaku-1-03-finck-to-meillet-cohen.md)`: 牝馬の言語地図と 12. Finck (1909) (言語学I p.22)
+- `[gengogaku-1-04-meillet-to-trubetzkoy.md](gengogaku-1-04-meillet-to-trubetzkoy.md)`: 20. Meillet (1925): 青年文法学派に比すべき印欧言語学者 (言語学I p.34)
+- `[gengogaku-1-05-trubetzkoy-to-coseriu.md](gengogaku-1-05-trubetzkoy-to-coseriu.md)`: 多人称性と 26. Trubetzkoy の音韻論 (言語学I p.43)
+- `[gengogaku-1-06-coseriu-to-jakobson.md](gengogaku-1-06-coseriu-to-jakobson.md)`: 言語の機能の4段階と立方体系 (言語学I p.51)
+- `[gengogaku-1-07-jakobson-to-decsy.md](gengogaku-1-07-jakobson-to-decsy.md)`: ロシア語の格体系と幼児言語・失語症 (言語学I p.58)
+- `[gengogaku-1-08-lehmann-to-gamkrelidze.md](gengogaku-1-08-lehmann-to-gamkrelidze.md)`: ヨーロッパの未来と 42. Lehmann (1974) (言語学I p.67)
+- `[gengogaku-1-09-watkins-to-1995.md](gengogaku-1-09-watkins-to-1995.md)`: 47. Watkins (1985): Pokorny 以後最初の印欧語根辞典 (言語学I p.75)
+- `[gengogaku-1-img.md](gengogaku-1-img.md)`: 言語学I 文献解題 (書き起こしの索引)
+- [history-notes-bulgaria-hungary-ming-china.md](../history-notes-bulgaria-hungary-ming-china/): 歴史メモ: ブルガリア・ハンガリー・明代朝貢貿易 (画像の書き起こし)
+- `[jissen-eigo.md](jissen-eigo.md)`: 文法演習2「体重を減らす」Q8-Q10 (実践英語アプリ)
+- `[language-families-and-maps.md](language-families-and-maps.md)`: 言語系統と言語分布図 (画像の書き起こし)
+- `[languages-urdu-persian-turkish-chinese-finnish.md](languages-urdu-persian-turkish-chinese-finnish.md)`: ウルドゥー語・ペルシア語・トルコ語・中国語・フィンランド語 (画像の書き起こし)
+- [latin-america.md](../nations-latin-america-independence-review/): ペルー / ボリビア / チリ 周辺の地図 (スクリーンショット)
+- [law-politics-economics-slides.md](../law-politics-economics-slides/): 法・政治・経済の講義スライドと図 (画像の書き起こし)
+- [linear-algebra.md](../math-linear-algebra/): 基底ベクトルの像と線形変換 (動画のスクリーンショット)
+- `[linguistics-scripts-phonology-theory.md](linguistics-scripts-phonology-theory.md)`: 文字・音韻・言語理論 (画像の書き起こし)
+- [maps-political.md](../maps-political/): 政治地図 (画像の書き起こし)
+- [math-functions-calculus-algebra.md](../calculus/): 数学: 関数・微分積分・集合・群・置換 (画像の書き起こし)
+- [math-latex-notation.md](../math-latex-notation/): 数式の LaTeX 記法 (画像の書き起こし)
+- [music-history-notes.md](../music-history-notes/): 音楽史の手書きノート (画像の書き起こし)
+- [news-2022-new-york-times-and-clippings.md](../news-2022-new-york-times-and-clippings/): 新聞記事 2022 (The New York Times と切り抜き、画像の書き起こし)
+- [physics-chemistry.md](../chemistry/): 物理と化学 (画像の書き起こし)
+- [productivity-tools-keyboard-mac.md](../productivity-tools-keyboard-mac/): キーボード操作と作業効率化ツール (画像の書き起こし)
+- [web-programming-javascript-python.md](../web-programming-javascript-python/): プログラミング: JavaScript・Python・開発ツール (画像の書き起こし)
+- [psychiatry.md](../psychiatry/): 世界の思想: 精神医学における「異常者」の生成 スライド1-4
+- `[romanian-verbs-indicative.md](romanian-verbs-indicative.md)`: ルーマニア語 動詞の活用: 直説法 (画像の書き起こし)
+- `[romanian-verbs-moods-forms-pronouns.md](romanian-verbs-moods-forms-pronouns.md)`: ルーマニア語 接続法・条件法・命令法・準動詞・再帰動詞・代名詞 (画像の書き起こし)
+- `[spanish-grammar.md](spanish-grammar.md)`: スペイン語文法: 受動表現・関係詞・アラビア語由来の語 (画像の書き起こし)
+- [spanish-history-lectures-bourbon-to-republic.md](../nations-spain-habsburg/): スペイン史講義: カルロス3世から第二共和政まで (画像の書き起こし)
+- [spanish-history-lectures-habsburg.md](../nations-spain-habsburg/): スペイン史講義: ハプスブルク朝から王位継承戦争まで (画像の書き起こし)
+- [statistics.md](../statistics/): 統計: 記述統計・推測統計・確率 (画像の書き起こし)
