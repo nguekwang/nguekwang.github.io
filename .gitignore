@@ -6,4 +6,3 @@ _site/
 _preview/
 browser-check/
 node_modules/
-!static/blog-images/**/*.png

@@ -1,0 +1,16 @@
+{#- An address the blog had on this site, sent on to the blog's own site (data/blog_redirects.yaml). -#}
+<!doctype html>
+<html lang="{{ code }}" dir="{{ t.dir }}">
+<head>
+<meta charset="utf-8">
+{% with policy = "plain" %}{% include "security.html.j2" %}{% endwith %}
+<meta http-equiv="refresh" content="0; url={{ target }}">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ t.blog_h }}</title>
+{% include "robots.html.j2" -%}
+<link rel="canonical" href="{{ target }}">
+</head>
+<body>
+<main><a href="{{ target }}">{{ t.blog_h }}</a></main>
+</body>
+</html>

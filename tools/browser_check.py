@@ -81,9 +81,15 @@ def screenshot_langs():
 
 
 def pages(site):
-    """Every HTML page in the built site, as URL paths ("/", "/ja/", "/ja/institution-names/")."""
+    """Every HTML page in the built site, as URL paths ("/", "/ja/", "/ja/institution-names/").
+
+    Redirects are left out: opening one leaves the site.
+    """
     out = []
     for path in sorted(glob.glob(os.path.join(site, "**", "index.html"), recursive=True)):
+        with open(path, encoding="utf-8") as f:
+            if '<meta http-equiv="refresh"' in f.read():
+                continue
         rel = os.path.relpath(os.path.dirname(path), site)
         out.append("/" if rel == "." else f"/{rel}/")
     return out

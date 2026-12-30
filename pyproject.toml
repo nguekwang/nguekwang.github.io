@@ -9,7 +9,7 @@ requires-python = ">=3.12"
 # CI runs Python 3.12 (.github/workflows/site.yml and the shared Pages workflow).
 target-version = "py312"
 line-length = 100
-# data/ holds page text and posts written by the owner (code blocks in posts stay as written).
+# data/ holds page text written by the owner.
 extend-exclude = ["node_modules", "_site", "_preview", "data"]
 
 [tool.ruff.lint]

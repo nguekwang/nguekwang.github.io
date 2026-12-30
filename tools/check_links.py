@@ -4,8 +4,8 @@
 Reads the built site (_site/ by default) and checks every href and src in every HTML file:
 relative links, root-relative links (/style.css) and absolute links under site.url
 (canonical, hreflang alternates). Project sites under site.url (`site` in data/ai_tools.yaml,
-such as /<repository name>/) are published from their own repositories, so they count as other
-sites. Links to other sites are not checked here; the weekly
+such as /<repository name>/) and the blog (`url` in data/blog_redirects.yaml) are published from
+their own repositories, so they count as other sites. Links to other sites are not checked here; the weekly
 workflow .github/workflows/links.yml checks those with lychee. Also checks that every
 <loc> and alternate in sitemap.xml exists.
 
@@ -62,6 +62,8 @@ def main():
     with open(os.path.join(ROOT, "data", "ai_tools.yaml"), encoding="utf-8") as f:
         projects = (yaml.safe_load(f) or {}).get("projects") or {}
     project_sites = [p["site"] for p in projects.values() if (p or {}).get("site")]
+    with open(os.path.join(ROOT, "data", "blog_redirects.yaml"), encoding="utf-8") as f:
+        project_sites.append(yaml.safe_load(f)["url"])
     broken, checked = [], 0
     for dirpath, _, files in os.walk(site_dir):
         for name in files:

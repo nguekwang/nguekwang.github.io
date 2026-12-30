@@ -180,12 +180,13 @@ def main():
                 continue
             path = os.path.join(dirpath, name)
             rel = os.path.relpath(path, site_dir)
-            # The language chooser at / counts nothing; every other page counts visits with GoatCounter.
-            kind = "plain" if rel == "index.html" else "measured"
             with open(path, encoding="utf-8") as f:
-                errors += [
-                    f"{rel}: {e}" for e in check_page(f.read(), security_policies(site, kind))
-                ]
+                text = f.read()
+            # The language chooser at / and redirects count nothing; every other page counts visits
+            # with GoatCounter.
+            plain = rel == "index.html" or '<meta http-equiv="refresh"' in text
+            kind = "plain" if plain else "measured"
+            errors += [f"{rel}: {e}" for e in check_page(text, security_policies(site, kind))]
             pages += 1
     if not pages:
         errors.append(f"no pages found in {site_dir}; build the site first")

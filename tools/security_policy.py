@@ -34,7 +34,7 @@ def security_policies(site, policy):
     """Return {"csp": ..., "referrer": ...} for one kind of page.
 
     "measured": every language page and sub-page (loads GoatCounter, whose counter is `goatcounter` in data/site.yaml).
-    "plain": the language chooser at / (only its own redirect script).
+    "plain": the language chooser at / (only its own redirect script) and redirects to the blog.
     "cv": the CV HTML that headless Chrome prints to PDF (only its own stylesheet, no scripts).
     """
     if policy not in POLICIES:
