@@ -3,6 +3,11 @@ title: Syntax
 genre: web
 ---
 
+# Goal 
+
+* Understand how to write CSS
+* Understand the difference between 3 types of notations
+
 ## 書き方は3通りある
 1. Style rules
 2. At rules
@@ -49,10 +54,11 @@ p {
 今回のテーマ「@規則」は、まさにこのような`@`で始まるコマンドのことなのです。
 
 ### 何のために使う？
+
 @規則とは、以下の2つを行うためのCSSの機能です。
-* **条件分岐**
-* **追加機能(ファイルインポート)**
-それぞれ詳しく見ていきましょう！
+
+* Conditional branch
+* Additional features(file importation, extension)
 
 # 条件分岐
 まず「条件分岐」です。条件分岐とは、条件によって処理を変えることです。
@@ -73,9 +79,10 @@ p {
 /* only */
 @media only () { ... }
 
-/**/
-@media ( <, <=, =, =>, > ) { ... }
+/* comparison operators */
+@media ( <, <=, =, >=, > ) { ... }
 ```
+
 #### メディアタイプ
 ```css:style.css
 @media all ...
