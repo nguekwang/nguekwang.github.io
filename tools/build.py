@@ -8,8 +8,9 @@ All page text lives in YAML under data/:
   data/publications.yaml  publications and theses (titles as written; labels from data/i18n)
   data/institutions.yaml  per institution and language: official name or our translation
   data/ai_tools.yaml      services that read a project's GitHub repository, and each project's repository
-  data/blog/<code>/<slug>.md  blog posts: YAML front matter and a Markdown body; the file with a
-                          genre is the source, the same name in another language its translation
+  data/blog/<code>/<genre>/<slug>.md  blog posts: YAML front matter and a Markdown body; the
+                          file with a genre is the source, the same name in another language its
+                          translation, both in the folder of the post's genre
 HTML structure lives in templates/. This script only joins the two.
 
 Usage:
@@ -82,7 +83,8 @@ AI_TOOLS_SLUG = "ai-tools"
 GITHUB_REPO = re.compile(r"[A-Za-z0-9-]+/[A-Za-z0-9._-]+")
 # Blog: the list of posts at /<lang>/<BLOG_SLUG>/, each post at /<lang>/<BLOG_SLUG>/<slug>/.
 BLOG_SLUG = "blog"
-# Every post, one folder per language: data/blog/<code>/<slug>.md (read_blog()).
+# Every post, one folder per language and in it one folder per genre:
+# data/blog/<code>/<genre>/<slug>.md (read_blog()).
 BLOG = os.path.join(DATA, "blog")
 POST_SLUG = re.compile(r"[a-z0-9]+(?:-[a-z0-9]+)*")
 # Front matter of a post's source: its title and its genre, one of blog_genres in data/site.yaml,
@@ -468,49 +470,69 @@ def read_post(path):
     return (yaml.safe_load(m.group(1)) or {}, m.group(2)) if m else None
 
 
-def post_path(code, slug):
-    """data/blog/<code>/<slug>.md: a post in one language."""
-    return os.path.join(BLOG, code, slug + ".md")
+def post_path(code, genre, slug):
+    """data/blog/<code>/<genre>/<slug>.md: a post in one language, in the folder of its genre."""
+    return os.path.join(BLOG, code, genre, slug + ".md")
 
 
-def where_post(code, slug):
-    return os.path.relpath(post_path(code, slug), ROOT)
+def where_post(code, genre, slug):
+    return os.path.relpath(post_path(code, genre, slug), ROOT)
 
 
 def read_blog(codes):
-    """Return (sources, translations, errors) from every file data/blog/<code>/<slug>.md.
+    """Return (sources, translations, errors) from every file data/blog/<code>/<genre>/<slug>.md.
 
     A file whose front matter has a genre is the post's source, written in its folder's language:
-    sources is {slug: (code, front matter, body)}. Every other file is a machine translation of the
-    source with the same name: translations is {slug: {code: (front matter, body)}}. A slug has one
-    source, so a post's address never depends on the language.
+    sources is {slug: (code, folder, front matter, body)}. Every other file is a machine translation
+    of the source with the same name: translations is {slug: {code: (folder, front matter, body)}}.
+    A slug has one source, so a post's address never depends on the language or the genre. The
+    folder is the genre's id; load_posts() checks that it is the source's genre.
     """
     sources, translations, errors = {}, {}, []
     for code in sorted(os.listdir(BLOG)) if os.path.isdir(BLOG) else []:
         if code not in codes:
             errors.append(f"data/blog/{code}/: not a language of the site")
             continue
-        for name in sorted(os.listdir(os.path.join(BLOG, code))):
-            slug, ext = os.path.splitext(name)
-            if ext != ".md" or not POST_SLUG.fullmatch(slug):
-                errors.append(f"data/blog/{code}/{name}: a post is a kebab-case name ending in .md")
-                continue
-            parsed = read_post(post_path(code, slug))
-            if not parsed:
+        for folder in sorted(os.listdir(os.path.join(BLOG, code))):
+            if not os.path.isdir(os.path.join(BLOG, code, folder)) or not POST_SLUG.fullmatch(
+                folder
+            ):
                 errors.append(
-                    f"{where_post(code, slug)}: starts with front matter between two --- lines"
+                    f"data/blog/{code}/{folder}: a post is data/blog/{code}/<genre>/<slug>.md,"
+                    " in the folder of its genre"
                 )
                 continue
-            meta, body = parsed
-            if "genre" not in meta:
-                translations.setdefault(slug, {})[code] = (meta, body)
-            elif slug in sources:
-                errors.append(
-                    f"{where_post(code, slug)}: data/blog/{sources[slug][0]}/{name} is already"
-                    " the source of this post (only the source has a genre)"
-                )
-            else:
-                sources[slug] = (code, meta, body)
+            for name in sorted(os.listdir(os.path.join(BLOG, code, folder))):
+                slug, ext = os.path.splitext(name)
+                if ext != ".md" or not POST_SLUG.fullmatch(slug):
+                    errors.append(
+                        f"data/blog/{code}/{folder}/{name}: a post is a kebab-case name ending in .md"
+                    )
+                    continue
+                parsed = read_post(post_path(code, folder, slug))
+                if not parsed:
+                    errors.append(
+                        f"{where_post(code, folder, slug)}: starts with front matter between two ---"
+                        " lines"
+                    )
+                    continue
+                meta, body = parsed
+                if "genre" not in meta:
+                    if code in translations.get(slug, {}):
+                        errors.append(
+                            f"{where_post(code, folder, slug)}: data/blog/{code}/"
+                            f"{translations[slug][code][0]}/{name} has the same name"
+                        )
+                        continue
+                    translations.setdefault(slug, {})[code] = (folder, meta, body)
+                elif slug in sources:
+                    have = sources[slug]
+                    errors.append(
+                        f"{where_post(code, folder, slug)}: {where_post(have[0], have[1], slug)} is"
+                        " already the source of this post (only the source has a genre)"
+                    )
+                else:
+                    sources[slug] = (code, folder, meta, body)
     return sources, translations, errors
 
 
@@ -529,11 +551,12 @@ def translation_languages(codes, code, meta):
 
 
 def load_posts(codes, genres):
-    """Return (posts, errors) from data/blog/<code>/<slug>.md, newest first.
+    """Return (posts, errors) from data/blog/<code>/<genre>/<slug>.md, newest first.
 
     Each post is shown in the language of its source and in each language it is translated into
     (translation_languages()); every one of those translations must exist. A post's date is the
-    date its source was first committed, and its genre (one of `genres`) is written in the source.
+    date its source was first committed, and its genre (one of `genres`) is written in the source,
+    which sits in the folder of that genre, as does each of its translations.
     """
     sources, translations, errors = read_blog(codes)
     for code in own_post_languages():
@@ -542,8 +565,9 @@ def load_posts(codes, genres):
                 f"data/translation.yaml own_post_languages: {code} is not a language to translate into"
             )
     posts = []
-    for slug, (code, meta, body) in sources.items():
-        where = where_post(code, slug)
+    # By file name, so posts of the same date keep one order whatever their genre folders.
+    for slug, (code, folder, meta, body) in sorted(sources.items(), key=lambda s: s[0] + ".md"):
+        where = where_post(code, folder, slug)
         fields = set(meta) - {"translate"}
         if fields != SOURCE_POST_FIELDS:
             errors.append(f"{where}: front matter holds exactly {sorted(SOURCE_POST_FIELDS)}")
@@ -553,9 +577,11 @@ def load_posts(codes, genres):
             )
         genre, genre_errors = post_genre(where, meta, genres)
         errors += genre_errors
+        if genre and folder != genre:
+            errors.append(f"{where}: is in the folder of its genre, data/blog/{code}/{genre}/")
         post = {
             "slug": slug,
-            "date": first_commit_date(os.path.relpath(post_path(code, slug), ROOT)),
+            "date": first_commit_date(where),
             "genre": genre,
             "langs": {},
         }
@@ -567,10 +593,16 @@ def load_posts(codes, genres):
             if target not in codes or target == code:
                 continue
             if target not in have:
-                errors.append(f"{where_post(target, slug)}: missing (a translation of {where})")
+                errors.append(
+                    f"{where_post(target, folder, slug)}: missing (a translation of {where})"
+                )
                 continue
-            t_meta, t_body = have[target]
-            t_where = where_post(target, slug)
+            t_folder, t_meta, t_body = have[target]
+            t_where = where_post(target, t_folder, slug)
+            if t_folder != folder:
+                errors.append(
+                    f"{t_where}: is in the folder of its source, data/blog/{target}/{folder}/"
+                )
             if set(t_meta) != POST_FIELDS:
                 errors.append(f"{t_where}: front matter holds exactly {sorted(POST_FIELDS)}")
             lang, lang_errors = post_lang(t_where, t_meta, t_body)
@@ -579,10 +611,10 @@ def load_posts(codes, genres):
         posts.append(post)
     shown = {p["slug"]: p["langs"] for p in posts}
     for slug, have in translations.items():
-        for code in have:
+        for code, (folder, _, _) in have.items():
             if code not in shown.get(slug, {}):
                 errors.append(
-                    f"{where_post(code, slug)}: no source post (a file with a genre) translated"
+                    f"{where_post(code, folder, slug)}: no source post (a file with a genre) translated"
                     " into this language"
                 )
     # Newest first; posts not committed yet (no date) come first, as the newest.
